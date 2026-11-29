@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T13:37:57.970Z",
+  "generatedAt": "2026-11-29T22:49:23.854Z",
   "baseUrl": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers",
-  "count": 43,
+  "count": 46,
   "items": {
     "r26a41ff9eb85d5f7": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r26a41ff9eb85d5f7.jpg",
@@ -129,15 +129,6 @@
       "model": "image-01",
       "bytes": 308230
     },
-    "re690acf3c19b7f2d": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/re690acf3c19b7f2d.jpg",
-      "path": "data/covers/re690acf3c19b7f2d.jpg",
-      "sourceUrl": "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html",
-      "title": "Dow futures rally 600 points as benchmark heads for best week since April 2025: Live updates",
-      "createdAt": "2026-11-27T14:00:21.738Z",
-      "model": "image-01",
-      "bytes": 306374
-    },
     "r00342b2305bfb03b": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r00342b2305bfb03b.jpg",
       "path": "data/covers/r00342b2305bfb03b.jpg",
@@ -219,24 +210,6 @@
       "model": "image-01",
       "bytes": 259811
     },
-    "r3a91789204516338": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r3a91789204516338.jpg",
-      "path": "data/covers/r3a91789204516338.jpg",
-      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-11-28/nigeria-central-bank-plans-2027-launch-of-repo-and-swap-markets",
-      "title": "Nigeria Central Bank Plans 2027 Launch of Repo and Swap Markets",
-      "createdAt": "2026-11-28T17:01:02.784Z",
-      "model": "image-01",
-      "bytes": 294300
-    },
-    "r1ab00e24aa7682b2": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r1ab00e24aa7682b2.jpg",
-      "path": "data/covers/r1ab00e24aa7682b2.jpg",
-      "sourceUrl": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
-      "title": "Here’s what other Verge readers bought during Black Friday",
-      "createdAt": "2026-11-28T17:01:27.539Z",
-      "model": "image-01",
-      "bytes": 360131
-    },
     "re9c01bf5aeb973f7": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/re9c01bf5aeb973f7.jpg",
       "path": "data/covers/re9c01bf5aeb973f7.jpg",
@@ -245,24 +218,6 @@
       "createdAt": "2026-11-28T17:02:45.321Z",
       "model": "image-01",
       "bytes": 269871
-    },
-    "rc9acc9ea25d619a7": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rc9acc9ea25d619a7.jpg",
-      "path": "data/covers/rc9acc9ea25d619a7.jpg",
-      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
-      "title": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels",
-      "createdAt": "2026-11-29T01:25:50.215Z",
-      "model": "image-01",
-      "bytes": 284260
-    },
-    "r5c33ff85d0323e19": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r5c33ff85d0323e19.jpg",
-      "path": "data/covers/r5c33ff85d0323e19.jpg",
-      "sourceUrl": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "title": "Almost every great Black Friday deal is still available",
-      "createdAt": "2026-11-29T01:26:16.536Z",
-      "model": "image-01",
-      "bytes": 233689
     },
     "rab6ab0af2a57a624": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rab6ab0af2a57a624.jpg",
@@ -291,15 +246,6 @@
       "model": "image-01",
       "bytes": 310275
     },
-    "r73870d337a0a0db8": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r73870d337a0a0db8.jpg",
-      "path": "data/covers/r73870d337a0a0db8.jpg",
-      "sourceUrl": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss",
-      "title": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
-      "createdAt": "2026-11-29T13:33:25.837Z",
-      "model": "image-01",
-      "bytes": 275125
-    },
     "r7eb36e4b8667b0f2": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r7eb36e4b8667b0f2.jpg",
       "path": "data/covers/r7eb36e4b8667b0f2.jpg",
@@ -309,15 +255,6 @@
       "model": "image-01",
       "bytes": 283880
     },
-    "r809699ed4136edc1": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r809699ed4136edc1.jpg",
-      "path": "data/covers/r809699ed4136edc1.jpg",
-      "sourceUrl": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
-      "title": "The best Cyber Monday deals you can already shop",
-      "createdAt": "2026-11-29T13:34:19.472Z",
-      "model": "image-01",
-      "bytes": 282936
-    },
     "rd1ef7a31b2069724": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rd1ef7a31b2069724.jpg",
       "path": "data/covers/rd1ef7a31b2069724.jpg",
@@ -326,24 +263,6 @@
       "createdAt": "2026-11-29T13:34:48.002Z",
       "model": "image-01",
       "bytes": 265527
-    },
-    "r95ae3d694ecf0708": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r95ae3d694ecf0708.jpg",
-      "path": "data/covers/r95ae3d694ecf0708.jpg",
-      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-prime-minister-pedro-sanchez-votes-in-snap-election?traffic_source=rss",
-      "title": "Spanish Prime Minister Pedro Sanchez votes in snap election",
-      "createdAt": "2026-11-29T13:35:12.766Z",
-      "model": "image-01",
-      "bytes": 339410
-    },
-    "rfd89b4d9d473712e": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rfd89b4d9d473712e.jpg",
-      "path": "data/covers/rfd89b4d9d473712e.jpg",
-      "sourceUrl": "https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html",
-      "title": "The AI trade is faltering. Analysts like these stocks that don&apos;t depend on the technology",
-      "createdAt": "2026-11-29T13:35:37.863Z",
-      "model": "image-01",
-      "bytes": 246810
     },
     "rebb3d7ac1942c9a5": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rebb3d7ac1942c9a5.jpg",
@@ -389,19 +308,127 @@
       "createdAt": "2026-11-29T13:37:57.467Z",
       "model": "image-01",
       "bytes": 329645
+    },
+    "r69d5e02043b0f36a": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r69d5e02043b0f36a.jpg",
+      "path": "data/covers/r69d5e02043b0f36a.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879699-20261130.htm",
+      "title": "航天員張志遠率先出艙",
+      "createdAt": "2026-11-29T22:44:59.424Z",
+      "model": "image-01",
+      "bytes": 366053
+    },
+    "r06d2553893ed4b33": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r06d2553893ed4b33.jpg",
+      "path": "data/covers/r06d2553893ed4b33.jpg",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+      "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+      "createdAt": "2026-11-29T22:45:22.666Z",
+      "model": "image-01",
+      "bytes": 338479
+    },
+    "rebc61368261acdac": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rebc61368261acdac.jpg",
+      "path": "data/covers/rebc61368261acdac.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+      "title": "Spain&apos;s Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
+      "createdAt": "2026-11-29T22:45:50.251Z",
+      "model": "image-01",
+      "bytes": 364491
+    },
+    "r9c4d0ac0f859d9c4": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r9c4d0ac0f859d9c4.jpg",
+      "path": "data/covers/r9c4d0ac0f859d9c4.jpg",
+      "sourceUrl": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
+      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
+      "createdAt": "2026-11-29T22:46:14.669Z",
+      "model": "image-01",
+      "bytes": 267809
+    },
+    "r70e16b4e8a79710a": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r70e16b4e8a79710a.jpg",
+      "path": "data/covers/r70e16b4e8a79710a.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879693-20261130.htm",
+      "title": "英超阿仙奴主場逼和曼城2:2",
+      "createdAt": "2026-11-29T22:46:38.852Z",
+      "model": "image-01",
+      "bytes": 474999
+    },
+    "rc0d7716e79a89711": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rc0d7716e79a89711.jpg",
+      "path": "data/covers/rc0d7716e79a89711.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879697-20261130.htm",
+      "title": "三名航天員包括黎家盈分別報告身體感覺良好",
+      "createdAt": "2026-11-29T22:47:02.182Z",
+      "model": "image-01",
+      "bytes": 371569
+    },
+    "r7db52f5daba7e1b8": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r7db52f5daba7e1b8.jpg",
+      "path": "data/covers/r7db52f5daba7e1b8.jpg",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/29/egypt-football-fans-pay-tribute-to-victims-of-road-tragedy?traffic_source=rss",
+      "title": "Egypt football fans pay tribute to victims of road tragedy",
+      "createdAt": "2026-11-29T22:47:25.644Z",
+      "model": "image-01",
+      "bytes": 370426
+    },
+    "r412c058a720af55d": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r412c058a720af55d.jpg",
+      "path": "data/covers/r412c058a720af55d.jpg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates",
+      "title": "Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap",
+      "createdAt": "2026-11-29T22:47:50.127Z",
+      "model": "image-01",
+      "bytes": 305554
+    },
+    "red994055e406f14f": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/red994055e406f14f.jpg",
+      "path": "data/covers/red994055e406f14f.jpg",
+      "sourceUrl": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "createdAt": "2026-11-29T22:48:12.070Z",
+      "model": "image-01",
+      "bytes": 369656
+    },
+    "r4ed331406e5501a2": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r4ed331406e5501a2.jpg",
+      "path": "data/covers/r4ed331406e5501a2.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879691-20261130.htm",
+      "title": "英超侯城作客3:2挫水晶宮 熱刺作客兩球淨勝新特蘭",
+      "createdAt": "2026-11-29T22:48:35.644Z",
+      "model": "image-01",
+      "bytes": 491162
+    },
+    "ree20d04f2bab2b93": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/ree20d04f2bab2b93.jpg",
+      "path": "data/covers/ree20d04f2bab2b93.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879696-20261130.htm",
+      "title": "神舟二十三號載人飛船返回艙在東風著陸場成功著陸",
+      "createdAt": "2026-11-29T22:49:00.866Z",
+      "model": "image-01",
+      "bytes": 336928
+    },
+    "rf0a1a0a423a321c9": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rf0a1a0a423a321c9.jpg",
+      "path": "data/covers/rf0a1a0a423a321c9.jpg",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss",
+      "title": "Can new champion Kimi Antonelli overtake F1 legend Lewis Hamilton?",
+      "createdAt": "2026-11-29T22:49:23.352Z",
+      "model": "image-01",
+      "bytes": 331035
     }
   },
   "lastRun": {
     "ok": 12,
     "fail": 0,
-    "need": 194,
+    "need": 213,
     "tried": 12,
     "quotaHit": false,
     "pool": 700,
-    "dailyCount": 36,
+    "dailyCount": 12,
     "dailyMax": 72,
-    "dailyKey": "2026-11-29"
+    "dailyKey": "2026-11-30"
   },
-  "dailyKey": "2026-11-29",
-  "dailyCount": 36
+  "dailyKey": "2026-11-30",
+  "dailyCount": 12
 }
