@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T01:29:57.130Z",
+  "generatedAt": "2026-11-29T13:37:57.970Z",
   "baseUrl": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers",
-  "count": 46,
+  "count": 43,
   "items": {
     "r26a41ff9eb85d5f7": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r26a41ff9eb85d5f7.jpg",
@@ -165,15 +165,6 @@
       "model": "image-01",
       "bytes": 332398
     },
-    "r8d34e07f18555e24": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r8d34e07f18555e24.jpg",
-      "path": "data/covers/r8d34e07f18555e24.jpg",
-      "sourceUrl": "https://www.cnbc.com/2026/11/27/openai-countersues-apple-for-stealing-trade-secrets-ft-reports.html",
-      "title": "OpenAI countersues Apple for stealing trade secrets",
-      "createdAt": "2026-11-28T00:07:40.891Z",
-      "model": "image-01",
-      "bytes": 329294
-    },
     "r685864be92f47aa8": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r685864be92f47aa8.jpg",
       "path": "data/covers/r685864be92f47aa8.jpg",
@@ -219,24 +210,6 @@
       "model": "image-01",
       "bytes": 303901
     },
-    "rb57f4cc3b06637df": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rb57f4cc3b06637df.jpg",
-      "path": "data/covers/rb57f4cc3b06637df.jpg",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879622-20261128.htm",
-      "title": "勞工處下周一起展開特別執法行動 巡查架設大型棚架維修工程地盤",
-      "createdAt": "2026-11-28T16:58:30.854Z",
-      "model": "image-01",
-      "bytes": 305269
-    },
-    "re5aeb5a85f42f6cd": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/re5aeb5a85f42f6cd.jpg",
-      "path": "data/covers/re5aeb5a85f42f6cd.jpg",
-      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
-      "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
-      "createdAt": "2026-11-28T16:58:56.942Z",
-      "model": "image-01",
-      "bytes": 290833
-    },
     "r009086c84fff8068": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r009086c84fff8068.jpg",
       "path": "data/covers/r009086c84fff8068.jpg",
@@ -245,24 +218,6 @@
       "createdAt": "2026-11-28T16:59:23.304Z",
       "model": "image-01",
       "bytes": 259811
-    },
-    "ref44b5e6d7007ce8": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/ref44b5e6d7007ce8.jpg",
-      "path": "data/covers/ref44b5e6d7007ce8.jpg",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879618-20261128.htm",
-      "title": "屯門利通工業大廈棚網起火 消防初步相信起火原因與煙頭有關",
-      "createdAt": "2026-11-28T17:00:12.790Z",
-      "model": "image-01",
-      "bytes": 343261
-    },
-    "rf5e7776df38cef80": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rf5e7776df38cef80.jpg",
-      "path": "data/covers/rf5e7776df38cef80.jpg",
-      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_mo-salah-gets-on-wrong-team-bus-281126?traffic_source=rss",
-      "title": "Mo Salah’s red bus blunder leaves players amused",
-      "createdAt": "2026-11-28T17:00:37.403Z",
-      "model": "image-01",
-      "bytes": 342128
     },
     "r3a91789204516338": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r3a91789204516338.jpg",
@@ -282,24 +237,6 @@
       "model": "image-01",
       "bytes": 360131
     },
-    "ra13ae1924a259dc1": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/ra13ae1924a259dc1.jpg",
-      "path": "data/covers/ra13ae1924a259dc1.jpg",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879616-20261128.htm",
-      "title": "勞顧會僱員代表選舉結束 周思傑等人當選",
-      "createdAt": "2026-11-28T17:01:55.467Z",
-      "model": "image-01",
-      "bytes": 371103
-    },
-    "rb19ff91732a838b6": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rb19ff91732a838b6.jpg",
-      "path": "data/covers/rb19ff91732a838b6.jpg",
-      "sourceUrl": "https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups?traffic_source=rss",
-      "title": "Arsenal vs Manchester City: Premier League – teams, prediction, lineups",
-      "createdAt": "2026-11-28T17:02:21.478Z",
-      "model": "image-01",
-      "bytes": 361035
-    },
     "re9c01bf5aeb973f7": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/re9c01bf5aeb973f7.jpg",
       "path": "data/covers/re9c01bf5aeb973f7.jpg",
@@ -308,24 +245,6 @@
       "createdAt": "2026-11-28T17:02:45.321Z",
       "model": "image-01",
       "bytes": 269871
-    },
-    "r4656684d5679bb2f": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r4656684d5679bb2f.jpg",
-      "path": "data/covers/r4656684d5679bb2f.jpg",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879628-20261129.htm",
-      "title": "東涌綫頭班車起恢復正常服務 延綫第三次道岔安裝工序順利完成",
-      "createdAt": "2026-11-29T01:24:59.604Z",
-      "model": "image-01",
-      "bytes": 287810
-    },
-    "r395707f4c2358c08": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r395707f4c2358c08.jpg",
-      "path": "data/covers/r395707f4c2358c08.jpg",
-      "sourceUrl": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
-      "title": "Can the US regain influence in the Sahel?",
-      "createdAt": "2026-11-29T01:25:25.058Z",
-      "model": "image-01",
-      "bytes": 337828
     },
     "rc9acc9ea25d619a7": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rc9acc9ea25d619a7.jpg",
@@ -354,60 +273,6 @@
       "model": "image-01",
       "bytes": 486750
     },
-    "r97355b9b18b816db": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r97355b9b18b816db.jpg",
-      "path": "data/covers/r97355b9b18b816db.jpg",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879615-20261128.htm",
-      "title": "屯門有工業大廈棚網起火 屋宇署稱棚網符合認可阻燃標準",
-      "createdAt": "2026-11-29T01:27:14.153Z",
-      "model": "image-01",
-      "bytes": 347074
-    },
-    "rf84fce7f4fdc21bf": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rf84fce7f4fdc21bf.jpg",
-      "path": "data/covers/rf84fce7f4fdc21bf.jpg",
-      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
-      "title": "Pilot ordered to abort landing as earthquake shakes LAX",
-      "createdAt": "2026-11-29T01:27:43.009Z",
-      "model": "image-01",
-      "bytes": 295648
-    },
-    "r6d478fb7131b1642": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r6d478fb7131b1642.jpg",
-      "path": "data/covers/r6d478fb7131b1642.jpg",
-      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
-      "title": "Brazil’s Police Arrest Banker With Ties to Banco Master Case",
-      "createdAt": "2026-11-29T01:28:09.713Z",
-      "model": "image-01",
-      "bytes": 257808
-    },
-    "r6de7bf04b2ab9a76": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r6de7bf04b2ab9a76.jpg",
-      "path": "data/covers/r6de7bf04b2ab9a76.jpg",
-      "sourceUrl": "https://remy.wang/blog/lua-ql.html",
-      "title": "Lua as a Query Language",
-      "createdAt": "2026-11-29T01:28:36.731Z",
-      "model": "image-01",
-      "bytes": 269499
-    },
-    "ra6bb905e993210c9": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/ra6bb905e993210c9.jpg",
-      "path": "data/covers/ra6bb905e993210c9.jpg",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879613-20261128.htm",
-      "title": "食環署人員涉假借參與工會會務騙取暫離工作崗位申請 署方已報警",
-      "createdAt": "2026-11-29T01:29:02.654Z",
-      "model": "image-01",
-      "bytes": 457146
-    },
-    "rd8ae5729297fadb6": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rd8ae5729297fadb6.jpg",
-      "path": "data/covers/rd8ae5729297fadb6.jpg",
-      "sourceUrl": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
-      "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
-      "createdAt": "2026-11-29T01:29:29.656Z",
-      "model": "image-01",
-      "bytes": 290986
-    },
     "rd1cf9f2adcfdfd3c": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rd1cf9f2adcfdfd3c.jpg",
       "path": "data/covers/rd1cf9f2adcfdfd3c.jpg",
@@ -416,19 +281,127 @@
       "createdAt": "2026-11-29T01:29:56.628Z",
       "model": "image-01",
       "bytes": 325865
+    },
+    "r0c247d2460f73515": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r0c247d2460f73515.jpg",
+      "path": "data/covers/r0c247d2460f73515.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879676-20261129.htm",
+      "title": "東風著陸場將於近日迎接包括黎家盈在內3名航天員返回",
+      "createdAt": "2026-11-29T13:32:57.632Z",
+      "model": "image-01",
+      "bytes": 310275
+    },
+    "r73870d337a0a0db8": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r73870d337a0a0db8.jpg",
+      "path": "data/covers/r73870d337a0a0db8.jpg",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss",
+      "title": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
+      "createdAt": "2026-11-29T13:33:25.837Z",
+      "model": "image-01",
+      "bytes": 275125
+    },
+    "r7eb36e4b8667b0f2": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r7eb36e4b8667b0f2.jpg",
+      "path": "data/covers/r7eb36e4b8667b0f2.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/11/29/stocks-have-struggled-in-november-history-shows-these-names-could-do-well-in-december.html",
+      "title": "Stocks have struggled in November. History shows these names could do well in December",
+      "createdAt": "2026-11-29T13:33:53.161Z",
+      "model": "image-01",
+      "bytes": 283880
+    },
+    "r809699ed4136edc1": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r809699ed4136edc1.jpg",
+      "path": "data/covers/r809699ed4136edc1.jpg",
+      "sourceUrl": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+      "title": "The best Cyber Monday deals you can already shop",
+      "createdAt": "2026-11-29T13:34:19.472Z",
+      "model": "image-01",
+      "bytes": 282936
+    },
+    "rd1ef7a31b2069724": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rd1ef7a31b2069724.jpg",
+      "path": "data/covers/rd1ef7a31b2069724.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879675-20261129.htm",
+      "title": "陳美寶：中九龍繞道（九龍灣段）全日劃一收費8元可平衡交通流量",
+      "createdAt": "2026-11-29T13:34:48.002Z",
+      "model": "image-01",
+      "bytes": 265527
+    },
+    "r95ae3d694ecf0708": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r95ae3d694ecf0708.jpg",
+      "path": "data/covers/r95ae3d694ecf0708.jpg",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-prime-minister-pedro-sanchez-votes-in-snap-election?traffic_source=rss",
+      "title": "Spanish Prime Minister Pedro Sanchez votes in snap election",
+      "createdAt": "2026-11-29T13:35:12.766Z",
+      "model": "image-01",
+      "bytes": 339410
+    },
+    "rfd89b4d9d473712e": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rfd89b4d9d473712e.jpg",
+      "path": "data/covers/rfd89b4d9d473712e.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html",
+      "title": "The AI trade is faltering. Analysts like these stocks that don&apos;t depend on the technology",
+      "createdAt": "2026-11-29T13:35:37.863Z",
+      "model": "image-01",
+      "bytes": 246810
+    },
+    "rebb3d7ac1942c9a5": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rebb3d7ac1942c9a5.jpg",
+      "path": "data/covers/rebb3d7ac1942c9a5.jpg",
+      "sourceUrl": "https://unwire.hk/2026/11/29/hong-kong-ride-hailing-platform-licence-timeline/hottopic/spotlight",
+      "title": "香港網約車首批平台牌照 爭取 11 月底至 12 月發出",
+      "createdAt": "2026-11-29T13:36:01.501Z",
+      "model": "image-01",
+      "bytes": 390573
+    },
+    "r6aa61b301213332b": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r6aa61b301213332b.jpg",
+      "path": "data/covers/r6aa61b301213332b.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879671-20261129.htm",
+      "title": "青衣路鐵皮貨倉三級火 消防處：火勢已被包圍",
+      "createdAt": "2026-11-29T13:36:30.097Z",
+      "model": "image-01",
+      "bytes": 333488
+    },
+    "r85424bc0d992b8e0": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r85424bc0d992b8e0.jpg",
+      "path": "data/covers/r85424bc0d992b8e0.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879677-20261129.htm",
+      "title": "西班牙大選已開始投票",
+      "createdAt": "2026-11-29T13:37:01.104Z",
+      "model": "image-01",
+      "bytes": 354243
+    },
+    "rcdc716450a8f73dd": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rcdc716450a8f73dd.jpg",
+      "path": "data/covers/rcdc716450a8f73dd.jpg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-11-29/louis-vuitton-said-to-plan-china-chief-change-after-sales-plunge",
+      "title": "Louis Vuitton Said to Plan China Chief Change After Sales Plunge",
+      "createdAt": "2026-11-29T13:37:29.748Z",
+      "model": "image-01",
+      "bytes": 333727
+    },
+    "r21678c227bcb449b": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r21678c227bcb449b.jpg",
+      "path": "data/covers/r21678c227bcb449b.jpg",
+      "sourceUrl": "https://unwire.hk/2026/11/29/whatsapp-scheduled-messages-14-days-phone-off/software",
+      "title": "WhatsApp 加入排定訊息功能 最長可預約 14 日 手機關機亦能照常送出",
+      "createdAt": "2026-11-29T13:37:57.467Z",
+      "model": "image-01",
+      "bytes": 329645
     }
   },
   "lastRun": {
     "ok": 12,
     "fail": 0,
-    "need": 205,
+    "need": 194,
     "tried": 12,
     "quotaHit": false,
     "pool": 700,
-    "dailyCount": 24,
+    "dailyCount": 36,
     "dailyMax": 72,
     "dailyKey": "2026-11-29"
   },
   "dailyKey": "2026-11-29",
-  "dailyCount": 24
+  "dailyCount": 36
 }
