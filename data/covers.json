@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T22:49:23.854Z",
+  "generatedAt": "2026-11-30T08:47:44.168Z",
   "baseUrl": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers",
-  "count": 46,
+  "count": 43,
   "items": {
     "r26a41ff9eb85d5f7": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r26a41ff9eb85d5f7.jpg",
@@ -11,15 +11,6 @@
       "createdAt": "2026-11-24T03:07:08.271Z",
       "model": "image-01",
       "bytes": 346200
-    },
-    "rb5db7a68ca307631": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rb5db7a68ca307631.jpg",
-      "path": "data/covers/rb5db7a68ca307631.jpg",
-      "sourceUrl": "https://www.edsurge.com/news/if-representation-matters-then-authenticity-does-too",
-      "title": "If Representation Matters, Then Authenticity Does Too",
-      "createdAt": "2026-11-24T03:08:01.969Z",
-      "model": "image-01",
-      "bytes": 325251
     },
     "r96045e91fee2b4ee": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r96045e91fee2b4ee.jpg",
@@ -66,15 +57,6 @@
       "model": "image-01",
       "bytes": 353078
     },
-    "r6f2ccee96e162ab0": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r6f2ccee96e162ab0.jpg",
-      "path": "data/covers/r6f2ccee96e162ab0.jpg",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1878869-20261123.htm",
-      "title": "英超曼聯作客0:4不敵利物浦",
-      "createdAt": "2026-11-25T00:57:41.337Z",
-      "model": "image-01",
-      "bytes": 400530
-    },
     "r5d724e14d465365f": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r5d724e14d465365f.jpg",
       "path": "data/covers/r5d724e14d465365f.jpg",
@@ -110,24 +92,6 @@
       "createdAt": "2026-11-26T00:34:00.092Z",
       "model": "image-01",
       "bytes": 364562
-    },
-    "r47db73450b0dafa6": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r47db73450b0dafa6.jpg",
-      "path": "data/covers/r47db73450b0dafa6.jpg",
-      "sourceUrl": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks",
-      "title": "S&#038;P considers Nvidia credit downgrade over governance and &#8216;key man&#8217; risks",
-      "createdAt": "2026-11-26T00:35:57.017Z",
-      "model": "image-01",
-      "bytes": 308412
-    },
-    "r6bc526ec61ed57f1": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r6bc526ec61ed57f1.jpg",
-      "path": "data/covers/r6bc526ec61ed57f1.jpg",
-      "sourceUrl": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
-      "title": "Trump demands probe into ‘record setting error’ after third-quarter GDP data gets massive revision higher",
-      "createdAt": "2026-11-27T00:41:22.316Z",
-      "model": "image-01",
-      "bytes": 308230
     },
     "r00342b2305bfb03b": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r00342b2305bfb03b.jpg",
@@ -165,15 +129,6 @@
       "model": "image-01",
       "bytes": 364083
     },
-    "r39ea550c6a577c69": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r39ea550c6a577c69.jpg",
-      "path": "data/covers/r39ea550c6a577c69.jpg",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879565-20261128.htm",
-      "title": "港股ADR與本港收市個別發展",
-      "createdAt": "2026-11-28T00:09:57.311Z",
-      "model": "image-01",
-      "bytes": 336346
-    },
     "rad09b3e269ee489e": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rad09b3e269ee489e.jpg",
       "path": "data/covers/rad09b3e269ee489e.jpg",
@@ -191,24 +146,6 @@
       "createdAt": "2026-11-28T08:04:52.356Z",
       "model": "image-01",
       "bytes": 324847
-    },
-    "raf225205b33538a4": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/raf225205b33538a4.jpg",
-      "path": "data/covers/raf225205b33538a4.jpg",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879564-20261128.htm",
-      "title": "現貨金高收逾2% 本周升逾3%結束兩周跌勢",
-      "createdAt": "2026-11-28T08:06:07.465Z",
-      "model": "image-01",
-      "bytes": 303901
-    },
-    "r009086c84fff8068": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r009086c84fff8068.jpg",
-      "path": "data/covers/r009086c84fff8068.jpg",
-      "sourceUrl": "https://www.cnbc.com/2026/11/28/supreme-court-to-decide-if-assault-weapons-bans-violate-2nd-amendment.html",
-      "title": "Supreme Court will decide whether assault weapons bans violate the Second Amendment",
-      "createdAt": "2026-11-28T16:59:23.304Z",
-      "model": "image-01",
-      "bytes": 259811
     },
     "re9c01bf5aeb973f7": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/re9c01bf5aeb973f7.jpg",
@@ -236,78 +173,6 @@
       "createdAt": "2026-11-29T01:29:56.628Z",
       "model": "image-01",
       "bytes": 325865
-    },
-    "r0c247d2460f73515": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r0c247d2460f73515.jpg",
-      "path": "data/covers/r0c247d2460f73515.jpg",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879676-20261129.htm",
-      "title": "東風著陸場將於近日迎接包括黎家盈在內3名航天員返回",
-      "createdAt": "2026-11-29T13:32:57.632Z",
-      "model": "image-01",
-      "bytes": 310275
-    },
-    "r7eb36e4b8667b0f2": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r7eb36e4b8667b0f2.jpg",
-      "path": "data/covers/r7eb36e4b8667b0f2.jpg",
-      "sourceUrl": "https://www.cnbc.com/2026/11/29/stocks-have-struggled-in-november-history-shows-these-names-could-do-well-in-december.html",
-      "title": "Stocks have struggled in November. History shows these names could do well in December",
-      "createdAt": "2026-11-29T13:33:53.161Z",
-      "model": "image-01",
-      "bytes": 283880
-    },
-    "rd1ef7a31b2069724": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rd1ef7a31b2069724.jpg",
-      "path": "data/covers/rd1ef7a31b2069724.jpg",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879675-20261129.htm",
-      "title": "陳美寶：中九龍繞道（九龍灣段）全日劃一收費8元可平衡交通流量",
-      "createdAt": "2026-11-29T13:34:48.002Z",
-      "model": "image-01",
-      "bytes": 265527
-    },
-    "rebb3d7ac1942c9a5": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rebb3d7ac1942c9a5.jpg",
-      "path": "data/covers/rebb3d7ac1942c9a5.jpg",
-      "sourceUrl": "https://unwire.hk/2026/11/29/hong-kong-ride-hailing-platform-licence-timeline/hottopic/spotlight",
-      "title": "香港網約車首批平台牌照 爭取 11 月底至 12 月發出",
-      "createdAt": "2026-11-29T13:36:01.501Z",
-      "model": "image-01",
-      "bytes": 390573
-    },
-    "r6aa61b301213332b": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r6aa61b301213332b.jpg",
-      "path": "data/covers/r6aa61b301213332b.jpg",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879671-20261129.htm",
-      "title": "青衣路鐵皮貨倉三級火 消防處：火勢已被包圍",
-      "createdAt": "2026-11-29T13:36:30.097Z",
-      "model": "image-01",
-      "bytes": 333488
-    },
-    "r85424bc0d992b8e0": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r85424bc0d992b8e0.jpg",
-      "path": "data/covers/r85424bc0d992b8e0.jpg",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879677-20261129.htm",
-      "title": "西班牙大選已開始投票",
-      "createdAt": "2026-11-29T13:37:01.104Z",
-      "model": "image-01",
-      "bytes": 354243
-    },
-    "rcdc716450a8f73dd": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rcdc716450a8f73dd.jpg",
-      "path": "data/covers/rcdc716450a8f73dd.jpg",
-      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-11-29/louis-vuitton-said-to-plan-china-chief-change-after-sales-plunge",
-      "title": "Louis Vuitton Said to Plan China Chief Change After Sales Plunge",
-      "createdAt": "2026-11-29T13:37:29.748Z",
-      "model": "image-01",
-      "bytes": 333727
-    },
-    "r21678c227bcb449b": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r21678c227bcb449b.jpg",
-      "path": "data/covers/r21678c227bcb449b.jpg",
-      "sourceUrl": "https://unwire.hk/2026/11/29/whatsapp-scheduled-messages-14-days-phone-off/software",
-      "title": "WhatsApp 加入排定訊息功能 最長可預約 14 日 手機關機亦能照常送出",
-      "createdAt": "2026-11-29T13:37:57.467Z",
-      "model": "image-01",
-      "bytes": 329645
     },
     "r69d5e02043b0f36a": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r69d5e02043b0f36a.jpg",
@@ -416,19 +281,127 @@
       "createdAt": "2026-11-29T22:49:23.352Z",
       "model": "image-01",
       "bytes": 331035
+    },
+    "r4da405c13b2815c8": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r4da405c13b2815c8.jpg",
+      "path": "data/covers/r4da405c13b2815c8.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879761-20261130.htm",
+      "title": "漁護署推四山旅遊項目 鄰近景點逾50個商戶食肆提供優惠",
+      "createdAt": "2026-11-30T08:42:06.078Z",
+      "model": "image-01",
+      "bytes": 389974
+    },
+    "r893444721cd951ba": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r893444721cd951ba.jpg",
+      "path": "data/covers/r893444721cd951ba.jpg",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power?traffic_source=rss",
+      "title": "Spain swings right as Vox comes within reach of power",
+      "createdAt": "2026-11-30T08:42:39.965Z",
+      "model": "image-01",
+      "bytes": 357961
+    },
+    "rf165fc9d1851de88": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rf165fc9d1851de88.jpg",
+      "path": "data/covers/rf165fc9d1851de88.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html",
+      "title": "&apos;Big Modi fan&apos;: Trump praises Indian prime minister for economy after calling it ‘dead’ last year",
+      "createdAt": "2026-11-30T08:43:09.932Z",
+      "model": "image-01",
+      "bytes": 374766
+    },
+    "rf985595eabf055a4": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rf985595eabf055a4.jpg",
+      "path": "data/covers/rf985595eabf055a4.jpg",
+      "sourceUrl": "https://unwire.hk/2026/11/30/xpeng-p7-europe-2027/life-tech/auto",
+      "title": "小鵬擬明年推 5 款車出海 今年海外銷量料首破 10 萬輛",
+      "createdAt": "2026-11-30T08:43:38.058Z",
+      "model": "image-01",
+      "bytes": 328871
+    },
+    "r223db0ab01bdbe40": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r223db0ab01bdbe40.jpg",
+      "path": "data/covers/r223db0ab01bdbe40.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879760-20261130.htm",
+      "title": "黎家盈感謝國家給予圓夢機會 鼓勵港澳青年努力追夢",
+      "createdAt": "2026-11-30T08:44:10.325Z",
+      "model": "image-01",
+      "bytes": 420331
+    },
+    "r11e57b71a2c47e54": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r11e57b71a2c47e54.jpg",
+      "path": "data/covers/r11e57b71a2c47e54.jpg",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
+      "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
+      "createdAt": "2026-11-30T08:44:41.175Z",
+      "model": "image-01",
+      "bytes": 395610
+    },
+    "r4481d7d6f10833f8": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r4481d7d6f10833f8.jpg",
+      "path": "data/covers/r4481d7d6f10833f8.jpg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-11-30/solar-s-long-boom-faces-a-reckoning-as-chinese-growth-craters",
+      "title": "Solar’s Long Boom Faces a Reckoning as Chinese Growth Craters",
+      "createdAt": "2026-11-30T08:45:07.936Z",
+      "model": "image-01",
+      "bytes": 232657
+    },
+    "r1045e67d6279bf4e": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r1045e67d6279bf4e.jpg",
+      "path": "data/covers/r1045e67d6279bf4e.jpg",
+      "sourceUrl": "https://unwire.hk/2026/11/30/hangzhou-grok-bot-meetup-attendance-outdoor-venue/ai",
+      "title": "杭州 Grok Bot 聚會 主辦者稱逾 1,100 人到場或為全球最大",
+      "createdAt": "2026-11-30T08:45:43.274Z",
+      "model": "image-01",
+      "bytes": 326453
+    },
+    "rfc2fea0ed16c8990": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rfc2fea0ed16c8990.jpg",
+      "path": "data/covers/rfc2fea0ed16c8990.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879759-20261130.htm",
+      "title": "特首祝賀神舟二十三號任務圓滿成功 學者讚黎家盈很好操作探測儀",
+      "createdAt": "2026-11-30T08:46:11.467Z",
+      "model": "image-01",
+      "bytes": 396708
+    },
+    "rdaebc58ee7a10653": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rdaebc58ee7a10653.jpg",
+      "path": "data/covers/rdaebc58ee7a10653.jpg",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss",
+      "title": "Indonesians demand justice after teen dies in alleged bullying attack",
+      "createdAt": "2026-11-30T08:46:39.537Z",
+      "model": "image-01",
+      "bytes": 276924
+    },
+    "r1497621bb5b3ebcc": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r1497621bb5b3ebcc.jpg",
+      "path": "data/covers/r1497621bb5b3ebcc.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
+      "title": "Nasdaq futures rise slightly as Wall Street tries to build on last week’s bounce: Live updates",
+      "createdAt": "2026-11-30T08:47:19.314Z",
+      "model": "image-01",
+      "bytes": 296852
+    },
+    "r6a3240871d35d6b7": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r6a3240871d35d6b7.jpg",
+      "path": "data/covers/r6a3240871d35d6b7.jpg",
+      "sourceUrl": "https://cyrusjavan.com/posts/solving-with-uniqueness",
+      "title": "Sudoku's Hidden Rule",
+      "createdAt": "2026-11-30T08:47:43.664Z",
+      "model": "image-01",
+      "bytes": 310117
     }
   },
   "lastRun": {
     "ok": 12,
     "fail": 0,
-    "need": 213,
+    "need": 211,
     "tried": 12,
     "quotaHit": false,
     "pool": 700,
-    "dailyCount": 12,
+    "dailyCount": 24,
     "dailyMax": 72,
     "dailyKey": "2026-11-30"
   },
   "dailyKey": "2026-11-30",
-  "dailyCount": 12
+  "dailyCount": 24
 }
