@@ -1,35 +1,8 @@
 {
-  "generatedAt": "2026-12-01T02:39:58.155Z",
+  "generatedAt": "2026-12-01T22:55:55.623Z",
   "baseUrl": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers",
-  "count": 31,
+  "count": 26,
   "items": {
-    "r26a41ff9eb85d5f7": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r26a41ff9eb85d5f7.jpg",
-      "path": "data/covers/r26a41ff9eb85d5f7.jpg",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879018-20261124.htm",
-      "title": "英超賓福特主場4:0大勝愛華頓",
-      "createdAt": "2026-11-24T03:07:08.271Z",
-      "model": "image-01",
-      "bytes": 346200
-    },
-    "r227df04856b4be66": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r227df04856b4be66.jpg",
-      "path": "data/covers/r227df04856b4be66.jpg",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879116-20261124.htm",
-      "title": "田秉毅獲聘任國家羽毛球隊主教練 張楠進入國家隊教練團工作",
-      "createdAt": "2026-11-24T15:02:18.181Z",
-      "model": "image-01",
-      "bytes": 422896
-    },
-    "r8cf1e004cab2ccba": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r8cf1e004cab2ccba.jpg",
-      "path": "data/covers/r8cf1e004cab2ccba.jpg",
-      "sourceUrl": "https://www.edsurge.com/news/how-one-teacher-prep-program-made-its-technology-use-visible",
-      "title": "How One Teacher Prep Program Made Its Technology Use Visible",
-      "createdAt": "2026-11-24T15:02:59.131Z",
-      "model": "image-01",
-      "bytes": 344540
-    },
     "r8a571cafd7ec581d": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r8a571cafd7ec581d.jpg",
       "path": "data/covers/r8a571cafd7ec581d.jpg",
@@ -65,15 +38,6 @@
       "createdAt": "2026-11-26T00:34:00.092Z",
       "model": "image-01",
       "bytes": 364562
-    },
-    "r00342b2305bfb03b": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r00342b2305bfb03b.jpg",
-      "path": "data/covers/r00342b2305bfb03b.jpg",
-      "sourceUrl": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand",
-      "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-      "createdAt": "2026-11-27T14:00:47.174Z",
-      "model": "image-01",
-      "bytes": 354895
     },
     "r1e97fc751f76a422": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r1e97fc751f76a422.jpg",
@@ -138,24 +102,6 @@
       "model": "image-01",
       "bytes": 474999
     },
-    "r412c058a720af55d": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r412c058a720af55d.jpg",
-      "path": "data/covers/r412c058a720af55d.jpg",
-      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates",
-      "title": "Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap",
-      "createdAt": "2026-11-29T22:47:50.127Z",
-      "model": "image-01",
-      "bytes": 305554
-    },
-    "red994055e406f14f": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/red994055e406f14f.jpg",
-      "path": "data/covers/red994055e406f14f.jpg",
-      "sourceUrl": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "createdAt": "2026-11-29T22:48:12.070Z",
-      "model": "image-01",
-      "bytes": 369656
-    },
     "r4ed331406e5501a2": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r4ed331406e5501a2.jpg",
       "path": "data/covers/r4ed331406e5501a2.jpg",
@@ -164,51 +110,6 @@
       "createdAt": "2026-11-29T22:48:35.644Z",
       "model": "image-01",
       "bytes": 491162
-    },
-    "r1497621bb5b3ebcc": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r1497621bb5b3ebcc.jpg",
-      "path": "data/covers/r1497621bb5b3ebcc.jpg",
-      "sourceUrl": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
-      "title": "Nasdaq futures rise slightly as Wall Street tries to build on last week’s bounce: Live updates",
-      "createdAt": "2026-11-30T08:47:19.314Z",
-      "model": "image-01",
-      "bytes": 296852
-    },
-    "re7968a68f940eb21": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/re7968a68f940eb21.jpg",
-      "path": "data/covers/re7968a68f940eb21.jpg",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879831-20261130.htm",
-      "title": "個人資料私隱專員公署指卓健醫療事故或影響約30萬人個人資料",
-      "createdAt": "2026-12-01T02:34:54.706Z",
-      "model": "image-01",
-      "bytes": 301131
-    },
-    "r97dcb9b6be9823cc": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r97dcb9b6be9823cc.jpg",
-      "path": "data/covers/r97dcb9b6be9823cc.jpg",
-      "sourceUrl": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
-      "title": "Anthropic has found a theoretical way to crack advanced encryption",
-      "createdAt": "2026-12-01T02:35:21.371Z",
-      "model": "image-01",
-      "bytes": 289349
-    },
-    "r389e59a10fa6f5dc": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r389e59a10fa6f5dc.jpg",
-      "path": "data/covers/r389e59a10fa6f5dc.jpg",
-      "sourceUrl": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
-      "title": "House intelligence panel leadership dropped from Huang interview",
-      "createdAt": "2026-12-01T02:35:48.589Z",
-      "model": "image-01",
-      "bytes": 257876
-    },
-    "r196dc96994508066": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r196dc96994508066.jpg",
-      "path": "data/covers/r196dc96994508066.jpg",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-      "title": "The College Board says SAT test taker data was breached with help from AI",
-      "createdAt": "2026-12-01T02:36:16.800Z",
-      "model": "image-01",
-      "bytes": 416509
     },
     "rb9ba53138d7af740": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rb9ba53138d7af740.jpg",
@@ -228,72 +129,126 @@
       "model": "image-01",
       "bytes": 311686
     },
-    "ra5cccb6fd628e3e7": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/ra5cccb6fd628e3e7.jpg",
-      "path": "data/covers/ra5cccb6fd628e3e7.jpg",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879828-20261130.htm",
-      "title": "卓健稱部分資料被未經授權查閱不涉健康紀錄 信用卡資料無被查閱",
-      "createdAt": "2026-12-01T02:37:45.613Z",
+    "r523f7f10ba8f7c71": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r523f7f10ba8f7c71.jpg",
+      "path": "data/covers/r523f7f10ba8f7c71.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879975-20261202.htm",
+      "title": "醫衞局稱無證據顯示醫健通系統受入侵或出現個人資料外洩",
+      "createdAt": "2026-12-01T22:50:33.013Z",
       "model": "image-01",
-      "bytes": 249535
+      "bytes": 328636
     },
-    "ra7ab5788e8cd3d65": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/ra7ab5788e8cd3d65.jpg",
-      "path": "data/covers/ra7ab5788e8cd3d65.jpg",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879845-20261201.htm",
-      "title": "意大利及德國領導人均稱不希望俄烏戰事擴大",
-      "createdAt": "2026-12-01T02:38:12.733Z",
+    "ra6f7f18ab4f36722": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/ra6f7f18ab4f36722.jpg",
+      "path": "data/covers/ra6f7f18ab4f36722.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879973-20261202.htm",
+      "title": "特朗普稱黃仁勳說法可信 魯比奧稱Nvidia同意充分配合調查",
+      "createdAt": "2026-12-01T22:50:59.305Z",
       "model": "image-01",
-      "bytes": 379578
+      "bytes": 392853
     },
-    "re81c8ffa2bf8978b": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/re81c8ffa2bf8978b.jpg",
-      "path": "data/covers/re81c8ffa2bf8978b.jpg",
-      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-11-30/dhs-to-sign-security-agreements-in-chile-as-cooperation-deepens",
-      "title": "DHS to Sign Security Agreements in Chile as Cooperation Deepens",
-      "createdAt": "2026-12-01T02:38:38.836Z",
+    "r88d8d284e77a3e02": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r88d8d284e77a3e02.jpg",
+      "path": "data/covers/r88d8d284e77a3e02.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html",
+      "title": "Stocks making the biggest moves Tuesday: Rocket Companies, Okta, MongoDB, Marvell, Asana &amp; more",
+      "createdAt": "2026-12-01T22:51:24.972Z",
       "model": "image-01",
-      "bytes": 265093
+      "bytes": 300446
     },
-    "rda954116a5cebe85": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rda954116a5cebe85.jpg",
-      "path": "data/covers/rda954116a5cebe85.jpg",
-      "sourceUrl": "https://www.theverge.com/gadgets/1038181/nintendo-switch-2-black-friday-deal-mario-kart-world-bundle-2026-sale",
-      "title": "Nintendo’s Switch 2 console is $50 off for Cyber Monday",
-      "createdAt": "2026-12-01T02:39:02.908Z",
+    "r5a3bc97ae80764ea": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r5a3bc97ae80764ea.jpg",
+      "path": "data/covers/r5a3bc97ae80764ea.jpg",
+      "sourceUrl": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "createdAt": "2026-12-01T22:51:53.178Z",
       "model": "image-01",
-      "bytes": 221253
+      "bytes": 333803
     },
-    "rfdd2dc493ae10f42": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rfdd2dc493ae10f42.jpg",
-      "path": "data/covers/rfdd2dc493ae10f42.jpg",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879826-20261130.htm",
-      "title": "卓健有資料庫遭未經授權查閱 醫衞局暫停卓健與醫健通系統連接",
-      "createdAt": "2026-12-01T02:39:30.291Z",
+    "r19b1c63bcc95c600": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r19b1c63bcc95c600.jpg",
+      "path": "data/covers/r19b1c63bcc95c600.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879887-20261201.htm",
+      "title": "張國鈞：亞洲體育律師協會總部及秘書處將落戶香港",
+      "createdAt": "2026-12-01T22:52:19.283Z",
       "model": "image-01",
-      "bytes": 306127
+      "bytes": 375306
     },
-    "ra041d9a79b64d38f": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/ra041d9a79b64d38f.jpg",
-      "path": "data/covers/ra041d9a79b64d38f.jpg",
-      "sourceUrl": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
-      "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
-      "createdAt": "2026-12-01T02:39:57.649Z",
+    "ra77a861a3f772b3c": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/ra77a861a3f772b3c.jpg",
+      "path": "data/covers/ra77a861a3f772b3c.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879957-20261201.htm",
+      "title": "筲箕灣阿公岩村道有鐵皮屋起火 消防到場救熄無人受傷",
+      "createdAt": "2026-12-01T22:52:50.359Z",
       "model": "image-01",
-      "bytes": 371337
+      "bytes": 354380
+    },
+    "r3c3cb96015c4d976": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r3c3cb96015c4d976.jpg",
+      "path": "data/covers/r3c3cb96015c4d976.jpg",
+      "sourceUrl": "https://www.aljazeera.com/sports/2026/12/1/newcastle-vs-manchester-united-premier-league-teams?traffic_source=rss",
+      "title": "Newcastle vs Manchester United: Premier League – teams, prediction, lineups",
+      "createdAt": "2026-12-01T22:53:15.529Z",
+      "model": "image-01",
+      "bytes": 233070
+    },
+    "r2c793fad6fa4f1b4": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r2c793fad6fa4f1b4.jpg",
+      "path": "data/covers/r2c793fad6fa4f1b4.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879976-20261202.htm",
+      "title": "美元指數連升4日 美元兌日圓升穿160關口",
+      "createdAt": "2026-12-01T22:53:38.871Z",
+      "model": "image-01",
+      "bytes": 260334
+    },
+    "r7530432d33402a17": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r7530432d33402a17.jpg",
+      "path": "data/covers/r7530432d33402a17.jpg",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities",
+      "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
+      "createdAt": "2026-12-01T22:54:04.809Z",
+      "model": "image-01",
+      "bytes": 386885
+    },
+    "r80ea51680af5d730": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r80ea51680af5d730.jpg",
+      "path": "data/covers/r80ea51680af5d730.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879856-20261201.htm",
+      "title": "乒聯混團世界盃 中國香港1:8不敵國家隊",
+      "createdAt": "2026-12-01T22:55:00.568Z",
+      "model": "image-01",
+      "bytes": 414596
+    },
+    "r8b8eefbc04c487cf": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r8b8eefbc04c487cf.jpg",
+      "path": "data/covers/r8b8eefbc04c487cf.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879955-20261201.htm",
+      "title": "天文台料本月上旬天氣異常溫暖 本月整體氣溫料較正常偏高",
+      "createdAt": "2026-12-01T22:55:30.229Z",
+      "model": "image-01",
+      "bytes": 366681
+    },
+    "r320f77540f6ede5c": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r320f77540f6ede5c.jpg",
+      "path": "data/covers/r320f77540f6ede5c.jpg",
+      "sourceUrl": "https://www.aljazeera.com/news-analysis/2026/12/1/what-would-it-take-for-palestinians-to-vote-before-september-2027?traffic_source=rss",
+      "title": "What would it take for Palestinians to vote before September 2027?",
+      "createdAt": "2026-12-01T22:55:55.121Z",
+      "model": "image-01",
+      "bytes": 272971
     }
   },
   "lastRun": {
     "ok": 12,
     "fail": 0,
-    "need": 229,
+    "need": 242,
     "tried": 12,
     "quotaHit": false,
     "pool": 700,
     "dailyCount": 12,
     "dailyMax": 72,
-    "dailyKey": "2026-12-01"
+    "dailyKey": "2026-12-02"
   },
-  "dailyKey": "2026-12-01",
+  "dailyKey": "2026-12-02",
   "dailyCount": 12
 }
