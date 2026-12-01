@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-11-30T20:38:30.590Z",
-  "count": 415,
+  "generatedAt": "2026-12-01T13:01:07.537Z",
+  "count": 419,
   "target": 700,
   "targetPerCategory": 100,
   "categories": {
     "hk": 65,
     "world": 100,
-    "biz": 65,
+    "biz": 69,
     "tech": 100,
-    "sport": 53,
-    "edu": 4,
+    "sport": 54,
+    "edu": 3,
     "other": 28
   },
   "shortfall": {
     "hk": 35,
     "world": 0,
-    "biz": 35,
+    "biz": 31,
     "tech": 0,
-    "sport": 47,
-    "edu": 96,
+    "sport": 46,
+    "edu": 97,
     "other": 72
   },
   "sourcesTotal": 46,
@@ -36,7 +36,7 @@
   ],
   "warnings": [
     "Reuters Business: Google 新聞 0 則（解不出原文 100）",
-    "香港教育局新聞稿: Google 新聞 0 則（解不出原文 100）",
+    "香港教育局新聞稿: Google 新聞 0 則（解不出原文 59）",
     "香港 01 · 港聞: Google 新聞 0 則（解不出原文 100）",
     "明報 · 要聞: Google 新聞 0 則（解不出原文 100）",
     "明報 · 體育: Google 新聞 0 則（解不出原文 100）",
@@ -45,9 +45,9 @@
     "信報財經新聞: Google 新聞 0 則（解不出原文 100）",
     "Yahoo 新聞 · 科技: Google 新聞 0 則（解不出原文 100）",
     "Google 新聞 · 香港: Google 新聞 0 則（解不出原文 30）",
-    "Google 新聞 · 游泳: Google 新聞 0 則（解不出原文 46）",
-    "Google 新聞 · 門球: Google 新聞 0 則（解不出原文 7）",
-    "Google 新聞 · SEN／特殊教育: Google 新聞 0 則（解不出原文 34）",
+    "Google 新聞 · 游泳: Google 新聞 0 則（解不出原文 43）",
+    "Google 新聞 · 門球: Google 新聞 0 則（解不出原文 35）",
+    "Google 新聞 · SEN／特殊教育: Google 新聞 0 則（解不出原文 35）",
     "Google 新聞 · SEN 游泳: Google 新聞 0 則（解不出原文 1）"
   ]
 }
