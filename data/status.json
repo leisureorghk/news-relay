@@ -1,53 +1,47 @@
 {
-  "generatedAt": "2026-12-01T13:01:07.537Z",
-  "count": 419,
+  "generatedAt": "2026-12-01T22:26:29.954Z",
+  "count": 415,
   "target": 700,
   "targetPerCategory": 100,
   "categories": {
     "hk": 65,
     "world": 100,
-    "biz": 69,
+    "biz": 67,
     "tech": 100,
-    "sport": 54,
+    "sport": 53,
     "edu": 3,
-    "other": 28
+    "other": 27
   },
   "shortfall": {
     "hk": 35,
     "world": 0,
-    "biz": 31,
+    "biz": 33,
     "tech": 0,
-    "sport": 46,
+    "sport": 47,
     "edu": 97,
-    "other": 72
+    "other": 73
   },
   "sourcesTotal": 46,
-  "sourcesEnabled": 46,
-  "sourcesDisabled": 0,
-  "sourcesOk": 41,
-  "sourcesFail": 5,
+  "sourcesEnabled": 38,
+  "sourcesDisabled": 8,
+  "sourcesOk": 38,
+  "sourcesFail": 0,
   "fallbackUsed": 7,
-  "errors": [
-    "中央社 · 國際: https://feeds.feedburner.com/rsscna/intl: HTTP 404",
-    "Yahoo 財經 · 香港: https://hk.finance.yahoo.com/news/rssindex: HTTP 404",
-    "體路 Sportsroad: https://www.sportsroad.hk/feed/: HTTP 403",
-    "Times Higher Education: https://www.timeshighereducation.com/rss.xml: HTTP 403",
-    "端傳媒: https://theinitium.com/newsfeed/: HTTP 404"
-  ],
+  "errors": [],
   "warnings": [
-    "Reuters Business: Google 新聞 0 則（解不出原文 100）",
-    "香港教育局新聞稿: Google 新聞 0 則（解不出原文 59）",
-    "香港 01 · 港聞: Google 新聞 0 則（解不出原文 100）",
     "明報 · 要聞: Google 新聞 0 則（解不出原文 100）",
     "明報 · 體育: Google 新聞 0 則（解不出原文 100）",
     "明報 · 教育: Google 新聞 0 則（解不出原文 100）",
     "經濟日報: Google 新聞 0 則（解不出原文 100）",
+    "Reuters Business: Google 新聞 0 則（解不出原文 100）",
+    "香港教育局新聞稿: Google 新聞 0 則（解不出原文 100）",
+    "香港 01 · 港聞: Google 新聞 0 則（解不出原文 100）",
     "信報財經新聞: Google 新聞 0 則（解不出原文 100）",
     "Yahoo 新聞 · 科技: Google 新聞 0 則（解不出原文 100）",
     "Google 新聞 · 香港: Google 新聞 0 則（解不出原文 30）",
-    "Google 新聞 · 游泳: Google 新聞 0 則（解不出原文 43）",
-    "Google 新聞 · 門球: Google 新聞 0 則（解不出原文 35）",
-    "Google 新聞 · SEN／特殊教育: Google 新聞 0 則（解不出原文 35）",
+    "Google 新聞 · 游泳: Google 新聞 0 則（解不出原文 49）",
+    "Google 新聞 · 門球: Google 新聞 0 則（解不出原文 36）",
+    "Google 新聞 · SEN／特殊教育: Google 新聞 0 則（解不出原文 100）",
     "Google 新聞 · SEN 游泳: Google 新聞 0 則（解不出原文 1）"
   ]
 }
