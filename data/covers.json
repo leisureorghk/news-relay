@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T08:47:44.168Z",
+  "generatedAt": "2026-12-01T02:39:58.155Z",
   "baseUrl": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers",
-  "count": 43,
+  "count": 31,
   "items": {
     "r26a41ff9eb85d5f7": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r26a41ff9eb85d5f7.jpg",
@@ -11,15 +11,6 @@
       "createdAt": "2026-11-24T03:07:08.271Z",
       "model": "image-01",
       "bytes": 346200
-    },
-    "r96045e91fee2b4ee": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r96045e91fee2b4ee.jpg",
-      "path": "data/covers/r96045e91fee2b4ee.jpg",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879005-20261124.htm",
-      "title": "冼拿據報將接受膝蓋手術 料缺席明年澳網",
-      "createdAt": "2026-11-24T03:10:46.555Z",
-      "model": "image-01",
-      "bytes": 422246
     },
     "r227df04856b4be66": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r227df04856b4be66.jpg",
@@ -39,15 +30,6 @@
       "model": "image-01",
       "bytes": 344540
     },
-    "r2f8e00c8ff05206c": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r2f8e00c8ff05206c.jpg",
-      "path": "data/covers/r2f8e00c8ff05206c.jpg",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879003-20261124.htm",
-      "title": "國乒4名男選手及7名女選手入圍WTT香港總決賽單打",
-      "createdAt": "2026-11-24T15:06:36.734Z",
-      "model": "image-01",
-      "bytes": 450268
-    },
     "r8a571cafd7ec581d": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r8a571cafd7ec581d.jpg",
       "path": "data/covers/r8a571cafd7ec581d.jpg",
@@ -65,15 +47,6 @@
       "createdAt": "2026-11-25T14:37:40.405Z",
       "model": "image-01",
       "bytes": 341741
-    },
-    "r51a150e2f61ffe59": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r51a150e2f61ffe59.jpg",
-      "path": "data/covers/r51a150e2f61ffe59.jpg",
-      "sourceUrl": "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires",
-      "title": "The Download: AI swamping open records, and firefighting for permafrost",
-      "createdAt": "2026-11-25T14:39:35.269Z",
-      "model": "image-01",
-      "bytes": 295107
     },
     "r983466097012bbd9": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r983466097012bbd9.jpg",
@@ -147,15 +120,6 @@
       "model": "image-01",
       "bytes": 324847
     },
-    "re9c01bf5aeb973f7": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/re9c01bf5aeb973f7.jpg",
-      "path": "data/covers/re9c01bf5aeb973f7.jpg",
-      "sourceUrl": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html",
-      "title": "He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn",
-      "createdAt": "2026-11-28T17:02:45.321Z",
-      "model": "image-01",
-      "bytes": 269871
-    },
     "rab6ab0af2a57a624": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rab6ab0af2a57a624.jpg",
       "path": "data/covers/rab6ab0af2a57a624.jpg",
@@ -165,51 +129,6 @@
       "model": "image-01",
       "bytes": 486750
     },
-    "rd1cf9f2adcfdfd3c": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rd1cf9f2adcfdfd3c.jpg",
-      "path": "data/covers/rd1cf9f2adcfdfd3c.jpg",
-      "sourceUrl": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html",
-      "title": "Iran used Elon Musk&apos;s Starlink in attacks on U.S. forces, Washington Post reports",
-      "createdAt": "2026-11-29T01:29:56.628Z",
-      "model": "image-01",
-      "bytes": 325865
-    },
-    "r69d5e02043b0f36a": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r69d5e02043b0f36a.jpg",
-      "path": "data/covers/r69d5e02043b0f36a.jpg",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879699-20261130.htm",
-      "title": "航天員張志遠率先出艙",
-      "createdAt": "2026-11-29T22:44:59.424Z",
-      "model": "image-01",
-      "bytes": 366053
-    },
-    "r06d2553893ed4b33": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r06d2553893ed4b33.jpg",
-      "path": "data/covers/r06d2553893ed4b33.jpg",
-      "sourceUrl": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
-      "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
-      "createdAt": "2026-11-29T22:45:22.666Z",
-      "model": "image-01",
-      "bytes": 338479
-    },
-    "rebc61368261acdac": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rebc61368261acdac.jpg",
-      "path": "data/covers/rebc61368261acdac.jpg",
-      "sourceUrl": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-      "title": "Spain&apos;s Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
-      "createdAt": "2026-11-29T22:45:50.251Z",
-      "model": "image-01",
-      "bytes": 364491
-    },
-    "r9c4d0ac0f859d9c4": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r9c4d0ac0f859d9c4.jpg",
-      "path": "data/covers/r9c4d0ac0f859d9c4.jpg",
-      "sourceUrl": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
-      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
-      "createdAt": "2026-11-29T22:46:14.669Z",
-      "model": "image-01",
-      "bytes": 267809
-    },
     "r70e16b4e8a79710a": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r70e16b4e8a79710a.jpg",
       "path": "data/covers/r70e16b4e8a79710a.jpg",
@@ -218,24 +137,6 @@
       "createdAt": "2026-11-29T22:46:38.852Z",
       "model": "image-01",
       "bytes": 474999
-    },
-    "rc0d7716e79a89711": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rc0d7716e79a89711.jpg",
-      "path": "data/covers/rc0d7716e79a89711.jpg",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879697-20261130.htm",
-      "title": "三名航天員包括黎家盈分別報告身體感覺良好",
-      "createdAt": "2026-11-29T22:47:02.182Z",
-      "model": "image-01",
-      "bytes": 371569
-    },
-    "r7db52f5daba7e1b8": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r7db52f5daba7e1b8.jpg",
-      "path": "data/covers/r7db52f5daba7e1b8.jpg",
-      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/29/egypt-football-fans-pay-tribute-to-victims-of-road-tragedy?traffic_source=rss",
-      "title": "Egypt football fans pay tribute to victims of road tragedy",
-      "createdAt": "2026-11-29T22:47:25.644Z",
-      "model": "image-01",
-      "bytes": 370426
     },
     "r412c058a720af55d": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r412c058a720af55d.jpg",
@@ -264,114 +165,6 @@
       "model": "image-01",
       "bytes": 491162
     },
-    "ree20d04f2bab2b93": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/ree20d04f2bab2b93.jpg",
-      "path": "data/covers/ree20d04f2bab2b93.jpg",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879696-20261130.htm",
-      "title": "神舟二十三號載人飛船返回艙在東風著陸場成功著陸",
-      "createdAt": "2026-11-29T22:49:00.866Z",
-      "model": "image-01",
-      "bytes": 336928
-    },
-    "rf0a1a0a423a321c9": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rf0a1a0a423a321c9.jpg",
-      "path": "data/covers/rf0a1a0a423a321c9.jpg",
-      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss",
-      "title": "Can new champion Kimi Antonelli overtake F1 legend Lewis Hamilton?",
-      "createdAt": "2026-11-29T22:49:23.352Z",
-      "model": "image-01",
-      "bytes": 331035
-    },
-    "r4da405c13b2815c8": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r4da405c13b2815c8.jpg",
-      "path": "data/covers/r4da405c13b2815c8.jpg",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879761-20261130.htm",
-      "title": "漁護署推四山旅遊項目 鄰近景點逾50個商戶食肆提供優惠",
-      "createdAt": "2026-11-30T08:42:06.078Z",
-      "model": "image-01",
-      "bytes": 389974
-    },
-    "r893444721cd951ba": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r893444721cd951ba.jpg",
-      "path": "data/covers/r893444721cd951ba.jpg",
-      "sourceUrl": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power?traffic_source=rss",
-      "title": "Spain swings right as Vox comes within reach of power",
-      "createdAt": "2026-11-30T08:42:39.965Z",
-      "model": "image-01",
-      "bytes": 357961
-    },
-    "rf165fc9d1851de88": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rf165fc9d1851de88.jpg",
-      "path": "data/covers/rf165fc9d1851de88.jpg",
-      "sourceUrl": "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html",
-      "title": "&apos;Big Modi fan&apos;: Trump praises Indian prime minister for economy after calling it ‘dead’ last year",
-      "createdAt": "2026-11-30T08:43:09.932Z",
-      "model": "image-01",
-      "bytes": 374766
-    },
-    "rf985595eabf055a4": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rf985595eabf055a4.jpg",
-      "path": "data/covers/rf985595eabf055a4.jpg",
-      "sourceUrl": "https://unwire.hk/2026/11/30/xpeng-p7-europe-2027/life-tech/auto",
-      "title": "小鵬擬明年推 5 款車出海 今年海外銷量料首破 10 萬輛",
-      "createdAt": "2026-11-30T08:43:38.058Z",
-      "model": "image-01",
-      "bytes": 328871
-    },
-    "r223db0ab01bdbe40": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r223db0ab01bdbe40.jpg",
-      "path": "data/covers/r223db0ab01bdbe40.jpg",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879760-20261130.htm",
-      "title": "黎家盈感謝國家給予圓夢機會 鼓勵港澳青年努力追夢",
-      "createdAt": "2026-11-30T08:44:10.325Z",
-      "model": "image-01",
-      "bytes": 420331
-    },
-    "r11e57b71a2c47e54": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r11e57b71a2c47e54.jpg",
-      "path": "data/covers/r11e57b71a2c47e54.jpg",
-      "sourceUrl": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-      "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-      "createdAt": "2026-11-30T08:44:41.175Z",
-      "model": "image-01",
-      "bytes": 395610
-    },
-    "r4481d7d6f10833f8": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r4481d7d6f10833f8.jpg",
-      "path": "data/covers/r4481d7d6f10833f8.jpg",
-      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-11-30/solar-s-long-boom-faces-a-reckoning-as-chinese-growth-craters",
-      "title": "Solar’s Long Boom Faces a Reckoning as Chinese Growth Craters",
-      "createdAt": "2026-11-30T08:45:07.936Z",
-      "model": "image-01",
-      "bytes": 232657
-    },
-    "r1045e67d6279bf4e": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r1045e67d6279bf4e.jpg",
-      "path": "data/covers/r1045e67d6279bf4e.jpg",
-      "sourceUrl": "https://unwire.hk/2026/11/30/hangzhou-grok-bot-meetup-attendance-outdoor-venue/ai",
-      "title": "杭州 Grok Bot 聚會 主辦者稱逾 1,100 人到場或為全球最大",
-      "createdAt": "2026-11-30T08:45:43.274Z",
-      "model": "image-01",
-      "bytes": 326453
-    },
-    "rfc2fea0ed16c8990": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rfc2fea0ed16c8990.jpg",
-      "path": "data/covers/rfc2fea0ed16c8990.jpg",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879759-20261130.htm",
-      "title": "特首祝賀神舟二十三號任務圓滿成功 學者讚黎家盈很好操作探測儀",
-      "createdAt": "2026-11-30T08:46:11.467Z",
-      "model": "image-01",
-      "bytes": 396708
-    },
-    "rdaebc58ee7a10653": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rdaebc58ee7a10653.jpg",
-      "path": "data/covers/rdaebc58ee7a10653.jpg",
-      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss",
-      "title": "Indonesians demand justice after teen dies in alleged bullying attack",
-      "createdAt": "2026-11-30T08:46:39.537Z",
-      "model": "image-01",
-      "bytes": 276924
-    },
     "r1497621bb5b3ebcc": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r1497621bb5b3ebcc.jpg",
       "path": "data/covers/r1497621bb5b3ebcc.jpg",
@@ -381,27 +174,126 @@
       "model": "image-01",
       "bytes": 296852
     },
-    "r6a3240871d35d6b7": {
-      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r6a3240871d35d6b7.jpg",
-      "path": "data/covers/r6a3240871d35d6b7.jpg",
-      "sourceUrl": "https://cyrusjavan.com/posts/solving-with-uniqueness",
-      "title": "Sudoku's Hidden Rule",
-      "createdAt": "2026-11-30T08:47:43.664Z",
+    "re7968a68f940eb21": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/re7968a68f940eb21.jpg",
+      "path": "data/covers/re7968a68f940eb21.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879831-20261130.htm",
+      "title": "個人資料私隱專員公署指卓健醫療事故或影響約30萬人個人資料",
+      "createdAt": "2026-12-01T02:34:54.706Z",
       "model": "image-01",
-      "bytes": 310117
+      "bytes": 301131
+    },
+    "r97dcb9b6be9823cc": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r97dcb9b6be9823cc.jpg",
+      "path": "data/covers/r97dcb9b6be9823cc.jpg",
+      "sourceUrl": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+      "title": "Anthropic has found a theoretical way to crack advanced encryption",
+      "createdAt": "2026-12-01T02:35:21.371Z",
+      "model": "image-01",
+      "bytes": 289349
+    },
+    "r389e59a10fa6f5dc": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r389e59a10fa6f5dc.jpg",
+      "path": "data/covers/r389e59a10fa6f5dc.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+      "title": "House intelligence panel leadership dropped from Huang interview",
+      "createdAt": "2026-12-01T02:35:48.589Z",
+      "model": "image-01",
+      "bytes": 257876
+    },
+    "r196dc96994508066": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r196dc96994508066.jpg",
+      "path": "data/covers/r196dc96994508066.jpg",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "createdAt": "2026-12-01T02:36:16.800Z",
+      "model": "image-01",
+      "bytes": 416509
+    },
+    "rb9ba53138d7af740": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rb9ba53138d7af740.jpg",
+      "path": "data/covers/rb9ba53138d7af740.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879846-20261201.htm",
+      "title": "意甲阿特蘭大作客2:1擊敗萊切",
+      "createdAt": "2026-12-01T02:36:45.642Z",
+      "model": "image-01",
+      "bytes": 457202
+    },
+    "r30fd4aeb68c9ed3a": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r30fd4aeb68c9ed3a.jpg",
+      "path": "data/covers/r30fd4aeb68c9ed3a.jpg",
+      "sourceUrl": "https://www.edsurge.com/news/schools-think-they-do-a-good-job-communicating-with-families-parents-disagree",
+      "title": "Schools Think They Do a Good Job Communicating With Families. Parents Disagree.",
+      "createdAt": "2026-12-01T02:37:12.458Z",
+      "model": "image-01",
+      "bytes": 311686
+    },
+    "ra5cccb6fd628e3e7": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/ra5cccb6fd628e3e7.jpg",
+      "path": "data/covers/ra5cccb6fd628e3e7.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879828-20261130.htm",
+      "title": "卓健稱部分資料被未經授權查閱不涉健康紀錄 信用卡資料無被查閱",
+      "createdAt": "2026-12-01T02:37:45.613Z",
+      "model": "image-01",
+      "bytes": 249535
+    },
+    "ra7ab5788e8cd3d65": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/ra7ab5788e8cd3d65.jpg",
+      "path": "data/covers/ra7ab5788e8cd3d65.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879845-20261201.htm",
+      "title": "意大利及德國領導人均稱不希望俄烏戰事擴大",
+      "createdAt": "2026-12-01T02:38:12.733Z",
+      "model": "image-01",
+      "bytes": 379578
+    },
+    "re81c8ffa2bf8978b": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/re81c8ffa2bf8978b.jpg",
+      "path": "data/covers/re81c8ffa2bf8978b.jpg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-11-30/dhs-to-sign-security-agreements-in-chile-as-cooperation-deepens",
+      "title": "DHS to Sign Security Agreements in Chile as Cooperation Deepens",
+      "createdAt": "2026-12-01T02:38:38.836Z",
+      "model": "image-01",
+      "bytes": 265093
+    },
+    "rda954116a5cebe85": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rda954116a5cebe85.jpg",
+      "path": "data/covers/rda954116a5cebe85.jpg",
+      "sourceUrl": "https://www.theverge.com/gadgets/1038181/nintendo-switch-2-black-friday-deal-mario-kart-world-bundle-2026-sale",
+      "title": "Nintendo’s Switch 2 console is $50 off for Cyber Monday",
+      "createdAt": "2026-12-01T02:39:02.908Z",
+      "model": "image-01",
+      "bytes": 221253
+    },
+    "rfdd2dc493ae10f42": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rfdd2dc493ae10f42.jpg",
+      "path": "data/covers/rfdd2dc493ae10f42.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879826-20261130.htm",
+      "title": "卓健有資料庫遭未經授權查閱 醫衞局暫停卓健與醫健通系統連接",
+      "createdAt": "2026-12-01T02:39:30.291Z",
+      "model": "image-01",
+      "bytes": 306127
+    },
+    "ra041d9a79b64d38f": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/ra041d9a79b64d38f.jpg",
+      "path": "data/covers/ra041d9a79b64d38f.jpg",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+      "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+      "createdAt": "2026-12-01T02:39:57.649Z",
+      "model": "image-01",
+      "bytes": 371337
     }
   },
   "lastRun": {
     "ok": 12,
     "fail": 0,
-    "need": 211,
+    "need": 229,
     "tried": 12,
     "quotaHit": false,
     "pool": 700,
-    "dailyCount": 24,
+    "dailyCount": 12,
     "dailyMax": 72,
-    "dailyKey": "2026-11-30"
+    "dailyKey": "2026-12-01"
   },
-  "dailyKey": "2026-11-30",
-  "dailyCount": 24
+  "dailyKey": "2026-12-01",
+  "dailyCount": 12
 }
