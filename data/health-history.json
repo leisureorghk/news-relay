@@ -84,7 +84,53 @@
         "s25: trustScore 0.81 → 0.82（穩定）",
         "s26: trustScore 0.81 → 0.82（穩定）"
       ]
+    },
+    {
+      "at": "2026-12-01T22:26:05.705Z",
+      "averageScore": 59,
+      "enabledCount": 38,
+      "disabledCount": 8,
+      "actions": [
+        "s6: trustScore 0.76 → 0.74（Google 解原文偏弱）",
+        "s7: trustScore 0.9 → 0.91（穩定）",
+        "s8: trustScore 0.88 → 0.89（穩定）",
+        "s9: trustScore 0.72 → 0.73（穩定）",
+        "s10: trustScore 0.61 → 0.59（Google 解原文偏弱）",
+        "s11: trustScore 0.63 → 0.61（Google 解原文偏弱）",
+        "s12: trustScore 0.74 → 0.75（穩定）",
+        "s13: trustScore 0.77 → 0.78（穩定）",
+        "s14: trustScore 0.78 → 0.79（穩定）",
+        "s15: trustScore 0.88 → 0.89（穩定）",
+        "s16: trustScore 0.71 → 0.72（穩定）",
+        "s17: trustScore 0.8 → 0.81（穩定）",
+        "s18: trustScore 0.86 → 0.87（穩定）",
+        "s19: trustScore 0.89 → 0.9（穩定）",
+        "s20: trustScore 0.8 → 0.81（穩定）",
+        "s21: trustScore 0.65 → 0.63（Google 解原文偏弱）",
+        "s22: trustScore 0.65 → 0.63（Google 解原文偏弱）",
+        "s23: trustScore 0.67 → 0.65（Google 解原文偏弱）",
+        "s24: trustScore 0.68 → 0.66（Google 解原文偏弱）",
+        "s27: 停用來源（主／備皆不可用）",
+        "s28: trustScore 0.88 → 0.89（穩定）",
+        "s29: trustScore 0.82 → 0.83（穩定）",
+        "s30: 停用來源（主／備皆不可用）",
+        "s32: trustScore 0.84 → 0.85（穩定）",
+        "s33: 標記 softBlock（主源不穩、備援可用）",
+        "s34: 停用來源（主／備皆不可用）",
+        "s35: trustScore 0.88 → 0.89（穩定）",
+        "s36: 停用來源（主／備皆不可用）",
+        "s37: 停用來源（主／備皆不可用）",
+        "s38: trustScore 0.9 → 0.91（穩定）",
+        "s39: trustScore 0.8 → 0.81（穩定）",
+        "s40: 停用來源（主／備皆不可用）",
+        "s41: 停用來源（主／備皆不可用）",
+        "s42: 標記 softBlock（主源不穩、備援可用）",
+        "s43: 標記 softBlock（主源不穩、備援可用）",
+        "s44: 停用來源（主／備皆不可用）",
+        "s45: trustScore 0.8 → 0.81（穩定）",
+        "s46: trustScore 0.88 → 0.89（穩定）"
+      ]
     }
   ],
-  "updatedAt": "2026-11-18T05:12:48.780Z"
+  "updatedAt": "2026-12-01T22:26:05.705Z"
 }
