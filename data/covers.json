@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T22:55:55.623Z",
+  "generatedAt": "2026-12-02T21:49:19.214Z",
   "baseUrl": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers",
-  "count": 26,
+  "count": 38,
   "items": {
     "r8a571cafd7ec581d": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r8a571cafd7ec581d.jpg",
@@ -236,19 +236,127 @@
       "createdAt": "2026-12-01T22:55:55.121Z",
       "model": "image-01",
       "bytes": 272971
+    },
+    "rd5b833cb9fd8eb80": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rd5b833cb9fd8eb80.jpg",
+      "path": "data/covers/rd5b833cb9fd8eb80.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879953-20261201.htm",
+      "title": "食環署巡視逾120間較高風險食物業處所 提16宗檢控",
+      "createdAt": "2026-12-02T21:43:40.953Z",
+      "model": "image-01",
+      "bytes": 369888
+    },
+    "r740be6406b2e8d4b": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r740be6406b2e8d4b.jpg",
+      "path": "data/covers/r740be6406b2e8d4b.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879970-20261202.htm",
+      "title": "英國駐烏大使官邸被俄空襲彈片擊中 召見俄駐英使館臨時代辦",
+      "createdAt": "2026-12-02T21:44:08.191Z",
+      "model": "image-01",
+      "bytes": 369217
+    },
+    "rdbf89d35635ab5ec": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rdbf89d35635ab5ec.jpg",
+      "path": "data/covers/rdbf89d35635ab5ec.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879974-20261202.htm",
+      "title": "紐約期金低收1% 受美元上升拖累",
+      "createdAt": "2026-12-02T21:44:34.822Z",
+      "model": "image-01",
+      "bytes": 328060
+    },
+    "rd125993f4f8665a8": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rd125993f4f8665a8.jpg",
+      "path": "data/covers/rd125993f4f8665a8.jpg",
+      "sourceUrl": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
+      "title": "Best Buy is selling physical movies in stores again",
+      "createdAt": "2026-12-02T21:45:04.055Z",
+      "model": "image-01",
+      "bytes": 287075
+    },
+    "ref5a33fbe739c92a": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/ref5a33fbe739c92a.jpg",
+      "path": "data/covers/ref5a33fbe739c92a.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879952-20261201.htm",
+      "title": "環境局稱有食環署人員涉嫌騙取批准暫離崗位不可接受 已指示報警",
+      "createdAt": "2026-12-02T21:45:32.799Z",
+      "model": "image-01",
+      "bytes": 324960
+    },
+    "r541a0a6a7a9c0675": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r541a0a6a7a9c0675.jpg",
+      "path": "data/covers/r541a0a6a7a9c0675.jpg",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/1/el-salvador-holds-second-mass-trial-for-hundreds-of-suspected-gang-members?traffic_source=rss",
+      "title": "El Salvador holds second mass trial for hundreds of suspected gang members",
+      "createdAt": "2026-12-02T21:46:01.742Z",
+      "model": "image-01",
+      "bytes": 271611
+    },
+    "r6b3f2725ece8f037": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r6b3f2725ece8f037.jpg",
+      "path": "data/covers/r6b3f2725ece8f037.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879978-20261202.htm",
+      "title": "美股延續升勢 道指升111點 納指高收逾1%",
+      "createdAt": "2026-12-02T21:46:27.110Z",
+      "model": "image-01",
+      "bytes": 270139
+    },
+    "r3e9b1606145f06d4": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r3e9b1606145f06d4.jpg",
+      "path": "data/covers/r3e9b1606145f06d4.jpg",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "createdAt": "2026-12-02T21:46:54.931Z",
+      "model": "image-01",
+      "bytes": 260190
+    },
+    "rac58046431281445": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rac58046431281445.jpg",
+      "path": "data/covers/rac58046431281445.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879950-20261201.htm",
+      "title": "競委會稱雙軌制下警方或廉署針對較嚴重案件進行刑事調查",
+      "createdAt": "2026-12-02T21:47:19.873Z",
+      "model": "image-01",
+      "bytes": 460281
+    },
+    "r854235a40bb3e6e9": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r854235a40bb3e6e9.jpg",
+      "path": "data/covers/r854235a40bb3e6e9.jpg",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions?traffic_source=rss",
+      "title": "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions",
+      "createdAt": "2026-12-02T21:47:45.684Z",
+      "model": "image-01",
+      "bytes": 273637
+    },
+    "ra82ecb3c365862f8": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/ra82ecb3c365862f8.jpg",
+      "path": "data/covers/ra82ecb3c365862f8.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/crypto-may-have-grown-up-but-the-trump-token-crash-shows-a-wild-west-flavor-remains-.html",
+      "title": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
+      "createdAt": "2026-12-02T21:48:14.119Z",
+      "model": "image-01",
+      "bytes": 291954
+    },
+    "r2fc0e052da0ddabd": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r2fc0e052da0ddabd.jpg",
+      "path": "data/covers/r2fc0e052da0ddabd.jpg",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "createdAt": "2026-12-02T21:49:18.713Z",
+      "model": "image-01",
+      "bytes": 361700
     }
   },
   "lastRun": {
     "ok": 12,
     "fail": 0,
-    "need": 242,
+    "need": 230,
     "tried": 12,
     "quotaHit": false,
     "pool": 700,
     "dailyCount": 12,
     "dailyMax": 72,
-    "dailyKey": "2026-12-02"
+    "dailyKey": "2026-12-03"
   },
-  "dailyKey": "2026-12-02",
+  "dailyKey": "2026-12-03",
   "dailyCount": 12
 }
