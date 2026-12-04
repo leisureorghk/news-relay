@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T01:18:58.902Z",
+  "generatedAt": "2026-12-04T14:00:02.907Z",
   "baseUrl": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers",
-  "count": 50,
+  "count": 62,
   "items": {
     "r8a571cafd7ec581d": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r8a571cafd7ec581d.jpg",
@@ -452,19 +452,127 @@
       "createdAt": "2026-12-04T01:18:58.402Z",
       "model": "image-01",
       "bytes": 286547
+    },
+    "r111ad4b3c9ebaf0e": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r111ad4b3c9ebaf0e.jpg",
+      "path": "data/covers/r111ad4b3c9ebaf0e.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879941-20261201.htm",
+      "title": "政府擬為三千個機構提供一次免費AI掃描",
+      "createdAt": "2026-12-04T13:55:07.314Z",
+      "model": "image-01",
+      "bytes": 419554
+    },
+    "r5a70feceb7389b65": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r5a70feceb7389b65.jpg",
+      "path": "data/covers/r5a70feceb7389b65.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879969-20261202.htm",
+      "title": "艾森科特稱所在陣營政黨就組閣達成協議",
+      "createdAt": "2026-12-04T13:55:33.258Z",
+      "model": "image-01",
+      "bytes": 369125
+    },
+    "r31a9fb75daf42feb": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r31a9fb75daf42feb.jpg",
+      "path": "data/covers/r31a9fb75daf42feb.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+      "title": "BAAJA permitting bill speeds towards Trump&apos;s desk after crucial House vote",
+      "createdAt": "2026-12-04T13:55:58.763Z",
+      "model": "image-01",
+      "bytes": 267656
+    },
+    "ra8f31b29eec480b2": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/ra8f31b29eec480b2.jpg",
+      "path": "data/covers/ra8f31b29eec480b2.jpg",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "createdAt": "2026-12-04T13:56:24.578Z",
+      "model": "image-01",
+      "bytes": 331301
+    },
+    "r0bc1c51e93755724": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r0bc1c51e93755724.jpg",
+      "path": "data/covers/r0bc1c51e93755724.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879939-20261201.htm",
+      "title": "樹仁大學及義工配對平台「社職」資料外洩",
+      "createdAt": "2026-12-04T13:56:53.760Z",
+      "model": "image-01",
+      "bytes": 387570
+    },
+    "r3f05bacfde0f0d37": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r3f05bacfde0f0d37.jpg",
+      "path": "data/covers/r3f05bacfde0f0d37.jpg",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/1/paraguays-former-first-lady-arrested-over-ueno-bank-scandal?traffic_source=rss",
+      "title": "Paraguay’s former first lady arrested over Ueno Bank scandal",
+      "createdAt": "2026-12-04T13:57:22.071Z",
+      "model": "image-01",
+      "bytes": 315605
+    },
+    "r0b7093a6463e7778": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r0b7093a6463e7778.jpg",
+      "path": "data/covers/r0b7093a6463e7778.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
+      "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
+      "createdAt": "2026-12-04T13:57:49.725Z",
+      "model": "image-01",
+      "bytes": 243205
+    },
+    "r5327cc979e0e17f3": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r5327cc979e0e17f3.jpg",
+      "path": "data/covers/r5327cc979e0e17f3.jpg",
+      "sourceUrl": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright",
+      "title": "GTA 6 and the Weaponization of Copyright",
+      "createdAt": "2026-12-04T13:58:16.809Z",
+      "model": "image-01",
+      "bytes": 275730
+    },
+    "rcea506f027abd332": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rcea506f027abd332.jpg",
+      "path": "data/covers/rcea506f027abd332.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879940-20261201.htm",
+      "title": "李家超：申訴渠道是市民和政府的橋樑",
+      "createdAt": "2026-12-04T13:58:45.311Z",
+      "model": "image-01",
+      "bytes": 381643
+    },
+    "rf3550fc2f9c3c7ed": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rf3550fc2f9c3c7ed.jpg",
+      "path": "data/covers/rf3550fc2f9c3c7ed.jpg",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/1/heavy-rain-pummels-california-in-us-as-millions-face-flood-risk?traffic_source=rss",
+      "title": "Heavy rain pummels California in US as millions face flood risk",
+      "createdAt": "2026-12-04T13:59:11.632Z",
+      "model": "image-01",
+      "bytes": 259843
+    },
+    "ra4c8c746b8b96c73": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/ra4c8c746b8b96c73.jpg",
+      "path": "data/covers/ra4c8c746b8b96c73.jpg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-01/vale-sets-sights-on-joining-copper-s-exclusive-million-ton-club",
+      "title": "Vale Sets Sights on Joining Copper’s Exclusive Million-Ton Club",
+      "createdAt": "2026-12-04T13:59:37.145Z",
+      "model": "image-01",
+      "bytes": 216447
+    },
+    "rc88b9a99d42133e7": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rc88b9a99d42133e7.jpg",
+      "path": "data/covers/rc88b9a99d42133e7.jpg",
+      "sourceUrl": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+      "title": "Unnatural Maths",
+      "createdAt": "2026-12-04T14:00:02.406Z",
+      "model": "image-01",
+      "bytes": 404205
     }
   },
   "lastRun": {
     "ok": 12,
     "fail": 0,
-    "need": 218,
+    "need": 206,
     "tried": 12,
     "quotaHit": false,
     "pool": 700,
-    "dailyCount": 12,
+    "dailyCount": 24,
     "dailyMax": 72,
     "dailyKey": "2026-12-04"
   },
   "dailyKey": "2026-12-04",
-  "dailyCount": 12
+  "dailyCount": 24
 }
