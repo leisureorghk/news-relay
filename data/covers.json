@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T21:49:19.214Z",
+  "generatedAt": "2026-12-04T01:18:58.902Z",
   "baseUrl": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers",
-  "count": 38,
+  "count": 50,
   "items": {
     "r8a571cafd7ec581d": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r8a571cafd7ec581d.jpg",
@@ -344,19 +344,127 @@
       "createdAt": "2026-12-02T21:49:18.713Z",
       "model": "image-01",
       "bytes": 361700
+    },
+    "r21340b500dbb41e9": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r21340b500dbb41e9.jpg",
+      "path": "data/covers/r21340b500dbb41e9.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879947-20261201.htm",
+      "title": "政府倡修例收緊狗隻管束 未牽引狗隻而咬人可罰款10萬監禁1年",
+      "createdAt": "2026-12-04T01:13:57.490Z",
+      "model": "image-01",
+      "bytes": 310892
+    },
+    "rae4a90909f0e16bc": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rae4a90909f0e16bc.jpg",
+      "path": "data/covers/rae4a90909f0e16bc.jpg",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/1/nvidia-ceo-tells-congress-he-did-nothing-wrong?traffic_source=rss",
+      "title": "Nvidia CEO tells Congress he did nothing wrong",
+      "createdAt": "2026-12-04T01:14:26.778Z",
+      "model": "image-01",
+      "bytes": 300341
+    },
+    "r33d06db738ad2b10": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r33d06db738ad2b10.jpg",
+      "path": "data/covers/r33d06db738ad2b10.jpg",
+      "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-01/trabuco-acena-ao-mercado-com-promessa-de-fiscal-video",
+      "title": "Trabuco acena ao mercado com promessa de disciplina fiscal",
+      "createdAt": "2026-12-04T01:14:51.831Z",
+      "model": "image-01",
+      "bytes": 285097
+    },
+    "r9e1fcc7c5f7a93b2": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r9e1fcc7c5f7a93b2.jpg",
+      "path": "data/covers/r9e1fcc7c5f7a93b2.jpg",
+      "sourceUrl": "https://caveman.so/news/introducing-caveling-2-mini",
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "createdAt": "2026-12-04T01:15:18.519Z",
+      "model": "image-01",
+      "bytes": 284119
+    },
+    "re854d1ab93350306": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/re854d1ab93350306.jpg",
+      "path": "data/covers/re854d1ab93350306.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879945-20261201.htm",
+      "title": "義工配對平台「社職」部分個人資被未經授權查閱 涉姓名及電話等",
+      "createdAt": "2026-12-04T01:15:47.055Z",
+      "model": "image-01",
+      "bytes": 293485
+    },
+    "r105c22c4fb6e6582": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r105c22c4fb6e6582.jpg",
+      "path": "data/covers/r105c22c4fb6e6582.jpg",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/1/can-a-progressive-born-in-gaza-unseat-pro-israel-senator-john-fetterman?traffic_source=rss",
+      "title": "Can a progressive born in Gaza unseat pro-Israel Senator John Fetterman?",
+      "createdAt": "2026-12-04T01:16:16.579Z",
+      "model": "image-01",
+      "bytes": 334482
+    },
+    "rc42307bd7618f895": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rc42307bd7618f895.jpg",
+      "path": "data/covers/rc42307bd7618f895.jpg",
+      "sourceUrl": "https://www.cnbc.com/investingclub/2026/12/01/its-a-new-era-for-nvidia-as-jensen-huang-testifies-during-the-chipmakers-splashy-conference.html",
+      "title": "It&apos;s a new era for Nvidia as Jensen Huang testifies during the chipmaker&apos;s splashy conference",
+      "createdAt": "2026-12-04T01:16:45.772Z",
+      "model": "image-01",
+      "bytes": 300186
+    },
+    "r6f323e2fba3cfa03": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r6f323e2fba3cfa03.jpg",
+      "path": "data/covers/r6f323e2fba3cfa03.jpg",
+      "sourceUrl": "https://github.com/Zaneham/jovial-compiler",
+      "title": "Jovial J73 Compiler",
+      "createdAt": "2026-12-04T01:17:12.439Z",
+      "model": "image-01",
+      "bytes": 278184
+    },
+    "r4907b21cb6f27433": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r4907b21cb6f27433.jpg",
+      "path": "data/covers/r4907b21cb6f27433.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879942-20261201.htm",
+      "title": "亞洲體育律師協會將落戶香港",
+      "createdAt": "2026-12-04T01:17:39.913Z",
+      "model": "image-01",
+      "bytes": 489608
+    },
+    "rd276ae5e1ffb7338": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rd276ae5e1ffb7338.jpg",
+      "path": "data/covers/rd276ae5e1ffb7338.jpg",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/1/who-is-chuck-schumer-us-senate-majority-leader?traffic_source=rss",
+      "title": "Who is Chuck Schumer, US Senate majority leader?",
+      "createdAt": "2026-12-04T01:18:04.916Z",
+      "model": "image-01",
+      "bytes": 282506
+    },
+    "r22a8bfaf0d590cb7": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r22a8bfaf0d590cb7.jpg",
+      "path": "data/covers/r22a8bfaf0d590cb7.jpg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-01/traders-place-big-options-bet-on-fed-cuts-as-soon-as-late-2027",
+      "title": "Traders Place Big Options Bet on Fed Cuts as Soon as Late 2027",
+      "createdAt": "2026-12-04T01:18:31.215Z",
+      "model": "image-01",
+      "bytes": 234873
+    },
+    "rc9c6f1d048f775e0": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rc9c6f1d048f775e0.jpg",
+      "path": "data/covers/rc9c6f1d048f775e0.jpg",
+      "sourceUrl": "https://www.sltrib.com/annual-report-2026",
+      "title": "We detail the cost of a story, and how it's gone since we removed the paywall",
+      "createdAt": "2026-12-04T01:18:58.402Z",
+      "model": "image-01",
+      "bytes": 286547
     }
   },
   "lastRun": {
     "ok": 12,
     "fail": 0,
-    "need": 230,
+    "need": 218,
     "tried": 12,
     "quotaHit": false,
     "pool": 700,
     "dailyCount": 12,
     "dailyMax": 72,
-    "dailyKey": "2026-12-03"
+    "dailyKey": "2026-12-04"
   },
-  "dailyKey": "2026-12-03",
+  "dailyKey": "2026-12-04",
   "dailyCount": 12
 }
