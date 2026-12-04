@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T14:00:02.907Z",
+  "generatedAt": "2026-12-04T23:26:00.489Z",
   "baseUrl": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers",
-  "count": 62,
+  "count": 74,
   "items": {
     "r8a571cafd7ec581d": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r8a571cafd7ec581d.jpg",
@@ -560,19 +560,127 @@
       "createdAt": "2026-12-04T14:00:02.406Z",
       "model": "image-01",
       "bytes": 404205
+    },
+    "rd809cbd26b62883a": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rd809cbd26b62883a.jpg",
+      "path": "data/covers/rd809cbd26b62883a.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879937-20261201.htm",
+      "title": "【重溫】2026年12月1日新聞天地",
+      "createdAt": "2026-12-04T23:20:57.271Z",
+      "model": "image-01",
+      "bytes": 407270
+    },
+    "r1606327dcaf77ea0": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r1606327dcaf77ea0.jpg",
+      "path": "data/covers/r1606327dcaf77ea0.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879967-20261202.htm",
+      "title": "北約秘書長呂特稱成員國尚未就烏克蘭入約達成共識",
+      "createdAt": "2026-12-04T23:21:25.343Z",
+      "model": "image-01",
+      "bytes": 321614
+    },
+    "r0e2c6ec7f6fda858": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r0e2c6ec7f6fda858.jpg",
+      "path": "data/covers/r0e2c6ec7f6fda858.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879972-20261202.htm",
+      "title": "油價升近5% 布蘭特期油逼近95美元",
+      "createdAt": "2026-12-04T23:21:53.778Z",
+      "model": "image-01",
+      "bytes": 265087
+    },
+    "r03e9c4282424de8c": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r03e9c4282424de8c.jpg",
+      "path": "data/covers/r03e9c4282424de8c.jpg",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden",
+      "title": "There&#8217;s a lot of open-source robotics data all of a sudden",
+      "createdAt": "2026-12-04T23:22:20.312Z",
+      "model": "image-01",
+      "bytes": 275532
+    },
+    "r6bfbd3909eb08e23": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r6bfbd3909eb08e23.jpg",
+      "path": "data/covers/r6bfbd3909eb08e23.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879936-20261201.htm",
+      "title": "司徒拔道港安醫院網站疑遭未經授權存取 涉逾千病人資料",
+      "createdAt": "2026-12-04T23:22:46.060Z",
+      "model": "image-01",
+      "bytes": 211214
+    },
+    "r4e0a292754c5e3c8": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r4e0a292754c5e3c8.jpg",
+      "path": "data/covers/r4e0a292754c5e3c8.jpg",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s?traffic_source=rss",
+      "title": "Trump says Turkiye will give up Russian defence systems and get F-35s",
+      "createdAt": "2026-12-04T23:23:12.687Z",
+      "model": "image-01",
+      "bytes": 305351
+    },
+    "r310ee7c52f786dea": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r310ee7c52f786dea.jpg",
+      "path": "data/covers/r310ee7c52f786dea.jpg",
+      "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-01/marvell-raises-revenue-outlook-closing-bell-video",
+      "title": "Marvell Raises Revenue Outlook as AI Chip Stocks Extend Three-Day Rally | Closing Bell",
+      "createdAt": "2026-12-04T23:23:41.144Z",
+      "model": "image-01",
+      "bytes": 235342
+    },
+    "r97a4e240fcd40466": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r97a4e240fcd40466.jpg",
+      "path": "data/covers/r97a4e240fcd40466.jpg",
+      "sourceUrl": "https://www.theverge.com/report/1048298/mlb-union-negotiations-salary-cap-influencers-ads",
+      "title": "On the eve of a lockout, MLB is running influencer-driven pro-salary cap ads",
+      "createdAt": "2026-12-04T23:24:07.957Z",
+      "model": "image-01",
+      "bytes": 375220
+    },
+    "r0b12261a9833d458": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r0b12261a9833d458.jpg",
+      "path": "data/covers/r0b12261a9833d458.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879934-20261201.htm",
+      "title": "競委會稱重點打擊樓宇維修反競爭行為 正調查6宗案件涉百間公司",
+      "createdAt": "2026-12-04T23:24:34.690Z",
+      "model": "image-01",
+      "bytes": 332447
+    },
+    "rf58756b4440205a5": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rf58756b4440205a5.jpg",
+      "path": "data/covers/rf58756b4440205a5.jpg",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/1/protests-erupt-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+      "title": "Protests erupt in Beirut over Hezbollah explosives case",
+      "createdAt": "2026-12-04T23:25:01.239Z",
+      "model": "image-01",
+      "bytes": 262365
+    },
+    "r4def8aceb40d1de3": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r4def8aceb40d1de3.jpg",
+      "path": "data/covers/r4def8aceb40d1de3.jpg",
+      "sourceUrl": "https://www.bloomberg.com/news/newsletters/2026-12-01/zoltan-pozsar-says-the-ai-trade-is-getting-tapered",
+      "title": "Zoltan Pozsar Says the AI Trade Is Getting Tapered",
+      "createdAt": "2026-12-04T23:25:30.068Z",
+      "model": "image-01",
+      "bytes": 354356
+    },
+    "r4822dfb62624bd1a": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r4822dfb62624bd1a.jpg",
+      "path": "data/covers/r4822dfb62624bd1a.jpg",
+      "sourceUrl": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "createdAt": "2026-12-04T23:25:59.988Z",
+      "model": "image-01",
+      "bytes": 314342
     }
   },
   "lastRun": {
     "ok": 12,
     "fail": 0,
-    "need": 206,
+    "need": 194,
     "tried": 12,
     "quotaHit": false,
     "pool": 700,
-    "dailyCount": 24,
+    "dailyCount": 12,
     "dailyMax": 72,
-    "dailyKey": "2026-12-04"
+    "dailyKey": "2026-12-05"
   },
-  "dailyKey": "2026-12-04",
-  "dailyCount": 24
+  "dailyKey": "2026-12-05",
+  "dailyCount": 12
 }
