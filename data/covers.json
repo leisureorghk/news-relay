@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T08:07:17.952Z",
+  "generatedAt": "2026-12-05T17:23:31.300Z",
   "baseUrl": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers",
-  "count": 86,
+  "count": 98,
   "items": {
     "r8a571cafd7ec581d": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r8a571cafd7ec581d.jpg",
@@ -776,19 +776,127 @@
       "createdAt": "2026-12-05T08:07:17.451Z",
       "model": "image-01",
       "bytes": 304096
+    },
+    "r98a3dd1680f552a9": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r98a3dd1680f552a9.jpg",
+      "path": "data/covers/r98a3dd1680f552a9.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879929-20261201.htm",
+      "title": "男子報案稱於紅磡被兩人搶走藏有名錶行李箱",
+      "createdAt": "2026-12-05T17:18:31.323Z",
+      "model": "image-01",
+      "bytes": 348851
+    },
+    "rf4c5f0c53dd0188c": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rf4c5f0c53dd0188c.jpg",
+      "path": "data/covers/rf4c5f0c53dd0188c.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879966-20261202.htm",
+      "title": "舒默連任美國會參議院民主黨領袖 特朗普稱實至名歸",
+      "createdAt": "2026-12-05T17:19:03.072Z",
+      "model": "image-01",
+      "bytes": 319311
+    },
+    "r2e02565fa7112a9d": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r2e02565fa7112a9d.jpg",
+      "path": "data/covers/r2e02565fa7112a9d.jpg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-01/nyc-approves-bonds-to-raze-and-rebuild-chelsea-public-housing",
+      "title": "NYC Approves Bonds to Raze and Rebuild Chelsea Public Housing",
+      "createdAt": "2026-12-05T17:19:27.803Z",
+      "model": "image-01",
+      "bytes": 332554
+    },
+    "r4fb19e41d8a79f3b": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r4fb19e41d8a79f3b.jpg",
+      "path": "data/covers/r4fb19e41d8a79f3b.jpg",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "createdAt": "2026-12-05T17:19:54.431Z",
+      "model": "image-01",
+      "bytes": 371086
+    },
+    "r20f64155447c4550": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r20f64155447c4550.jpg",
+      "path": "data/covers/r20f64155447c4550.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879927-20261201.htm",
+      "title": "法官引導蔡天鳳案陪審團 先裁定是否有殺人計劃再思考各被告角色",
+      "createdAt": "2026-12-05T17:20:21.497Z",
+      "model": "image-01",
+      "bytes": 375482
+    },
+    "ree06544ad6ef9b32": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/ree06544ad6ef9b32.jpg",
+      "path": "data/covers/ree06544ad6ef9b32.jpg",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/1/14-years-after-sandy-hook-could-us-assault-weapons-bans-be-overturned?traffic_source=rss",
+      "title": "14 years after Sandy Hook, could US assault weapons bans be overturned?",
+      "createdAt": "2026-12-05T17:20:51.553Z",
+      "model": "image-01",
+      "bytes": 306589
+    },
+    "r56e830a6a278389f": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r56e830a6a278389f.jpg",
+      "path": "data/covers/r56e830a6a278389f.jpg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-01/cd-r-s-cornerstone-eyes-chapter-11-to-execute-restructuring-plan",
+      "title": "CD&R’s Cornerstone Eyes Chapter 11 to Execute Restructuring Plan",
+      "createdAt": "2026-12-05T17:21:18.413Z",
+      "model": "image-01",
+      "bytes": 312751
+    },
+    "rb8aa0b739a13f31e": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rb8aa0b739a13f31e.jpg",
+      "path": "data/covers/rb8aa0b739a13f31e.jpg",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale",
+      "title": "Meta&#8217;s Muse Charm is officially on sale",
+      "createdAt": "2026-12-05T17:21:45.468Z",
+      "model": "image-01",
+      "bytes": 313587
+    },
+    "r69e95f61227fea26": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r69e95f61227fea26.jpg",
+      "path": "data/covers/r69e95f61227fea26.jpg",
+      "sourceUrl": "https://hk.news.yahoo.com/%E8%BB%8Acam%E7%9B%B4%E6%93%8A%EF%BC%9A%E7%B4%85%E7%A3%A1%E5%A4%96%E7%B1%8D%E6%BC%A2%E8%A1%97%E9%A0%AD%E9%81%87%E5%8A%AB-%E9%81%AD%E5%88%80%E5%8C%AA%E6%90%B6%E8%B5%B0%E8%BC%89200%E5%90%8D%E9%8C%B6%E8%A1%8C%E6%9D%8E%E7%AF%8B-135258593.html",
+      "title": "車Cam直擊：紅磡外籍漢街頭遇劫 遭刀匪搶走載200名錶行李篋",
+      "createdAt": "2026-12-05T17:22:12.909Z",
+      "model": "image-01",
+      "bytes": 314455
+    },
+    "raca6f468fe977faa": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/raca6f468fe977faa.jpg",
+      "path": "data/covers/raca6f468fe977faa.jpg",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/1/aje-onl-nf_russia-and-pakistan-seek-to-expand-economic-ties-011226?traffic_source=rss",
+      "title": "Russia and Pakistan seek to expand economic cooperation",
+      "createdAt": "2026-12-05T17:22:39.663Z",
+      "model": "image-01",
+      "bytes": 279181
+    },
+    "rcdb0912366ab5e27": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rcdb0912366ab5e27.jpg",
+      "path": "data/covers/rcdb0912366ab5e27.jpg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-01/south-africa-central-bank-to-free-up-billions-to-boost-short-term-funding",
+      "title": "South Africa Central Bank Moves to Unlock Billions for Short-Term Funding",
+      "createdAt": "2026-12-05T17:23:04.624Z",
+      "model": "image-01",
+      "bytes": 259856
+    },
+    "rbae45f4f594392d8": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rbae45f4f594392d8.jpg",
+      "path": "data/covers/rbae45f4f594392d8.jpg",
+      "sourceUrl": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+      "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+      "createdAt": "2026-12-05T17:23:30.799Z",
+      "model": "image-01",
+      "bytes": 366764
     }
   },
   "lastRun": {
     "ok": 12,
     "fail": 0,
-    "need": 182,
+    "need": 170,
     "tried": 12,
     "quotaHit": false,
     "pool": 700,
-    "dailyCount": 24,
+    "dailyCount": 12,
     "dailyMax": 72,
-    "dailyKey": "2026-12-05"
+    "dailyKey": "2026-12-06"
   },
-  "dailyKey": "2026-12-05",
-  "dailyCount": 24
+  "dailyKey": "2026-12-06",
+  "dailyCount": 12
 }
