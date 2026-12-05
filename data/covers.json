@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T23:26:00.489Z",
+  "generatedAt": "2026-12-05T08:07:17.952Z",
   "baseUrl": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers",
-  "count": 74,
+  "count": 86,
   "items": {
     "r8a571cafd7ec581d": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r8a571cafd7ec581d.jpg",
@@ -668,19 +668,127 @@
       "createdAt": "2026-12-04T23:25:59.988Z",
       "model": "image-01",
       "bytes": 314342
+    },
+    "rb88c96bce079ac0d": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rb88c96bce079ac0d.jpg",
+      "path": "data/covers/rb88c96bce079ac0d.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879933-20261201.htm",
+      "title": "一批日本宮城縣製造燒魚食品疑違食物安全命令 已被食安中心封存",
+      "createdAt": "2026-12-05T08:02:14.866Z",
+      "model": "image-01",
+      "bytes": 324350
+    },
+    "r2aa5a49138534fe5": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r2aa5a49138534fe5.jpg",
+      "path": "data/covers/r2aa5a49138534fe5.jpg",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/1/very-good-conversation-eisenkot-and-trump-speak-by-phone-2?traffic_source=rss",
+      "title": "‘Very good conversation’: Eisenkot and Trump speak by phone",
+      "createdAt": "2026-12-05T08:02:41.931Z",
+      "model": "image-01",
+      "bytes": 366572
+    },
+    "rffe7c0f932d078e4": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rffe7c0f932d078e4.jpg",
+      "path": "data/covers/rffe7c0f932d078e4.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879971-20261202.htm",
+      "title": "英法德股市高收逾0.7%",
+      "createdAt": "2026-12-05T08:03:06.300Z",
+      "model": "image-01",
+      "bytes": 309221
+    },
+    "r760390aa5439acbd": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r760390aa5439acbd.jpg",
+      "path": "data/covers/r760390aa5439acbd.jpg",
+      "sourceUrl": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "title": "Bacteria Linked to Inflammatory Bowel Disease Identified with Help from Gamers",
+      "createdAt": "2026-12-05T08:03:34.889Z",
+      "model": "image-01",
+      "bytes": 231381
+    },
+    "r88db56b357d82659": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r88db56b357d82659.jpg",
+      "path": "data/covers/r88db56b357d82659.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879931-20261201.htm",
+      "title": "立法會專題研討會探討將早前赴京學習成果轉化為履職實效",
+      "createdAt": "2026-12-05T08:04:01.011Z",
+      "model": "image-01",
+      "bytes": 389191
+    },
+    "r7d4ab3eced7f55f0": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r7d4ab3eced7f55f0.jpg",
+      "path": "data/covers/r7d4ab3eced7f55f0.jpg",
+      "sourceUrl": "https://www.aljazeera.com/economy/2026/12/1/us-supreme-court-split-over-alaskas-seizure-of-plane-for-smuggled-beers?traffic_source=rss",
+      "title": "US Supreme Court split over Alaska’s seizure of plane for smuggled beers",
+      "createdAt": "2026-12-05T08:04:31.414Z",
+      "model": "image-01",
+      "bytes": 263954
+    },
+    "re176a30a6876a1e1": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/re176a30a6876a1e1.jpg",
+      "path": "data/covers/re176a30a6876a1e1.jpg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-01/chile-central-bank-chief-says-she-ll-resign-in-february",
+      "title": "Chile Central Bank Chief Says She’ll Resign in February",
+      "createdAt": "2026-12-05T08:05:01.265Z",
+      "model": "image-01",
+      "bytes": 368517
+    },
+    "r49bfad72b372cdbf": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r49bfad72b372cdbf.jpg",
+      "path": "data/covers/r49bfad72b372cdbf.jpg",
+      "sourceUrl": "https://spectrum.ieee.org/sram-memory-z2ram",
+      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "createdAt": "2026-12-05T08:05:29.533Z",
+      "model": "image-01",
+      "bytes": 311134
+    },
+    "rc32bf740e217154a": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rc32bf740e217154a.jpg",
+      "path": "data/covers/rc32bf740e217154a.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879928-20261201.htm",
+      "title": "許正宇：目標2028年內落實以人民幣支付東江水費用",
+      "createdAt": "2026-12-05T08:05:54.488Z",
+      "model": "image-01",
+      "bytes": 329172
+    },
+    "r21008b8183a84289": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r21008b8183a84289.jpg",
+      "path": "data/covers/r21008b8183a84289.jpg",
+      "sourceUrl": "https://www.npr.org/2026/12/01/1112030692/michael-caine-dead",
+      "title": "Michael Caine has died at 93. The British star beguiled audiences for decades",
+      "createdAt": "2026-12-05T08:06:20.462Z",
+      "model": "image-01",
+      "bytes": 327314
+    },
+    "r6fb81023855cfb0d": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r6fb81023855cfb0d.jpg",
+      "path": "data/covers/r6fb81023855cfb0d.jpg",
+      "sourceUrl": "https://www.cnbc.com/select/southwest-companion-pass-credit-card-deadline",
+      "title": "Want a Southwest Companion Pass for 2027? This deadline is less than two weeks away",
+      "createdAt": "2026-12-05T08:06:46.792Z",
+      "model": "image-01",
+      "bytes": 347245
+    },
+    "rb6ef9b4d46bd8e0c": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rb6ef9b4d46bd8e0c.jpg",
+      "path": "data/covers/rb6ef9b4d46bd8e0c.jpg",
+      "sourceUrl": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
+      "title": "Meta is launching a new app to help you find local events",
+      "createdAt": "2026-12-05T08:07:17.451Z",
+      "model": "image-01",
+      "bytes": 304096
     }
   },
   "lastRun": {
     "ok": 12,
     "fail": 0,
-    "need": 194,
+    "need": 182,
     "tried": 12,
     "quotaHit": false,
     "pool": 700,
-    "dailyCount": 12,
+    "dailyCount": 24,
     "dailyMax": 72,
     "dailyKey": "2026-12-05"
   },
   "dailyKey": "2026-12-05",
-  "dailyCount": 12
+  "dailyCount": 24
 }
