@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T17:23:31.300Z",
+  "generatedAt": "2026-12-06T01:51:56.697Z",
   "baseUrl": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers",
-  "count": 98,
+  "count": 110,
   "items": {
     "r8a571cafd7ec581d": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r8a571cafd7ec581d.jpg",
@@ -884,19 +884,127 @@
       "createdAt": "2026-12-05T17:23:30.799Z",
       "model": "image-01",
       "bytes": 366764
+    },
+    "r14d519df525c9b22": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r14d519df525c9b22.jpg",
+      "path": "data/covers/r14d519df525c9b22.jpg",
+      "sourceUrl": "https://hk.news.yahoo.com/%E4%B9%9D%E5%B7%B4%E5%A4%A7%E5%AA%BD%E8%A1%8C%E6%9D%8E%E9%9C%B8%E9%97%9C%E6%84%9B%E5%BA%A7%E8%B6%95%E8%B5%B03%E9%95%B7%E8%80%85-%E9%84%B0%E5%BA%A7%E5%A5%B3%E4%B9%98%E5%AE%A2%E6%8C%BA%E8%BA%AB%E6%89%B9%E9%87%8E%E8%A0%BB-074750361.html",
+      "title": "九巴大媽行李霸關愛座趕走3長者 鄰座女乘客挺身批野蠻(有片)",
+      "createdAt": "2026-12-06T01:46:51.632Z",
+      "model": "image-01",
+      "bytes": 411190
+    },
+    "rf0c5255fc65691ce": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rf0c5255fc65691ce.jpg",
+      "path": "data/covers/rf0c5255fc65691ce.jpg",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/1/independent-team-probes-lead-contamination-after-us-army-iowa-detonations?traffic_source=rss",
+      "title": "Independent team probes lead contamination after US Army Iowa detonations",
+      "createdAt": "2026-12-06T01:47:18.248Z",
+      "model": "image-01",
+      "bytes": 374644
+    },
+    "re74e36ce9f0d6bac": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/re74e36ce9f0d6bac.jpg",
+      "path": "data/covers/re74e36ce9f0d6bac.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+      "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+      "createdAt": "2026-12-06T01:47:43.399Z",
+      "model": "image-01",
+      "bytes": 305747
+    },
+    "r4ce9f0cfae46af75": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r4ce9f0cfae46af75.jpg",
+      "path": "data/covers/r4ce9f0cfae46af75.jpg",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation",
+      "title": "AI data startup Eon raises $250M at $7B valuation",
+      "createdAt": "2026-12-06T01:48:10.724Z",
+      "model": "image-01",
+      "bytes": 303358
+    },
+    "r17d9a2b1cada1fa8": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r17d9a2b1cada1fa8.jpg",
+      "path": "data/covers/r17d9a2b1cada1fa8.jpg",
+      "sourceUrl": "https://hk.news.yahoo.com/%E5%A4%A7%E8%A7%92%E5%92%80%E8%B2%A8%E8%BB%8A%E5%8F%B8%E6%A9%9F%E3%80%8C%E6%90%AC%E8%B5%B0%E3%80%8D%E9%9B%BB%E5%96%AE%E8%BB%8A-%E7%A8%B1%E4%B8%80%E5%A0%B4%E8%AA%A4%E6%9C%83-%E6%B6%89%E5%81%B7%E8%BB%8A%E8%A2%AB%E6%8D%95-010141043.html",
+      "title": "大角咀貨車司機「搬走」電單車 稱一場誤會 涉偷車被捕",
+      "createdAt": "2026-12-06T01:48:39.457Z",
+      "model": "image-01",
+      "bytes": 205841
+    },
+    "r39c25d860634a21f": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r39c25d860634a21f.jpg",
+      "path": "data/covers/r39c25d860634a21f.jpg",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/1/chile-arrests-french-athletes-for-desecrating-archaeological-site?traffic_source=rss",
+      "title": "Chile arrests French athletes for desecrating archaeological site",
+      "createdAt": "2026-12-06T01:49:05.871Z",
+      "model": "image-01",
+      "bytes": 235468
+    },
+    "r05477ce2af14e395": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r05477ce2af14e395.jpg",
+      "path": "data/covers/r05477ce2af14e395.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html",
+      "title": "FAA head links &apos;bad&apos; router installation, faulty cable to nationwide flight halt last month",
+      "createdAt": "2026-12-06T01:49:35.510Z",
+      "model": "image-01",
+      "bytes": 372739
+    },
+    "rbe516a4044216c38": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rbe516a4044216c38.jpg",
+      "path": "data/covers/rbe516a4044216c38.jpg",
+      "sourceUrl": "https://www.theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps",
+      "title": "Wrapped 2026: the annual app recaps are back again",
+      "createdAt": "2026-12-06T01:50:02.753Z",
+      "model": "image-01",
+      "bytes": 337981
+    },
+    "r42c5cce0acd9da5c": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r42c5cce0acd9da5c.jpg",
+      "path": "data/covers/r42c5cce0acd9da5c.jpg",
+      "sourceUrl": "https://hk.news.yahoo.com/%E7%A7%81%E9%9A%B1%E5%85%AC%E7%BD%B2-%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E9%80%9A%E5%A0%B1%E6%8C%89%E5%B9%B4%E5%A2%9E%E9%80%BE%E4%BA%94%E6%88%90-%E5%AD%AB%E6%9D%B1-ai%E7%A7%91%E6%8A%80%E8%87%B4%E9%BB%91%E5%AE%A2%E6%94%BB%E5%8B%A2%E7%84%A1%E9%96%93%E6%96%B7-200000408.html",
+      "title": "私隱公署：資料外洩通報按年增逾五成 孫東：AI科技致黑客攻勢無間斷",
+      "createdAt": "2026-12-06T01:50:35.841Z",
+      "model": "image-01",
+      "bytes": 343941
+    },
+    "r04e2a9571795c72c": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r04e2a9571795c72c.jpg",
+      "path": "data/covers/r04e2a9571795c72c.jpg",
+      "sourceUrl": "https://www.aljazeera.com/sports/2026/12/1/manchester-united-can-protests-and-relegation-threat-lead-to-more-change?traffic_source=rss",
+      "title": "Manchester United: Can protests and relegation threat lead to more change?",
+      "createdAt": "2026-12-06T01:51:02.687Z",
+      "model": "image-01",
+      "bytes": 276567
+    },
+    "rf96e9c55380cf62f": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rf96e9c55380cf62f.jpg",
+      "path": "data/covers/rf96e9c55380cf62f.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+      "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+      "createdAt": "2026-12-06T01:51:30.297Z",
+      "model": "image-01",
+      "bytes": 202055
+    },
+    "r12de523197ac9484": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r12de523197ac9484.jpg",
+      "path": "data/covers/r12de523197ac9484.jpg",
+      "sourceUrl": "https://www.theverge.com/tech/1048174/google-android-17-december-update-drop-sign-to-text-asl",
+      "title": "Android’s December update can tap to share Google Photos and turn ASL into text",
+      "createdAt": "2026-12-06T01:51:56.196Z",
+      "model": "image-01",
+      "bytes": 316468
     }
   },
   "lastRun": {
     "ok": 12,
     "fail": 0,
-    "need": 170,
+    "need": 158,
     "tried": 12,
     "quotaHit": false,
     "pool": 700,
-    "dailyCount": 12,
+    "dailyCount": 24,
     "dailyMax": 72,
     "dailyKey": "2026-12-06"
   },
   "dailyKey": "2026-12-06",
-  "dailyCount": 12
+  "dailyCount": 24
 }
