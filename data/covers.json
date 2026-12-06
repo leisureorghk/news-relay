@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T13:46:15.416Z",
+  "generatedAt": "2026-12-06T22:54:29.981Z",
   "baseUrl": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers",
-  "count": 122,
+  "count": 134,
   "items": {
     "r8a571cafd7ec581d": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r8a571cafd7ec581d.jpg",
@@ -1100,19 +1100,127 @@
       "createdAt": "2026-12-06T13:46:14.915Z",
       "model": "image-01",
       "bytes": 229172
+    },
+    "rd6b562373c8a490d": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rd6b562373c8a490d.jpg",
+      "path": "data/covers/rd6b562373c8a490d.jpg",
+      "sourceUrl": "https://hk.news.yahoo.com/%E5%9C%8B%E9%9A%9B%E5%88%91%E8%AD%A6%E5%A4%A7%E6%9C%83%E6%8F%AD%E5%B9%95-%E6%9D%8E%E5%AE%B6%E8%B6%85-%E8%B7%A8%E5%9C%8B%E5%AE%89%E5%85%A8%E5%A8%81%E8%84%85%E5%A2%9E%E9%A0%88%E8%81%AF%E6%89%8B%E6%87%89%E5%B0%8D-200000890.html",
+      "title": "國際刑警大會揭幕 李家超：跨國安全威脅增須聯手應對",
+      "createdAt": "2026-12-06T22:49:46.226Z",
+      "model": "image-01",
+      "bytes": 372280
+    },
+    "rd1faa819b651a6cd": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rd1faa819b651a6cd.jpg",
+      "path": "data/covers/rd1faa819b651a6cd.jpg",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/1/faa-chief-tells-us-lawmakers-ground-stop-caused-by-bad-installation?traffic_source=rss",
+      "title": "FAA chief tells US lawmakers ground stop caused by bad installation",
+      "createdAt": "2026-12-06T22:50:12.220Z",
+      "model": "image-01",
+      "bytes": 225071
+    },
+    "re8fa367e30d7acf7": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/re8fa367e30d7acf7.jpg",
+      "path": "data/covers/re8fa367e30d7acf7.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/disney-shares-are-nearing-a-once-improbable-milestone.html",
+      "title": "Disney shares are nearing a once-improbable milestone",
+      "createdAt": "2026-12-06T22:50:43.068Z",
+      "model": "image-01",
+      "bytes": 239974
+    },
+    "r2491e55fe45b0cd0": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r2491e55fe45b0cd0.jpg",
+      "path": "data/covers/r2491e55fe45b0cd0.jpg",
+      "sourceUrl": "https://www.aboutamazon.com/amazon-ergo",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "createdAt": "2026-12-06T22:51:07.756Z",
+      "model": "image-01",
+      "bytes": 332723
+    },
+    "r700e326875935771": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r700e326875935771.jpg",
+      "path": "data/covers/r700e326875935771.jpg",
+      "sourceUrl": "https://hk.news.yahoo.com/%E9%81%BA%E6%86%BE%E7%AC%AC%E4%BA%94%E6%B3%A2%E5%89%8D%E5%80%A1%E5%AE%B6%E5%B1%85%E9%9A%94%E9%9B%A2%E9%81%AD%E6%8B%92-%E8%8C%83%E9%B4%BB%E9%BD%A1%E5%AF%84%E8%AA%9E%E7%B9%BC%E4%BB%BB%E4%BA%BA%E7%B6%AD%E6%8C%81%E5%A3%AB%E6%B0%A3-200000971.html",
+      "title": "遺憾第五波前倡家居隔離遭拒 范鴻齡寄語繼任人維持士氣",
+      "createdAt": "2026-12-06T22:51:32.263Z",
+      "model": "image-01",
+      "bytes": 287608
+    },
+    "r501c2efe498e68fa": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r501c2efe498e68fa.jpg",
+      "path": "data/covers/r501c2efe498e68fa.jpg",
+      "sourceUrl": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
+      "title": "Why Scott Bessent is seen as a &apos;transformational&apos; Treasury Secretary",
+      "createdAt": "2026-12-06T22:51:58.864Z",
+      "model": "image-01",
+      "bytes": 304204
+    },
+    "r7dff3f267ba5b712": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r7dff3f267ba5b712.jpg",
+      "path": "data/covers/r7dff3f267ba5b712.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/salesforce-options-are-doing-something-unusual-ahead-of-earnings.html",
+      "title": "Salesforce options are doing something unusual ahead of earnings",
+      "createdAt": "2026-12-06T22:52:24.177Z",
+      "model": "image-01",
+      "bytes": 273752
+    },
+    "r810b9d56ac845850": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r810b9d56ac845850.jpg",
+      "path": "data/covers/r810b9d56ac845850.jpg",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise &#8216;exhaust&#8217;",
+      "createdAt": "2026-12-06T22:52:48.073Z",
+      "model": "image-01",
+      "bytes": 290184
+    },
+    "re3c75c4d73275605": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/re3c75c4d73275605.jpg",
+      "path": "data/covers/re3c75c4d73275605.jpg",
+      "sourceUrl": "https://hk.news.yahoo.com/%E6%94%BF%E5%BA%9C18%E6%8B%9B%E5%8A%A9%E5%BC%B7%E5%8C%96%E7%B6%B2%E7%B5%A1%E5%AE%89%E5%85%A8-%E9%AB%98%E9%A2%A8%E9%9A%AA%E4%B8%AD%E5%B0%8F%E4%BC%81ngo%E4%BB%8A%E8%B5%B7%E5%85%8D%E8%B2%BBai%E6%8E%83%E6%8F%8F-%E6%93%AC%E4%BF%AE-%E7%A7%81%E9%9A%B1%E6%A2%9D%E4%BE%8B-%E5%BC%B7%E5%88%B6%E9%80%9A%E5%A0%B1%E5%8F%8A%E7%BD%B0%E5%A4%96%E5%88%A4%E5%95%86-200000280.html",
+      "title": "政府18招助強化網絡安全 高風險中小企NGO今起免費AI掃描 擬修《私隱條例》強制通報及罰外判商",
+      "createdAt": "2026-12-06T22:53:13.920Z",
+      "model": "image-01",
+      "bytes": 248036
+    },
+    "r9b22d13836f38153": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r9b22d13836f38153.jpg",
+      "path": "data/covers/r9b22d13836f38153.jpg",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/1/israeli-attacks-kill-five-in-gaza-as-uk-urges-entry-of-more-aid?traffic_source=rss",
+      "title": "Israeli attacks kill four in Gaza as UK urges entry of more aid",
+      "createdAt": "2026-12-06T22:53:39.304Z",
+      "model": "image-01",
+      "bytes": 350626
+    },
+    "r69476a4bef9f266a": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r69476a4bef9f266a.jpg",
+      "path": "data/covers/r69476a4bef9f266a.jpg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-01/two-trump-linked-crypto-firms-soar-after-ai-restructuring-deal",
+      "title": "Two Trump-Linked Crypto Firms Soar After Restructuring Deal",
+      "createdAt": "2026-12-06T22:54:03.464Z",
+      "model": "image-01",
+      "bytes": 308092
+    },
+    "r1543f32613aa3da7": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r1543f32613aa3da7.jpg",
+      "path": "data/covers/r1543f32613aa3da7.jpg",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court",
+      "title": "US judge admonishes lawyer who &#8216;almost entirely depended&#8217; on real-time AI use in court",
+      "createdAt": "2026-12-06T22:54:29.481Z",
+      "model": "image-01",
+      "bytes": 323469
     }
   },
   "lastRun": {
     "ok": 12,
     "fail": 0,
-    "need": 146,
+    "need": 134,
     "tried": 12,
     "quotaHit": false,
     "pool": 700,
-    "dailyCount": 36,
+    "dailyCount": 12,
     "dailyMax": 72,
-    "dailyKey": "2026-12-06"
+    "dailyKey": "2026-12-07"
   },
-  "dailyKey": "2026-12-06",
-  "dailyCount": 36
+  "dailyKey": "2026-12-07",
+  "dailyCount": 12
 }
