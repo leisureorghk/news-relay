@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T22:54:29.981Z",
+  "generatedAt": "2026-12-07T08:38:39.117Z",
   "baseUrl": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers",
-  "count": 134,
+  "count": 146,
   "items": {
     "r8a571cafd7ec581d": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r8a571cafd7ec581d.jpg",
@@ -1208,19 +1208,127 @@
       "createdAt": "2026-12-06T22:54:29.481Z",
       "model": "image-01",
       "bytes": 323469
+    },
+    "rf7e4ce9b6805a858": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rf7e4ce9b6805a858.jpg",
+      "path": "data/covers/rf7e4ce9b6805a858.jpg",
+      "sourceUrl": "https://hk.news.yahoo.com/%E7%9A%84%E5%A3%AB%E7%96%91%E8%A1%8C%E9%8C%AF%E8%B7%AF%E5%81%9C%E8%BB%8A-%E9%90%B5%E9%A8%8E%E6%92%9E%E4%B8%8A-%E5%8F%B8%E6%A9%9F%E8%90%BD%E8%BB%8A%E6%9F%A5%E7%9C%8B%E5%86%8D%E9%81%AD%E6%92%9E%E6%96%83-200000963.html",
+      "title": "的士疑行錯路停車 鐵騎撞上 司機落車查看再遭撞斃",
+      "createdAt": "2026-12-07T08:33:45.853Z",
+      "model": "image-01",
+      "bytes": 305161
+    },
+    "re69cdc7793c8b4b3": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/re69cdc7793c8b4b3.jpg",
+      "path": "data/covers/re69cdc7793c8b4b3.jpg",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/1/why-is-modi-expanding-indias-parliament?traffic_source=rss",
+      "title": "Why is Modi expanding India’s parliament?",
+      "createdAt": "2026-12-07T08:34:12.690Z",
+      "model": "image-01",
+      "bytes": 307427
+    },
+    "rfbe0e3adc624d93b": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rfbe0e3adc624d93b.jpg",
+      "path": "data/covers/rfbe0e3adc624d93b.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/regeneron-stock-outlook.html",
+      "title": "Regeneron has three growth engines, a $17 billion war chest and a pipeline full of promise",
+      "createdAt": "2026-12-07T08:34:40.752Z",
+      "model": "image-01",
+      "bytes": 260863
+    },
+    "rb0121ecd1e3402dc": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rb0121ecd1e3402dc.jpg",
+      "path": "data/covers/rb0121ecd1e3402dc.jpg",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline",
+      "title": "Meta’s next social app, IRL, is designed to get people offline",
+      "createdAt": "2026-12-07T08:35:09.263Z",
+      "model": "image-01",
+      "bytes": 304146
+    },
+    "r1baadce826d3b53d": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r1baadce826d3b53d.jpg",
+      "path": "data/covers/r1baadce826d3b53d.jpg",
+      "sourceUrl": "https://hk.news.yahoo.com/%E7%B6%B2%E7%B4%84%E8%BB%8A%E3%80%8C%E4%BA%BA%E7%89%8C%E3%80%8D%E7%94%B3%E8%AB%8B%E9%81%87%E9%98%BB-%E8%BB%8A%E4%B8%BB%EF%BC%9A%E5%94%94%E7%95%80%E6%88%91%E4%B8%8A%E8%BC%89%E5%B7%B2%E7%B6%93%E8%A9%B1%E6%88%91%E6%9C%AA%E5%AE%8C%E6%88%90-110942885.html",
+      "title": "網約車「人牌」申請遇阻 車主：唔畀我上載已經話我未完成",
+      "createdAt": "2026-12-07T08:35:34.558Z",
+      "model": "image-01",
+      "bytes": 342852
+    },
+    "rd0939d42f2add59a": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rd0939d42f2add59a.jpg",
+      "path": "data/covers/rd0939d42f2add59a.jpg",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/1/iran-prepares-for-regional-economic-summit-as-it-defies-us-siege?traffic_source=rss",
+      "title": "Iran prepares for regional economic summit as it defies US siege",
+      "createdAt": "2026-12-07T08:35:59.642Z",
+      "model": "image-01",
+      "bytes": 352787
+    },
+    "r18f5b1acf968de0a": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r18f5b1acf968de0a.jpg",
+      "path": "data/covers/r18f5b1acf968de0a.jpg",
+      "sourceUrl": "https://www.cnbc.com/investingclub/2026/12/01/constellation-ceo-going-outside-brewer-sweet-spot-for-next-leg-of-growth.html",
+      "title": "Constellation’s new CEO is going outside the brewer’s sweet spot for the next leg of growth",
+      "createdAt": "2026-12-07T08:36:24.289Z",
+      "model": "image-01",
+      "bytes": 277938
+    },
+    "rf5691b79a85427fa": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rf5691b79a85427fa.jpg",
+      "path": "data/covers/rf5691b79a85427fa.jpg",
+      "sourceUrl": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b",
+      "title": "Backblaze sending the names of files on B2 to an ad tracker again",
+      "createdAt": "2026-12-07T08:36:50.670Z",
+      "model": "image-01",
+      "bytes": 372506
+    },
+    "rf459767588e586f6": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rf459767588e586f6.jpg",
+      "path": "data/covers/rf459767588e586f6.jpg",
+      "sourceUrl": "https://hk.news.yahoo.com/%E7%9F%B3%E6%8E%92%E7%81%A3%E9%82%A849%E6%AD%B2%E7%94%B7%E4%BD%8F%E6%88%B6%E5%96%AE%E4%BD%8D%E5%85%A7%E7%8C%9D%E9%80%9D-%E5%AE%B6%E4%BA%BA%E6%8F%AD%E7%99%BC%E6%83%9C%E5%A4%AA%E9%81%B2-063735581.html",
+      "title": "石排灣邨49歲男住戶單位內猝逝 家人揭發惜太遲",
+      "createdAt": "2026-12-07T08:37:17.893Z",
+      "model": "image-01",
+      "bytes": 399931
+    },
+    "r030023167ae9fa01": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r030023167ae9fa01.jpg",
+      "path": "data/covers/r030023167ae9fa01.jpg",
+      "sourceUrl": "https://www.aljazeera.com/video/inside-story/2026/12/1/can-dutertes-icc-trial-set-a-precedent-for-international-justice?traffic_source=rss",
+      "title": "Can Duterte’s ICC trial set precedent for international justice?",
+      "createdAt": "2026-12-07T08:37:45.250Z",
+      "model": "image-01",
+      "bytes": 327504
+    },
+    "rb0ce35fcee7e1a1a": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rb0ce35fcee7e1a1a.jpg",
+      "path": "data/covers/rb0ce35fcee7e1a1a.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
+      "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
+      "createdAt": "2026-12-07T08:38:11.244Z",
+      "model": "image-01",
+      "bytes": 324142
+    },
+    "r6fe922e0740763e4": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r6fe922e0740763e4.jpg",
+      "path": "data/covers/r6fe922e0740763e4.jpg",
+      "sourceUrl": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066",
+      "title": "Michael Caine has died",
+      "createdAt": "2026-12-07T08:38:38.616Z",
+      "model": "image-01",
+      "bytes": 333819
     }
   },
   "lastRun": {
     "ok": 12,
     "fail": 0,
-    "need": 134,
+    "need": 122,
     "tried": 12,
     "quotaHit": false,
     "pool": 700,
-    "dailyCount": 12,
+    "dailyCount": 24,
     "dailyMax": 72,
     "dailyKey": "2026-12-07"
   },
   "dailyKey": "2026-12-07",
-  "dailyCount": 12
+  "dailyCount": 24
 }
