@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T08:38:39.117Z",
+  "generatedAt": "2026-12-08T02:23:22.104Z",
   "baseUrl": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers",
-  "count": 146,
+  "count": 158,
   "items": {
     "r8a571cafd7ec581d": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r8a571cafd7ec581d.jpg",
@@ -1316,19 +1316,127 @@
       "createdAt": "2026-12-07T08:38:38.616Z",
       "model": "image-01",
       "bytes": 333819
+    },
+    "r854864e2430c6b08": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r854864e2430c6b08.jpg",
+      "path": "data/covers/r854864e2430c6b08.jpg",
+      "sourceUrl": "https://hk.news.yahoo.com/%E9%BE%8D%E7%BF%94%E9%81%93%E7%9A%84%E5%A3%AB%E5%81%9C%E8%BB%8A%E8%A2%AB%E9%9B%BB%E5%96%AE%E8%BB%8A%E8%BF%BD%E6%92%9E-%E4%B8%83%E6%97%AC%E5%8F%B8%E6%A9%9F%E8%90%BD%E8%BB%8A%E6%9F%A5%E7%9C%8B%E5%82%B7%E8%80%85%E9%81%AD%E8%A1%8C%E5%AE%B6%E6%92%9E%E9%A3%9B%E5%8D%81%E7%B1%B3%E4%BA%A1-%E6%9B%B4%E6%96%B0-023959707.html",
+      "title": "龍翔道的士停車被電單車追撞 七旬司機落車查看傷者遭行家撞飛十米亡 (更新)",
+      "createdAt": "2026-12-08T02:18:20.847Z",
+      "model": "image-01",
+      "bytes": 232259
+    },
+    "re16e611bcc7a776e": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/re16e611bcc7a776e.jpg",
+      "path": "data/covers/re16e611bcc7a776e.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879960-20261202.htm",
+      "title": "王小洪晤加德英等國執法官員 稱願深化反恐及打擊電詐犯罪等合作",
+      "createdAt": "2026-12-08T02:18:48.873Z",
+      "model": "image-01",
+      "bytes": 415715
+    },
+    "rf2ae79bfb4674a6e": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rf2ae79bfb4674a6e.jpg",
+      "path": "data/covers/rf2ae79bfb4674a6e.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/trump-accounts-unclaimed-donations.html",
+      "title": "Trump Accounts get billions from major donors, but most children still haven&apos;t claimed funds",
+      "createdAt": "2026-12-08T02:19:23.155Z",
+      "model": "image-01",
+      "bytes": 356774
+    },
+    "r5d443225b4ffaa0d": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r5d443225b4ffaa0d.jpg",
+      "path": "data/covers/r5d443225b4ffaa0d.jpg",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "createdAt": "2026-12-08T02:19:49.878Z",
+      "model": "image-01",
+      "bytes": 307174
+    },
+    "r1c3e73e851088bfe": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r1c3e73e851088bfe.jpg",
+      "path": "data/covers/r1c3e73e851088bfe.jpg",
+      "sourceUrl": "https://hk.news.yahoo.com/%E7%81%A3%E4%BB%94%E5%85%A7%E5%9C%B0%E7%94%B7%E7%96%91%E6%8B%92%E6%9C%8D%E8%97%A5%E6%8C%81%E5%88%80%E6%9C%A8%E6%A3%8D%E8%A5%B2%E6%AF%8D-%E9%84%B0%E5%B1%85%E5%A0%B1%E8%AD%A6%E6%AF%8D%E5%AD%90%E5%90%8C%E9%80%81%E9%99%A2-021701266.html",
+      "title": "灣仔內地男疑拒服藥持刀木棍襲母 鄰居報警母子同送院",
+      "createdAt": "2026-12-08T02:20:13.814Z",
+      "model": "image-01",
+      "bytes": 238659
+    },
+    "r65556eb79df914f8": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r65556eb79df914f8.jpg",
+      "path": "data/covers/r65556eb79df914f8.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879962-20261202.htm",
+      "title": "黃仁勳：不認為曾向黃樂提供機密信息 不認為黃樂是中國政府間諜",
+      "createdAt": "2026-12-08T02:20:40.968Z",
+      "model": "image-01",
+      "bytes": 351915
+    },
+    "rdc2db0e4dedc7344": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rdc2db0e4dedc7344.jpg",
+      "path": "data/covers/rdc2db0e4dedc7344.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
+      "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+      "createdAt": "2026-12-08T02:21:07.294Z",
+      "model": "image-01",
+      "bytes": 234175
+    },
+    "rb94cca9d7e5888e0": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rb94cca9d7e5888e0.jpg",
+      "path": "data/covers/rb94cca9d7e5888e0.jpg",
+      "sourceUrl": "https://astral.sh/blog/ty-1.0",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "createdAt": "2026-12-08T02:21:33.253Z",
+      "model": "image-01",
+      "bytes": 291475
+    },
+    "rfd4b53973d67bab4": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rfd4b53973d67bab4.jpg",
+      "path": "data/covers/rfd4b53973d67bab4.jpg",
+      "sourceUrl": "https://hk.news.yahoo.com/%E9%8A%85%E9%91%BC%E7%81%A310%E6%AD%B2%E7%94%B7%E7%AB%A5%E6%89%93%E7%88%9B%E5%BA%97%E8%88%962%E5%8D%83%E5%85%83%E6%B0%B4%E6%99%B6-%E6%AF%8D%E8%A6%AA%E8%BF%AB%E4%BB%A4%E4%B9%9E%E9%8C%A2%E8%B3%A0%E5%84%9F%E6%B6%89%E8%99%90%E5%85%92%E8%A2%AB%E6%8D%95-100355135.html",
+      "title": "銅鑼灣10歲男童打爛店舖2千元水晶 母親迫令乞錢賠償涉虐兒被捕",
+      "createdAt": "2026-12-08T02:22:03.308Z",
+      "model": "image-01",
+      "bytes": 322577
+    },
+    "rbd7537db9a252fd9": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rbd7537db9a252fd9.jpg",
+      "path": "data/covers/rbd7537db9a252fd9.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879949-20261201.htm",
+      "title": "習近平︰以中朝關係發展確定性應對外部環境變化不確定性",
+      "createdAt": "2026-12-08T02:22:29.848Z",
+      "model": "image-01",
+      "bytes": 226965
+    },
+    "rdcb58d83418a852e": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rdcb58d83418a852e.jpg",
+      "path": "data/covers/rdcb58d83418a852e.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/year-end-is-approaching-jpmorgan-likes-these-stocks-going-into-2027-.html",
+      "title": "Year-end is approaching. JPMorgan likes these stocks going into 2027",
+      "createdAt": "2026-12-08T02:22:55.924Z",
+      "model": "image-01",
+      "bytes": 278539
+    },
+    "ra65ebd9660fee274": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/ra65ebd9660fee274.jpg",
+      "path": "data/covers/ra65ebd9660fee274.jpg",
+      "sourceUrl": "https://unwire.hk/2026/12/02/social-career-data-incident-server-suspension/tech-secure",
+      "title": "義工配對平台社職個人資料遭未授權查閱 相關伺服器暫停",
+      "createdAt": "2026-12-08T02:23:21.604Z",
+      "model": "image-01",
+      "bytes": 277023
     }
   },
   "lastRun": {
     "ok": 12,
     "fail": 0,
-    "need": 122,
+    "need": 110,
     "tried": 12,
     "quotaHit": false,
     "pool": 700,
-    "dailyCount": 24,
+    "dailyCount": 12,
     "dailyMax": 72,
-    "dailyKey": "2026-12-07"
+    "dailyKey": "2026-12-08"
   },
-  "dailyKey": "2026-12-07",
-  "dailyCount": 24
+  "dailyKey": "2026-12-08",
+  "dailyCount": 12
 }
