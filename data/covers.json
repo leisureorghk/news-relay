@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T02:23:22.104Z",
+  "generatedAt": "2026-12-08T15:46:12.525Z",
   "baseUrl": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers",
-  "count": 158,
+  "count": 170,
   "items": {
     "r8a571cafd7ec581d": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r8a571cafd7ec581d.jpg",
@@ -1424,19 +1424,127 @@
       "createdAt": "2026-12-08T02:23:21.604Z",
       "model": "image-01",
       "bytes": 277023
+    },
+    "r1d042f2c1a74d094": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r1d042f2c1a74d094.jpg",
+      "path": "data/covers/r1d042f2c1a74d094.jpg",
+      "sourceUrl": "https://hk.news.yahoo.com/%E7%A7%80%E8%8C%82%E5%9D%AA%E7%B4%80%E5%BE%8B%E9%83%A8%E9%9A%8A%E5%AE%BF%E8%88%8D%E8%B5%B7%E7%81%AB%E5%85%A9%E7%94%B7%E5%90%B8%E5%85%A5%E6%BF%83%E7%85%99%E4%B8%8D%E9%81%A9-%E7%96%91%E6%8B%96%E6%9D%BF%E7%9F%AD%E8%B7%AF%E8%82%87%E7%A6%8D-020817121.html",
+      "title": "秀茂坪紀律部隊宿舍起火兩男吸入濃煙不適 疑拖板短路肇禍",
+      "createdAt": "2026-12-08T15:40:37.685Z",
+      "model": "image-01",
+      "bytes": 281579
+    },
+    "r087794cc6495d637": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r087794cc6495d637.jpg",
+      "path": "data/covers/r087794cc6495d637.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879948-20261201.htm",
+      "title": "回應日本長崎篡改南京大屠殺表述 中方稱歷史事實不容歪曲模糊",
+      "createdAt": "2026-12-08T15:41:06.252Z",
+      "model": "image-01",
+      "bytes": 331182
+    },
+    "reb393f4291fc6421": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/reb393f4291fc6421.jpg",
+      "path": "data/covers/reb393f4291fc6421.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+      "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+      "createdAt": "2026-12-08T15:41:34.408Z",
+      "model": "image-01",
+      "bytes": 352516
+    },
+    "r35cc9ab523f148f9": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r35cc9ab523f148f9.jpg",
+      "path": "data/covers/r35cc9ab523f148f9.jpg",
+      "sourceUrl": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "createdAt": "2026-12-08T15:41:59.437Z",
+      "model": "image-01",
+      "bytes": 334870
+    },
+    "refaa6ebb51e496d4": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/refaa6ebb51e496d4.jpg",
+      "path": "data/covers/refaa6ebb51e496d4.jpg",
+      "sourceUrl": "https://hk.news.yahoo.com/%E9%8A%85%E9%91%BC%E7%81%A311%E6%AD%B2%E4%BB%94%E6%89%93%E7%88%9B%E9%80%A3%E5%8D%A1%E4%BD%9B%E6%B0%B4%E6%99%B6-%E8%A2%AB%E6%AF%8D%E8%A6%AA%E8%A6%81%E6%B1%82%E8%A1%8C%E4%B9%9E%E8%B3%A0%E5%84%9F-%E6%AF%8D%E5%AD%90%E7%94%B1%E8%AD%A6%E5%93%A1%E5%B8%B6%E8%B5%B0-%E6%9C%89%E7%89%87-004800463.html",
+      "title": "銅鑼灣11歲仔打爛水晶被要求行乞賠償 連卡佛指無追討賠償(更新)",
+      "createdAt": "2026-12-08T15:42:38.967Z",
+      "model": "image-01",
+      "bytes": 381279
+    },
+    "rd22a434497fbbc8d": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rd22a434497fbbc8d.jpg",
+      "path": "data/covers/rd22a434497fbbc8d.jpg",
+      "sourceUrl": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
+      "title": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
+      "createdAt": "2026-12-08T15:43:34.384Z",
+      "model": "image-01",
+      "bytes": 240085
+    },
+    "r93339b8f4c0e48e1": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r93339b8f4c0e48e1.jpg",
+      "path": "data/covers/r93339b8f4c0e48e1.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+      "title": "Job openings rose in October to highest level in more than two years",
+      "createdAt": "2026-12-08T15:44:01.663Z",
+      "model": "image-01",
+      "bytes": 324824
+    },
+    "rff9c4ccc4c347350": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rff9c4ccc4c347350.jpg",
+      "path": "data/covers/rff9c4ccc4c347350.jpg",
+      "sourceUrl": "https://unwire.hk/2026/12/02/hong-kong-adventist-hospital-stubbs-road-website-data-risk/tech-secure",
+      "title": "香港港安醫院（司徒拔道）網站異常 1,244 人資料有披露風險",
+      "createdAt": "2026-12-08T15:44:26.941Z",
+      "model": "image-01",
+      "bytes": 216737
+    },
+    "r4cfbf015b698461d": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r4cfbf015b698461d.jpg",
+      "path": "data/covers/r4cfbf015b698461d.jpg",
+      "sourceUrl": "https://hk.news.yahoo.com/%E5%A4%A9%E6%B0%A3-%E4%BB%8A%E6%97%A5%E5%A4%A7%E8%87%B4%E5%A4%A9%E6%99%B4-%E6%9C%80%E9%AB%98%E7%B4%8424%E5%BA%A6-%E6%96%99%E6%9C%AC%E5%91%A8%E4%B8%AD%E5%BE%8C%E6%97%A5%E9%96%93%E7%9B%B8%E7%95%B6%E6%BA%AB%E6%9A%96-235800674.html",
+      "title": "天氣｜今日大致天晴 最高約24度 料本周中後日間相當溫暖",
+      "createdAt": "2026-12-08T15:44:53.250Z",
+      "model": "image-01",
+      "bytes": 355633
+    },
+    "rfb1eb5ff611d3dbf": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rfb1eb5ff611d3dbf.jpg",
+      "path": "data/covers/rfb1eb5ff611d3dbf.jpg",
+      "sourceUrl": "https://www.npr.org/2026/12/01/nx-s1-6054057/npr-journalism-impact-stories",
+      "title": "How NPR&apos;s journalism sparked real-world impact in 2026",
+      "createdAt": "2026-12-08T15:45:19.046Z",
+      "model": "image-01",
+      "bytes": 277696
+    },
+    "r33f145975ec77db0": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r33f145975ec77db0.jpg",
+      "path": "data/covers/r33f145975ec77db0.jpg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-01/yen-at-weakest-since-july-puts-traders-on-intervention-watch",
+      "title": "Yen at Weakest Since July Puts Traders on Intervention Watch",
+      "createdAt": "2026-12-08T15:45:46.061Z",
+      "model": "image-01",
+      "bytes": 332985
+    },
+    "r5c087b16e89a549d": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r5c087b16e89a549d.jpg",
+      "path": "data/covers/r5c087b16e89a549d.jpg",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts",
+      "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+      "createdAt": "2026-12-08T15:46:12.024Z",
+      "model": "image-01",
+      "bytes": 288244
     }
   },
   "lastRun": {
     "ok": 12,
     "fail": 0,
-    "need": 110,
+    "need": 98,
     "tried": 12,
     "quotaHit": false,
     "pool": 700,
-    "dailyCount": 12,
+    "dailyCount": 24,
     "dailyMax": 72,
     "dailyKey": "2026-12-08"
   },
   "dailyKey": "2026-12-08",
-  "dailyCount": 12
+  "dailyCount": 24
 }
