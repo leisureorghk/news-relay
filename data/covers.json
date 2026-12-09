@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T02:02:12.939Z",
+  "generatedAt": "2026-12-09T18:06:41.310Z",
   "baseUrl": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers",
-  "count": 182,
+  "count": 194,
   "items": {
     "r8a571cafd7ec581d": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r8a571cafd7ec581d.jpg",
@@ -1640,19 +1640,127 @@
       "createdAt": "2026-12-09T02:02:12.440Z",
       "model": "image-01",
       "bytes": 342413
+    },
+    "r05b12971b988384c": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r05b12971b988384c.jpg",
+      "path": "data/covers/r05b12971b988384c.jpg",
+      "sourceUrl": "https://hk.news.yahoo.com/%E9%9D%92%E8%A1%A3%E5%80%89%E5%BA%AB%E4%B8%89%E7%B4%9A%E7%81%AB-%E8%88%87%E6%B2%B9%E5%BA%AB%E8%BF%91%E5%9C%A8%E5%92%AB%E5%B0%BA-%E4%BA%BA%E5%93%A1%E6%92%B2%E6%95%91%E6%9A%AB%E7%84%A1%E4%BA%BA%E5%82%B7-110524275.html",
+      "title": "青衣倉庫三級火 與油庫近在咫尺 人員撲救暫無人傷",
+      "createdAt": "2026-12-09T18:01:13.374Z",
+      "model": "image-01",
+      "bytes": 344493
+    },
+    "r3800e8d5c9725d5a": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r3800e8d5c9725d5a.jpg",
+      "path": "data/covers/r3800e8d5c9725d5a.jpg",
+      "sourceUrl": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
+      "title": "Even Trump voters say they are feeling it: the economic toll of ICE raids",
+      "createdAt": "2026-12-09T18:01:42.554Z",
+      "model": "image-01",
+      "bytes": 357935
+    },
+    "r0865a42758f82bab": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r0865a42758f82bab.jpg",
+      "path": "data/covers/r0865a42758f82bab.jpg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-01/california-sues-berkshire-over-alleged-gas-manipulation-scheme",
+      "title": "California Sues Berkshire Over Alleged Gas Price Gouging",
+      "createdAt": "2026-12-09T18:02:17.000Z",
+      "model": "image-01",
+      "bytes": 320932
+    },
+    "r66d9eb19e3a72b42": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r66d9eb19e3a72b42.jpg",
+      "path": "data/covers/r66d9eb19e3a72b42.jpg",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments",
+      "title": "Canada may take some public services offline following AI-powered hacks on government departments",
+      "createdAt": "2026-12-09T18:02:47.946Z",
+      "model": "image-01",
+      "bytes": 393894
+    },
+    "r27d96dc18377fdf7": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r27d96dc18377fdf7.jpg",
+      "path": "data/covers/r27d96dc18377fdf7.jpg",
+      "sourceUrl": "https://hk.news.yahoo.com/%E6%B2%99%E7%94%B0%E9%A6%AC%E5%A0%B4%E5%B0%8D%E9%96%8B%E5%B0%8F%E5%B7%B4%E4%B9%9D%E5%B7%B4%E8%A1%8C%E9%8C%AF%E8%B7%AF%E5%90%8C%E9%80%86%E7%B7%9A%E8%A1%8C%E9%A7%9B-%E4%B9%98%E5%AE%A2%E5%9A%87%E5%88%B0%E5%A0%B1%E6%A1%88%E6%B1%82%E5%8A%A9-062140845.html",
+      "title": "沙田馬場對開小巴九巴行錯路同逆線行駛 乘客嚇到報案求助",
+      "createdAt": "2026-12-09T18:03:20.499Z",
+      "model": "image-01",
+      "bytes": 337113
+    },
+    "re5a217112c91020a": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/re5a217112c91020a.jpg",
+      "path": "data/covers/re5a217112c91020a.jpg",
+      "sourceUrl": "https://www.npr.org/2026/12/01/nx-s1-6032881/trump-administration-counterterrorism-tool",
+      "title": "How the White House is targeting the left using a post-9/11 playbook",
+      "createdAt": "2026-12-09T18:03:47.223Z",
+      "model": "image-01",
+      "bytes": 311283
+    },
+    "r171468b307ffbbf1": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r171468b307ffbbf1.jpg",
+      "path": "data/covers/r171468b307ffbbf1.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
+      "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
+      "createdAt": "2026-12-09T18:04:13.072Z",
+      "model": "image-01",
+      "bytes": 258886
+    },
+    "r9e858f9887ef1471": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r9e858f9887ef1471.jpg",
+      "path": "data/covers/r9e858f9887ef1471.jpg",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations",
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "createdAt": "2026-12-09T18:04:51.761Z",
+      "model": "image-01",
+      "bytes": 254484
+    },
+    "rf8e710aeae2b3c42": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rf8e710aeae2b3c42.jpg",
+      "path": "data/covers/rf8e710aeae2b3c42.jpg",
+      "sourceUrl": "https://hk.news.yahoo.com/%E6%B2%B9%E9%BA%BB%E5%9C%B0%E5%94%90%E6%A8%93%E7%99%BC%E7%94%9F-%E7%B4%9A%E7%81%AB%E7%84%A1%E4%BA%BA%E5%82%B7-%E6%B6%88%E9%98%B2%E6%96%99%E7%85%AE%E9%A3%9F%E6%99%82%E6%84%8F%E5%A4%96%E9%BB%9E%E7%87%83%E9%9B%9C%E7%89%A9-052116288.html",
+      "title": "油麻地唐樓發生一級火無人傷 消防料煮食時意外點燃雜物",
+      "createdAt": "2026-12-09T18:05:21.379Z",
+      "model": "image-01",
+      "bytes": 325649
+    },
+    "r309032ec79731460": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r309032ec79731460.jpg",
+      "path": "data/covers/r309032ec79731460.jpg",
+      "sourceUrl": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen",
+      "title": "Senate Democrats pick Chuck Schumer to serve as majority leader",
+      "createdAt": "2026-12-09T18:05:49.174Z",
+      "model": "image-01",
+      "bytes": 314631
+    },
+    "rc20571bce2562a8e": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rc20571bce2562a8e.jpg",
+      "path": "data/covers/rc20571bce2562a8e.jpg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains",
+      "title": "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount",
+      "createdAt": "2026-12-09T18:06:15.061Z",
+      "model": "image-01",
+      "bytes": 272751
+    },
+    "r5c6ec3251d09972d": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r5c6ec3251d09972d.jpg",
+      "path": "data/covers/r5c6ec3251d09972d.jpg",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations",
+      "title": "Threads now lets users propose and vote on new communities, adds recommendations",
+      "createdAt": "2026-12-09T18:06:40.809Z",
+      "model": "image-01",
+      "bytes": 267785
     }
   },
   "lastRun": {
     "ok": 12,
     "fail": 0,
-    "need": 86,
+    "need": 74,
     "tried": 12,
     "quotaHit": false,
     "pool": 700,
     "dailyCount": 12,
     "dailyMax": 72,
-    "dailyKey": "2026-12-09"
+    "dailyKey": "2026-12-10"
   },
-  "dailyKey": "2026-12-09",
+  "dailyKey": "2026-12-10",
   "dailyCount": 12
 }
