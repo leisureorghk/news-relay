@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T15:46:12.525Z",
+  "generatedAt": "2026-12-09T02:02:12.939Z",
   "baseUrl": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers",
-  "count": 170,
+  "count": 182,
   "items": {
     "r8a571cafd7ec581d": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r8a571cafd7ec581d.jpg",
@@ -1532,19 +1532,127 @@
       "createdAt": "2026-12-08T15:46:12.024Z",
       "model": "image-01",
       "bytes": 288244
+    },
+    "rd6537ffea79e68b3": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rd6537ffea79e68b3.jpg",
+      "path": "data/covers/rd6537ffea79e68b3.jpg",
+      "sourceUrl": "https://hk.news.yahoo.com/%E7%A5%9E%E4%BA%8C%E5%8D%81%E4%B8%89%E8%BF%94%E5%9B%9E-%E9%BB%8E%E5%AE%B6%E7%9B%88-%E5%8F%83%E8%88%87%E5%9C%8B%E5%AE%B6%E8%88%AA%E5%A4%A9%E4%BB%BB%E5%8B%99%E6%98%AF%E7%95%A2%E7%94%9F%E5%85%89%E6%A6%AE-%E6%9D%8E%E5%AE%B6%E8%B6%85%E8%A1%A8%E7%A4%BA%E7%A5%9D%E8%B3%80-%E6%9C%89%E7%89%87-232500483.html",
+      "title": "神二十三返回｜黎家盈抵北京恢復休養 專家料兩至三個月後可回港(更新)",
+      "createdAt": "2026-12-09T01:56:40.830Z",
+      "model": "image-01",
+      "bytes": 274218
+    },
+    "rd252cc0d8b45b49c": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rd252cc0d8b45b49c.jpg",
+      "path": "data/covers/rd252cc0d8b45b49c.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879938-20261201.htm",
+      "title": "艾森科特與特朗普通電話 討論應對伊朗威脅等議題",
+      "createdAt": "2026-12-09T01:57:06.688Z",
+      "model": "image-01",
+      "bytes": 365873
+    },
+    "re7a9049d19f2249a": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/re7a9049d19f2249a.jpg",
+      "path": "data/covers/re7a9049d19f2249a.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/sara-brenner-acting-fda-commissioner-rkf-jr.html",
+      "title": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
+      "createdAt": "2026-12-09T01:57:32.943Z",
+      "model": "image-01",
+      "bytes": 307357
+    },
+    "rb9dea48198d9127e": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rb9dea48198d9127e.jpg",
+      "path": "data/covers/rb9dea48198d9127e.jpg",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up",
+      "title": "Google expands its tools for publishers as search traffic dries up",
+      "createdAt": "2026-12-09T01:58:02.566Z",
+      "model": "image-01",
+      "bytes": 401440
+    },
+    "r83b22c2c4345c329": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r83b22c2c4345c329.jpg",
+      "path": "data/covers/r83b22c2c4345c329.jpg",
+      "sourceUrl": "https://hk.news.yahoo.com/%E5%87%BA%E6%8B%9B%E9%81%8F%E9%BB%83%E7%89%9B%E7%82%92%E9%A2%A8-complexcon%E6%8E%A8%E5%AE%98%E6%96%B9%E4%BA%8C%E6%89%8B%E5%B9%B3%E5%8F%B0-%E7%B2%89%E7%B5%B2%E5%84%AA%E5%85%88-%E7%82%BA%E5%8E%9F%E5%89%87-%E6%8E%A1%E6%9C%80%E4%BD%8E%E5%85%A5%E5%9C%8D%E7%AB%B6%E6%8A%95%E5%83%B9-200000606.html",
+      "title": "出招遏黃牛炒風 ComplexCon推官方二手平台 「粉絲優先」為原則 採最低入圍競投價",
+      "createdAt": "2026-12-09T01:58:32.399Z",
+      "model": "image-01",
+      "bytes": 252635
+    },
+    "ra0b22864759f00af": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/ra0b22864759f00af.jpg",
+      "path": "data/covers/ra0b22864759f00af.jpg",
+      "sourceUrl": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth",
+      "title": "AI is coming for Santa&apos;s job. How much is a human ho-ho-ho really worth?",
+      "createdAt": "2026-12-09T01:58:59.442Z",
+      "model": "image-01",
+      "bytes": 339955
+    },
+    "r5fff6a8968a13a80": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r5fff6a8968a13a80.jpg",
+      "path": "data/covers/r5fff6a8968a13a80.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879959-20261201.htm",
+      "title": "美國10月JOLTS職位空缺意外增加逾21萬個 創逾2年新高",
+      "createdAt": "2026-12-09T01:59:27.026Z",
+      "model": "image-01",
+      "bytes": 401495
+    },
+    "r7db55fd1b052624b": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r7db55fd1b052624b.jpg",
+      "path": "data/covers/r7db55fd1b052624b.jpg",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app",
+      "title": "Disney+ and Hulu officially merge into one streaming app",
+      "createdAt": "2026-12-09T02:00:00.886Z",
+      "model": "image-01",
+      "bytes": 356735
+    },
+    "r6f0b9ee6fadbfa77": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r6f0b9ee6fadbfa77.jpg",
+      "path": "data/covers/r6f0b9ee6fadbfa77.jpg",
+      "sourceUrl": "https://hk.news.yahoo.com/%E5%B1%AF%E9%96%80%E9%81%8E%E5%BA%A6%E6%B4%BB%E8%BA%8D%E7%97%87%E7%94%B7%E7%AB%A5%E8%A1%8C%E7%82%BA%E4%B8%8D%E7%95%B6%E9%81%AD%E8%B6%95%E9%9B%A2%E5%AE%B6-51%E6%AD%B2%E7%88%B6%E8%A6%AA%E6%B6%89%E8%99%90%E5%85%92%E8%A2%AB%E6%8D%95-125323082.html",
+      "title": "屯門過度活躍症男童行為不當遭趕離家 51歲父親涉虐兒被捕",
+      "createdAt": "2026-12-09T02:00:49.427Z",
+      "model": "image-01",
+      "bytes": 348667
+    },
+    "r70464df92a9255bf": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r70464df92a9255bf.jpg",
+      "path": "data/covers/r70464df92a9255bf.jpg",
+      "sourceUrl": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+      "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+      "createdAt": "2026-12-09T02:01:15.285Z",
+      "model": "image-01",
+      "bytes": 288004
+    },
+    "r6ae14a0e90166399": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r6ae14a0e90166399.jpg",
+      "path": "data/covers/r6ae14a0e90166399.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879958-20261201.htm",
+      "title": "ISM：美國11月製造業指數略降 就業指數創逾4年新高",
+      "createdAt": "2026-12-09T02:01:42.666Z",
+      "model": "image-01",
+      "bytes": 319262
+    },
+    "re99502e762b7ee59": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/re99502e762b7ee59.jpg",
+      "path": "data/covers/re99502e762b7ee59.jpg",
+      "sourceUrl": "https://www.argmin.net/p/cryptopocalypse",
+      "title": "Cryptopocalypse",
+      "createdAt": "2026-12-09T02:02:12.440Z",
+      "model": "image-01",
+      "bytes": 342413
     }
   },
   "lastRun": {
     "ok": 12,
     "fail": 0,
-    "need": 98,
+    "need": 86,
     "tried": 12,
     "quotaHit": false,
     "pool": 700,
-    "dailyCount": 24,
+    "dailyCount": 12,
     "dailyMax": 72,
-    "dailyKey": "2026-12-08"
+    "dailyKey": "2026-12-09"
   },
-  "dailyKey": "2026-12-08",
-  "dailyCount": 24
+  "dailyKey": "2026-12-09",
+  "dailyCount": 12
 }
