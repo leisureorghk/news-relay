@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T08:59:35.759Z",
+  "generatedAt": "2026-12-11T06:04:16.657Z",
   "baseUrl": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers",
-  "count": 206,
+  "count": 218,
   "items": {
     "r8a571cafd7ec581d": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r8a571cafd7ec581d.jpg",
@@ -1856,19 +1856,127 @@
       "createdAt": "2026-12-10T08:59:35.258Z",
       "model": "image-01",
       "bytes": 353577
+    },
+    "r5d15f80b7f70e0ac": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r5d15f80b7f70e0ac.jpg",
+      "path": "data/covers/r5d15f80b7f70e0ac.jpg",
+      "sourceUrl": "https://hk.news.yahoo.com/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E6%B2%B9%E9%BA%BB%E5%9C%B021%E6%AD%B2%E5%A5%B3%E6%9C%8D%E8%97%A5%E5%B0%8B%E7%9F%AD%E7%94%B7%E5%8F%8B%E5%A0%B1%E6%A1%88-%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91-023551673.html",
+      "title": "珍惜生命｜油麻地21歲女服藥尋短男友報案 昏迷送院搶救",
+      "createdAt": "2026-12-11T05:58:56.636Z",
+      "model": "image-01",
+      "bytes": 333356
+    },
+    "r5417147ee9210fb1": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r5417147ee9210fb1.jpg",
+      "path": "data/covers/r5417147ee9210fb1.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879922-20261201.htm",
+      "title": "習近平舉行儀式歡迎金正恩訪華",
+      "createdAt": "2026-12-11T05:59:24.031Z",
+      "model": "image-01",
+      "bytes": 354487
+    },
+    "rc24ef285bb3f2a05": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rc24ef285bb3f2a05.jpg",
+      "path": "data/covers/rc24ef285bb3f2a05.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/bidding-for-commercial-real-estate-weakens-despite-ample-credit.html",
+      "title": "Bidding for commercial real estate weakens, despite ample credit. Here&apos;s why",
+      "createdAt": "2026-12-11T05:59:50.719Z",
+      "model": "image-01",
+      "bytes": 327086
+    },
+    "reb6116f5f2ca2e72": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/reb6116f5f2ca2e72.jpg",
+      "path": "data/covers/reb6116f5f2ca2e72.jpg",
+      "sourceUrl": "https://hugo0.com/micromorts",
+      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "createdAt": "2026-12-11T06:00:15.574Z",
+      "model": "image-01",
+      "bytes": 299597
+    },
+    "r4ba6321dc61be82d": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r4ba6321dc61be82d.jpg",
+      "path": "data/covers/r4ba6321dc61be82d.jpg",
+      "sourceUrl": "https://hk.news.yahoo.com/%E5%B1%AF%E9%96%80%E5%B7%A5%E5%BB%88%E7%87%92%E6%A3%9A%E7%B6%B2%E6%96%99%E8%88%87%E7%85%99%E9%A0%AD%E6%9C%89%E9%97%9C-%E5%AD%AB%E7%8E%89%E8%8F%A1-%E5%80%98%E8%AD%89%E6%89%BF%E5%BB%BA%E5%95%86%E7%84%A1%E5%90%88%E7%90%86%E7%A6%81%E7%85%99%E6%8E%AA%E6%96%BD%E5%B0%87%E5%9F%B7%E6%B3%95-022514473.html",
+      "title": "屯門工廈燒棚網料與煙頭有關 孫玉菡：倘證承建商無合理禁煙措施將執法",
+      "createdAt": "2026-12-11T06:00:41.895Z",
+      "model": "image-01",
+      "bytes": 345337
+    },
+    "r3fd04b909a578469": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r3fd04b909a578469.jpg",
+      "path": "data/covers/r3fd04b909a578469.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879917-20261201.htm",
+      "title": "中方稱將就中朝關係和共同關心的問題同朝方交換意見",
+      "createdAt": "2026-12-11T06:01:08.359Z",
+      "model": "image-01",
+      "bytes": 322138
+    },
+    "rfd3f2d10eee2171b": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rfd3f2d10eee2171b.jpg",
+      "path": "data/covers/rfd3f2d10eee2171b.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
+      "title": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
+      "createdAt": "2026-12-11T06:01:33.595Z",
+      "model": "image-01",
+      "bytes": 268132
+    },
+    "r51be28ced2da81c1": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r51be28ced2da81c1.jpg",
+      "path": "data/covers/r51be28ced2da81c1.jpg",
+      "sourceUrl": "https://www.worksinprogress.news/p/the-invention-of-the-supermarket",
+      "title": "The invention of the supermarket",
+      "createdAt": "2026-12-11T06:02:01.732Z",
+      "model": "image-01",
+      "bytes": 309252
+    },
+    "r769dd8fe4551a18f": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r769dd8fe4551a18f.jpg",
+      "path": "data/covers/r769dd8fe4551a18f.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879912-20261201.htm",
+      "title": "國際刑警組織通過銀色通告列永久通報 成員可跨境追蹤犯罪資產",
+      "createdAt": "2026-12-11T06:02:54.131Z",
+      "model": "image-01",
+      "bytes": 314000
+    },
+    "r711441e849ce55dd": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r711441e849ce55dd.jpg",
+      "path": "data/covers/r711441e849ce55dd.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+      "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
+      "createdAt": "2026-12-11T06:03:21.354Z",
+      "model": "image-01",
+      "bytes": 381411
+    },
+    "rb238198a477e1520": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rb238198a477e1520.jpg",
+      "path": "data/covers/rb238198a477e1520.jpg",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome",
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "createdAt": "2026-12-11T06:03:47.514Z",
+      "model": "image-01",
+      "bytes": 312967
+    },
+    "r5ab4fb746d40f584": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r5ab4fb746d40f584.jpg",
+      "path": "data/covers/r5ab4fb746d40f584.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879902-20261201.htm",
+      "title": "金正恩抵達北京展開訪問",
+      "createdAt": "2026-12-11T06:04:16.156Z",
+      "model": "image-01",
+      "bytes": 390288
     }
   },
   "lastRun": {
     "ok": 12,
     "fail": 0,
-    "need": 62,
+    "need": 50,
     "tried": 12,
     "quotaHit": false,
     "pool": 700,
-    "dailyCount": 24,
+    "dailyCount": 12,
     "dailyMax": 72,
-    "dailyKey": "2026-12-10"
+    "dailyKey": "2026-12-11"
   },
-  "dailyKey": "2026-12-10",
-  "dailyCount": 24
+  "dailyKey": "2026-12-11",
+  "dailyCount": 12
 }
