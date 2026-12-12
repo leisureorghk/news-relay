@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T06:04:16.657Z",
+  "generatedAt": "2026-12-12T01:44:23.345Z",
   "baseUrl": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers",
-  "count": 218,
+  "count": 230,
   "items": {
     "r8a571cafd7ec581d": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r8a571cafd7ec581d.jpg",
@@ -1964,19 +1964,127 @@
       "createdAt": "2026-12-11T06:04:16.156Z",
       "model": "image-01",
       "bytes": 390288
+    },
+    "r0947b07f310f173a": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r0947b07f310f173a.jpg",
+      "path": "data/covers/r0947b07f310f173a.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879897-20261201.htm",
+      "title": "日本警方繼續查女子被推落路軌遭列車撞死案",
+      "createdAt": "2026-12-12T01:38:46.846Z",
+      "model": "image-01",
+      "bytes": 280678
+    },
+    "r91fe4713665988c4": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r91fe4713665988c4.jpg",
+      "path": "data/covers/r91fe4713665988c4.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/anthropic-stock-options-traders.html",
+      "title": "Anthropic shares are returning to their IPO highs. Traders are betting on even bigger gains",
+      "createdAt": "2026-12-12T01:39:14.045Z",
+      "model": "image-01",
+      "bytes": 245856
+    },
+    "ra31e57b6184bfe74": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/ra31e57b6184bfe74.jpg",
+      "path": "data/covers/ra31e57b6184bfe74.jpg",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine",
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "createdAt": "2026-12-12T01:39:40.396Z",
+      "model": "image-01",
+      "bytes": 308448
+    },
+    "rd083a2998041aaaf": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rd083a2998041aaaf.jpg",
+      "path": "data/covers/rd083a2998041aaaf.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879881-20261201.htm",
+      "title": "《環看天下》：金正恩將國事訪問中國 分析料傳遞朝美對話條件",
+      "createdAt": "2026-12-12T01:40:08.813Z",
+      "model": "image-01",
+      "bytes": 405058
+    },
+    "r1a4f5860fd881a3c": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r1a4f5860fd881a3c.jpg",
+      "path": "data/covers/r1a4f5860fd881a3c.jpg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-01/us-futures-rally-as-nvidia-s-surge-ripples-across-the-ai-complex",
+      "title": "US Stocks Extend Tech-Driven Rally With Risk Appetite Revival",
+      "createdAt": "2026-12-12T01:40:37.456Z",
+      "model": "image-01",
+      "bytes": 313586
+    },
+    "r671aaf53b82130d5": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r671aaf53b82130d5.jpg",
+      "path": "data/covers/r671aaf53b82130d5.jpg",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
+      "title": "Securing the enterprise with AI detection and response",
+      "createdAt": "2026-12-12T01:41:05.441Z",
+      "model": "image-01",
+      "bytes": 304647
+    },
+    "rac9fe092196f235f": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rac9fe092196f235f.jpg",
+      "path": "data/covers/rac9fe092196f235f.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879874-20261201.htm",
+      "title": "日媒：女子被人推落路軌遭列車撞死 中國籍男學生被捕",
+      "createdAt": "2026-12-12T01:41:33.687Z",
+      "model": "image-01",
+      "bytes": 351562
+    },
+    "r96a4967a74e0bd82": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r96a4967a74e0bd82.jpg",
+      "path": "data/covers/r96a4967a74e0bd82.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879944-20261201.htm",
+      "title": "蔚來第3季虧損按年大幅收窄近94% 按季收窄逾68%",
+      "createdAt": "2026-12-12T01:42:13.076Z",
+      "model": "image-01",
+      "bytes": 303677
+    },
+    "r30b162c42de7faa8": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r30b162c42de7faa8.jpg",
+      "path": "data/covers/r30b162c42de7faa8.jpg",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "createdAt": "2026-12-12T01:42:56.546Z",
+      "model": "image-01",
+      "bytes": 278057
+    },
+    "rdd3470481710bf5d": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rdd3470481710bf5d.jpg",
+      "path": "data/covers/rdd3470481710bf5d.jpg",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/advent-calendars-retail-sales-trend.html",
+      "title": "Advent calendars are bigger than ever — now that they contain wine, tinned fish and lingerie",
+      "createdAt": "2026-12-12T01:43:27.319Z",
+      "model": "image-01",
+      "bytes": 375117
+    },
+    "rbb4b1df8d812d478": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rbb4b1df8d812d478.jpg",
+      "path": "data/covers/rbb4b1df8d812d478.jpg",
+      "sourceUrl": "https://unwire.hk/2026/12/01/anthropic-claude-mythos-5-2-aws-govcloud/tech-secure",
+      "title": "Anthropic Claude 進駐美國政府雲端 即刻查出 12.9 萬漏洞",
+      "createdAt": "2026-12-12T01:43:55.335Z",
+      "model": "image-01",
+      "bytes": 248270
+    },
+    "rb9b95d83078dbcf4": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rb9b95d83078dbcf4.jpg",
+      "path": "data/covers/rb9b95d83078dbcf4.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879935-20261201.htm",
+      "title": "大摩：內地樓價或加快調整 分析料明年一線城市樓價有望反彈",
+      "createdAt": "2026-12-12T01:44:22.844Z",
+      "model": "image-01",
+      "bytes": 359974
     }
   },
   "lastRun": {
     "ok": 12,
     "fail": 0,
-    "need": 50,
+    "need": 38,
     "tried": 12,
     "quotaHit": false,
     "pool": 700,
     "dailyCount": 12,
     "dailyMax": 72,
-    "dailyKey": "2026-12-11"
+    "dailyKey": "2026-12-12"
   },
-  "dailyKey": "2026-12-11",
+  "dailyKey": "2026-12-12",
   "dailyCount": 12
 }
