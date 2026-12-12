@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-12T01:44:23.345Z",
+  "generatedAt": "2026-12-12T19:54:25.988Z",
   "baseUrl": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers",
-  "count": 230,
+  "count": 242,
   "items": {
     "r8a571cafd7ec581d": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r8a571cafd7ec581d.jpg",
@@ -2072,19 +2072,127 @@
       "createdAt": "2026-12-12T01:44:22.844Z",
       "model": "image-01",
       "bytes": 359974
+    },
+    "r4b9f4dd79773feed": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r4b9f4dd79773feed.jpg",
+      "path": "data/covers/r4b9f4dd79773feed.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879924-20261201.htm",
+      "title": "人民幣兌美元收市微跌 結束3日升勢",
+      "createdAt": "2026-12-12T19:49:43.167Z",
+      "model": "image-01",
+      "bytes": 336699
+    },
+    "r8b4731921a170988": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r8b4731921a170988.jpg",
+      "path": "data/covers/r8b4731921a170988.jpg",
+      "sourceUrl": "https://www.bagginsend.net",
+      "title": "Baggins End",
+      "createdAt": "2026-12-12T19:50:09.205Z",
+      "model": "image-01",
+      "bytes": 249946
+    },
+    "ra26808f4be248f85": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/ra26808f4be248f85.jpg",
+      "path": "data/covers/ra26808f4be248f85.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879920-20261201.htm",
+      "title": "恒指低收101點 內房股逆市造好",
+      "createdAt": "2026-12-12T19:50:37.407Z",
+      "model": "image-01",
+      "bytes": 337321
+    },
+    "reb56445fe79eaf3f": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/reb56445fe79eaf3f.jpg",
+      "path": "data/covers/reb56445fe79eaf3f.jpg",
+      "sourceUrl": "https://draftmux.raine.dev",
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "createdAt": "2026-12-12T19:51:04.833Z",
+      "model": "image-01",
+      "bytes": 339656
+    },
+    "ra9fe64f8581e3450": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/ra9fe64f8581e3450.jpg",
+      "path": "data/covers/ra9fe64f8581e3450.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879914-20261201.htm",
+      "title": "滬深股市回吐近1%至近3%",
+      "createdAt": "2026-12-12T19:51:30.946Z",
+      "model": "image-01",
+      "bytes": 279641
+    },
+    "rc0e99c83c394bc8f": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rc0e99c83c394bc8f.jpg",
+      "path": "data/covers/rc0e99c83c394bc8f.jpg",
+      "sourceUrl": "https://adam.ci/train/goals-do-not-work",
+      "title": "Goals don't work. Rely on your values",
+      "createdAt": "2026-12-12T19:51:57.931Z",
+      "model": "image-01",
+      "bytes": 278649
+    },
+    "r38f62d7e73f1ad8b": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r38f62d7e73f1ad8b.jpg",
+      "path": "data/covers/r38f62d7e73f1ad8b.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879909-20261201.htm",
+      "title": "韓股收市升逾1%",
+      "createdAt": "2026-12-12T19:52:22.139Z",
+      "model": "image-01",
+      "bytes": 392535
+    },
+    "r74b8b8bf5d2bc689": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r74b8b8bf5d2bc689.jpg",
+      "path": "data/covers/r74b8b8bf5d2bc689.jpg",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "createdAt": "2026-12-12T19:52:46.193Z",
+      "model": "image-01",
+      "bytes": 311561
+    },
+    "rdaca54c931212bf0": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rdaca54c931212bf0.jpg",
+      "path": "data/covers/rdaca54c931212bf0.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879908-20261201.htm",
+      "title": "日股反覆靠穩收市",
+      "createdAt": "2026-12-12T19:53:10.339Z",
+      "model": "image-01",
+      "bytes": 343217
+    },
+    "r53692bf5858db800": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r53692bf5858db800.jpg",
+      "path": "data/covers/r53692bf5858db800.jpg",
+      "sourceUrl": "https://unwire.hk/2026/12/01/mount-fuji-off-season-rescue-fees/life-tech/travel",
+      "title": "富士山封山期直升機救援將收費 靜岡擬罰未申報獲救者",
+      "createdAt": "2026-12-12T19:53:36.752Z",
+      "model": "image-01",
+      "bytes": 380987
+    },
+    "rca7bdba5f9f85f5a": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rca7bdba5f9f85f5a.jpg",
+      "path": "data/covers/rca7bdba5f9f85f5a.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879910-20261201.htm",
+      "title": "高盛料明年內地經濟增長約4.5% 受出口等因素帶動",
+      "createdAt": "2026-12-12T19:54:02.128Z",
+      "model": "image-01",
+      "bytes": 266900
+    },
+    "rc4830896f9a91321": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rc4830896f9a91321.jpg",
+      "path": "data/covers/rc4830896f9a91321.jpg",
+      "sourceUrl": "https://unwire.hk/2026/12/01/hong-kong-counter-terrorism-drill-four-phases/hottopic/spotlight",
+      "title": "李家超指示明年初大型反恐演練 分 4 階段測試跨部門應對",
+      "createdAt": "2026-12-12T19:54:25.487Z",
+      "model": "image-01",
+      "bytes": 322476
     }
   },
   "lastRun": {
     "ok": 12,
     "fail": 0,
-    "need": 38,
+    "need": 26,
     "tried": 12,
     "quotaHit": false,
     "pool": 700,
     "dailyCount": 12,
     "dailyMax": 72,
-    "dailyKey": "2026-12-12"
+    "dailyKey": "2026-12-13"
   },
-  "dailyKey": "2026-12-12",
+  "dailyKey": "2026-12-13",
   "dailyCount": 12
 }
