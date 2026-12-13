@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-12T19:54:25.988Z",
+  "generatedAt": "2026-12-13T08:48:36.223Z",
   "baseUrl": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers",
-  "count": 242,
+  "count": 254,
   "items": {
     "r8a571cafd7ec581d": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r8a571cafd7ec581d.jpg",
@@ -2180,19 +2180,127 @@
       "createdAt": "2026-12-12T19:54:25.487Z",
       "model": "image-01",
       "bytes": 322476
+    },
+    "r7dcbbf4120883cea": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r7dcbbf4120883cea.jpg",
+      "path": "data/covers/r7dcbbf4120883cea.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879907-20261201.htm",
+      "title": "高盛料明年內地及本港股市先低後高",
+      "createdAt": "2026-12-13T08:43:52.142Z",
+      "model": "image-01",
+      "bytes": 282518
+    },
+    "rbb459657fafa27d7": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rbb459657fafa27d7.jpg",
+      "path": "data/covers/rbb459657fafa27d7.jpg",
+      "sourceUrl": "https://unwire.hk/2026/12/01/chinapisen/mobile-phone/phone-parts",
+      "title": "中國品勝流動電源全線下架 召回逾萬個 多款 3C 認證被暫停",
+      "createdAt": "2026-12-13T08:44:15.939Z",
+      "model": "image-01",
+      "bytes": 329233
+    },
+    "ra8e4466a70f86215": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/ra8e4466a70f86215.jpg",
+      "path": "data/covers/ra8e4466a70f86215.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879901-20261201.htm",
+      "title": "台股高收逾400點",
+      "createdAt": "2026-12-13T08:44:42.185Z",
+      "model": "image-01",
+      "bytes": 348300
+    },
+    "rc9c9fcf7bd8ef183": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rc9c9fcf7bd8ef183.jpg",
+      "path": "data/covers/rc9c9fcf7bd8ef183.jpg",
+      "sourceUrl": "https://unwire.hk/2026/12/01/hong-kong-ai-cybersecurity-free-scan/tech-secure",
+      "title": "孫東：網絡攻擊源自 AI 快速發展 全球浪潮香港未能倖免",
+      "createdAt": "2026-12-13T08:45:07.865Z",
+      "model": "image-01",
+      "bytes": 395831
+    },
+    "raecabf2ff47cb6b3": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/raecabf2ff47cb6b3.jpg",
+      "path": "data/covers/raecabf2ff47cb6b3.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879899-20261201.htm",
+      "title": "恒指下午初段跌逾160點",
+      "createdAt": "2026-12-13T08:45:31.261Z",
+      "model": "image-01",
+      "bytes": 336766
+    },
+    "r78f889ba875a840a": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r78f889ba875a840a.jpg",
+      "path": "data/covers/r78f889ba875a840a.jpg",
+      "sourceUrl": "https://unwire.hk/2026/12/01/gta-6-210gb-download-dominican-republic-player/game-channel",
+      "title": "多明尼加玩家下載《GTA 6》太慢 等一週終於玩到",
+      "createdAt": "2026-12-13T08:45:57.375Z",
+      "model": "image-01",
+      "bytes": 272546
+    },
+    "r2f1f81b6ada7048b": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r2f1f81b6ada7048b.jpg",
+      "path": "data/covers/r2f1f81b6ada7048b.jpg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-01/gold-holds-drop-as-rate-hike-bets-offset-equity-driven-recovery",
+      "title": "Gold Slips as Strong US Jobs Data Bolsters Fed Rate-Hike Bets",
+      "createdAt": "2026-12-13T08:46:21.803Z",
+      "model": "image-01",
+      "bytes": 242967
+    },
+    "r3cbff3db9752dbee": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r3cbff3db9752dbee.jpg",
+      "path": "data/covers/r3cbff3db9752dbee.jpg",
+      "sourceUrl": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "createdAt": "2026-12-13T08:46:47.418Z",
+      "model": "image-01",
+      "bytes": 385021
+    },
+    "r3c59e961eae37f35": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r3c59e961eae37f35.jpg",
+      "path": "data/covers/r3c59e961eae37f35.jpg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-11-30/latest-oil-market-news-and-analysis-for-dec-1",
+      "title": "Latest Oil Market News and Analysis for Dec. 1",
+      "createdAt": "2026-12-13T08:47:18.164Z",
+      "model": "image-01",
+      "bytes": 319115
+    },
+    "r525db71e378115f8": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r525db71e378115f8.jpg",
+      "path": "data/covers/r525db71e378115f8.jpg",
+      "sourceUrl": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption",
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "createdAt": "2026-12-13T08:47:43.332Z",
+      "model": "image-01",
+      "bytes": 310684
+    },
+    "rd513746982ba8b91": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rd513746982ba8b91.jpg",
+      "path": "data/covers/rd513746982ba8b91.jpg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates",
+      "title": "Stocks Climb as AI Trade Revival Spurs Bond Losses: Markets Wrap",
+      "createdAt": "2026-12-13T08:48:09.794Z",
+      "model": "image-01",
+      "bytes": 215041
+    },
+    "r0ee5c5a79d2424a1": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r0ee5c5a79d2424a1.jpg",
+      "path": "data/covers/r0ee5c5a79d2424a1.jpg",
+      "sourceUrl": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran",
+      "title": "The Download: AI’s prediction revolution and Starlink&#8217;s Iran controversy",
+      "createdAt": "2026-12-13T08:48:35.722Z",
+      "model": "image-01",
+      "bytes": 344666
     }
   },
   "lastRun": {
     "ok": 12,
     "fail": 0,
-    "need": 26,
+    "need": 14,
     "tried": 12,
     "quotaHit": false,
     "pool": 700,
-    "dailyCount": 12,
+    "dailyCount": 24,
     "dailyMax": 72,
     "dailyKey": "2026-12-13"
   },
   "dailyKey": "2026-12-13",
-  "dailyCount": 12
+  "dailyCount": 24
 }
