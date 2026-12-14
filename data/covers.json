@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13T08:48:36.223Z",
+  "generatedAt": "2026-12-14T03:52:30.443Z",
   "baseUrl": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers",
-  "count": 254,
+  "count": 256,
   "items": {
     "r8a571cafd7ec581d": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r8a571cafd7ec581d.jpg",
@@ -2288,19 +2288,37 @@
       "createdAt": "2026-12-13T08:48:35.722Z",
       "model": "image-01",
       "bytes": 344666
+    },
+    "rb629029adec52adf": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rb629029adec52adf.jpg",
+      "path": "data/covers/rb629029adec52adf.jpg",
+      "sourceUrl": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "createdAt": "2026-12-14T03:52:03.545Z",
+      "model": "image-01",
+      "bytes": 322380
+    },
+    "r4856380c5bf7b911": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r4856380c5bf7b911.jpg",
+      "path": "data/covers/r4856380c5bf7b911.jpg",
+      "sourceUrl": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai",
+      "title": "AI learns from us. How can we learn from AI?",
+      "createdAt": "2026-12-14T03:52:29.942Z",
+      "model": "image-01",
+      "bytes": 379549
     }
   },
   "lastRun": {
-    "ok": 12,
+    "ok": 2,
     "fail": 0,
-    "need": 14,
-    "tried": 12,
+    "need": 2,
+    "tried": 2,
     "quotaHit": false,
     "pool": 700,
-    "dailyCount": 24,
+    "dailyCount": 2,
     "dailyMax": 72,
-    "dailyKey": "2026-12-13"
+    "dailyKey": "2026-12-14"
   },
-  "dailyKey": "2026-12-13",
-  "dailyCount": 24
+  "dailyKey": "2026-12-14",
+  "dailyCount": 2
 }
