@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T03:52:30.443Z",
+  "generatedAt": "2026-12-14T21:09:14.837Z",
   "baseUrl": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers",
   "count": 256,
   "items": {
@@ -2309,16 +2309,16 @@
     }
   },
   "lastRun": {
-    "ok": 2,
+    "ok": 0,
     "fail": 0,
-    "need": 2,
-    "tried": 2,
+    "need": 0,
+    "tried": 0,
     "quotaHit": false,
     "pool": 700,
-    "dailyCount": 2,
+    "dailyCount": 0,
     "dailyMax": 72,
-    "dailyKey": "2026-12-14"
+    "dailyKey": "2026-12-15"
   },
-  "dailyKey": "2026-12-14",
-  "dailyCount": 2
+  "dailyKey": "2026-12-15",
+  "dailyCount": 0
 }
