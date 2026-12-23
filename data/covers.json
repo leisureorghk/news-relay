@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:38:16.602Z",
+  "generatedAt": "2026-12-23T19:07:44.857Z",
   "baseUrl": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers",
   "count": 256,
   "items": {
@@ -2317,8 +2317,8 @@
     "pool": 700,
     "dailyCount": 0,
     "dailyMax": 72,
-    "dailyKey": "2026-12-23"
+    "dailyKey": "2026-12-24"
   },
-  "dailyKey": "2026-12-23",
+  "dailyKey": "2026-12-24",
   "dailyCount": 0
 }
