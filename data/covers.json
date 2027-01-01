@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T13:02:52.363Z",
+  "generatedAt": "2027-01-01T22:25:41.479Z",
   "baseUrl": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers",
-  "count": 12,
+  "count": 24,
   "items": {
     "r7283f4072c5c1913": {
       "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r7283f4072c5c1913.jpg",
@@ -110,19 +110,127 @@
       "createdAt": "2027-01-01T13:02:51.817Z",
       "model": "image-01",
       "bytes": 264812
+    },
+    "raf2febcff01367de": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/raf2febcff01367de.jpg",
+      "path": "data/covers/raf2febcff01367de.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1883701-20270101.htm",
+      "title": "港鐵稱採用業界最優方案防網絡入侵",
+      "createdAt": "2027-01-01T22:20:41.567Z",
+      "model": "image-01",
+      "bytes": 370933
+    },
+    "r2bc9dfc0c1004feb": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r2bc9dfc0c1004feb.jpg",
+      "path": "data/covers/r2bc9dfc0c1004feb.jpg",
+      "sourceUrl": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
+      "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+      "createdAt": "2027-01-01T22:21:10.177Z",
+      "model": "image-01",
+      "bytes": 257236
+    },
+    "r45bb40e00a944015": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r45bb40e00a944015.jpg",
+      "path": "data/covers/r45bb40e00a944015.jpg",
+      "sourceUrl": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
+      "title": "China&apos;s BYD posts weakest sales growth in six years as competition intensifies",
+      "createdAt": "2027-01-01T22:21:38.302Z",
+      "model": "image-01",
+      "bytes": 318807
+    },
+    "rcbbc1eed79ea04d0": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rcbbc1eed79ea04d0.jpg",
+      "path": "data/covers/rcbbc1eed79ea04d0.jpg",
+      "sourceUrl": "https://unwire.hk/2027/01/01/get-in-saga-hong-kong-browser-game/game-channel",
+      "title": "《上車風雲》免費網頁遊戲 開紅的遊香港可切換 1988 年",
+      "createdAt": "2027-01-01T22:22:05.341Z",
+      "model": "image-01",
+      "bytes": 480780
+    },
+    "r51dbbff130edc07c": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r51dbbff130edc07c.jpg",
+      "path": "data/covers/r51dbbff130edc07c.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1883471-20261231.htm",
+      "title": "英超曼聯兩球勝新特蘭 利物浦反勝阿士東維拉",
+      "createdAt": "2027-01-01T22:22:32.314Z",
+      "model": "image-01",
+      "bytes": 325420
+    },
+    "r42c38332ca4e6c50": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r42c38332ca4e6c50.jpg",
+      "path": "data/covers/r42c38332ca4e6c50.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1883700-20270101.htm",
+      "title": "警方長沙灣拘一女子 檢市值約8.1萬元毒品",
+      "createdAt": "2027-01-01T22:22:58.713Z",
+      "model": "image-01",
+      "bytes": 294064
+    },
+    "rb9c1fb90ce6de786": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rb9c1fb90ce6de786.jpg",
+      "path": "data/covers/rb9c1fb90ce6de786.jpg",
+      "sourceUrl": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+      "title": "Pope urges peace and salvation for world dominated by &apos;worship of power&apos;",
+      "createdAt": "2027-01-01T22:23:26.643Z",
+      "model": "image-01",
+      "bytes": 359411
+    },
+    "r2c523a97ae202e38": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r2c523a97ae202e38.jpg",
+      "path": "data/covers/r2c523a97ae202e38.jpg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight",
+      "title": "Indonesia Launches New Export System to Boost Trade Oversight",
+      "createdAt": "2027-01-01T22:23:55.318Z",
+      "model": "image-01",
+      "bytes": 314915
+    },
+    "r9581f2f483a5491a": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r9581f2f483a5491a.jpg",
+      "path": "data/covers/r9581f2f483a5491a.jpg",
+      "sourceUrl": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "createdAt": "2027-01-01T22:24:23.032Z",
+      "model": "image-01",
+      "bytes": 322307
+    },
+    "r76a0de57da0ce2f6": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r76a0de57da0ce2f6.jpg",
+      "path": "data/covers/r76a0de57da0ce2f6.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1883456-20261231.htm",
+      "title": "巴甲山度士門將迪奧真尼斯證實在海上事故中遇難 終年25歲",
+      "createdAt": "2027-01-01T22:24:49.602Z",
+      "model": "image-01",
+      "bytes": 409542
+    },
+    "rd9e285bace16a1c7": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/rd9e285bace16a1c7.jpg",
+      "path": "data/covers/rd9e285bace16a1c7.jpg",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1883697-20270101.htm",
+      "title": "許正宇：將緊貼香港首個五年規劃 以金融力量支持北都和創科發展",
+      "createdAt": "2027-01-01T22:25:15.071Z",
+      "model": "image-01",
+      "bytes": 393117
+    },
+    "r7e28ad79ce212da5": {
+      "url": "https://raw.githubusercontent.com/leisureorghk/news-relay/main/data/covers/r7e28ad79ce212da5.jpg",
+      "path": "data/covers/r7e28ad79ce212da5.jpg",
+      "sourceUrl": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language?traffic_source=rss",
+      "title": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
+      "createdAt": "2027-01-01T22:25:40.977Z",
+      "model": "image-01",
+      "bytes": 398100
     }
   },
   "lastRun": {
     "ok": 12,
     "fail": 0,
-    "need": 252,
+    "need": 240,
     "tried": 12,
     "quotaHit": false,
     "pool": 700,
     "dailyCount": 12,
     "dailyMax": 72,
-    "dailyKey": "2027-01-01"
+    "dailyKey": "2027-01-02"
   },
-  "dailyKey": "2027-01-01",
+  "dailyKey": "2027-01-02",
   "dailyCount": 12
 }
