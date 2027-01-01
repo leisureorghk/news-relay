@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-01T22:26:29.954Z",
-  "count": 415,
+  "generatedAt": "2027-01-01T12:27:46.384Z",
+  "count": 414,
   "target": 700,
   "targetPerCategory": 100,
   "categories": {
     "hk": 65,
     "world": 100,
-    "biz": 67,
-    "tech": 100,
-    "sport": 53,
-    "edu": 3,
-    "other": 27
+    "biz": 65,
+    "tech": 98,
+    "sport": 58,
+    "edu": 0,
+    "other": 28
   },
   "shortfall": {
     "hk": 35,
     "world": 0,
-    "biz": 33,
-    "tech": 0,
-    "sport": 47,
-    "edu": 97,
-    "other": 73
+    "biz": 35,
+    "tech": 2,
+    "sport": 42,
+    "edu": 100,
+    "other": 72
   },
   "sourcesTotal": 46,
   "sourcesEnabled": 38,
@@ -39,9 +39,9 @@
     "信報財經新聞: Google 新聞 0 則（解不出原文 100）",
     "Yahoo 新聞 · 科技: Google 新聞 0 則（解不出原文 100）",
     "Google 新聞 · 香港: Google 新聞 0 則（解不出原文 30）",
-    "Google 新聞 · 游泳: Google 新聞 0 則（解不出原文 49）",
-    "Google 新聞 · 門球: Google 新聞 0 則（解不出原文 36）",
+    "Google 新聞 · 游泳: Google 新聞 0 則（解不出原文 100）",
+    "Google 新聞 · 門球: Google 新聞 0 則（解不出原文 21）",
     "Google 新聞 · SEN／特殊教育: Google 新聞 0 則（解不出原文 100）",
-    "Google 新聞 · SEN 游泳: Google 新聞 0 則（解不出原文 1）"
+    "Google 新聞 · SEN 游泳: Google 新聞 0 則（解不出原文 2）"
   ]
 }
