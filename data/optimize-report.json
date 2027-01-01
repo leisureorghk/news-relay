@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T22:26:05.705Z",
+  "generatedAt": "2027-01-01T12:27:24.215Z",
   "sourcesTotal": 46,
   "enabledCount": 38,
   "disabledCount": 8,
@@ -15,44 +15,33 @@
   ],
   "reenabledIds": [],
   "actions": [
-    "s6: trustScore 0.76 → 0.74（Google 解原文偏弱）",
-    "s7: trustScore 0.9 → 0.91（穩定）",
-    "s8: trustScore 0.88 → 0.89（穩定）",
-    "s9: trustScore 0.72 → 0.73（穩定）",
-    "s10: trustScore 0.61 → 0.59（Google 解原文偏弱）",
-    "s11: trustScore 0.63 → 0.61（Google 解原文偏弱）",
-    "s12: trustScore 0.74 → 0.75（穩定）",
-    "s13: trustScore 0.77 → 0.78（穩定）",
-    "s14: trustScore 0.78 → 0.79（穩定）",
-    "s15: trustScore 0.88 → 0.89（穩定）",
-    "s16: trustScore 0.71 → 0.72（穩定）",
-    "s17: trustScore 0.8 → 0.81（穩定）",
-    "s18: trustScore 0.86 → 0.87（穩定）",
-    "s19: trustScore 0.89 → 0.9（穩定）",
-    "s20: trustScore 0.8 → 0.81（穩定）",
-    "s21: trustScore 0.65 → 0.63（Google 解原文偏弱）",
-    "s22: trustScore 0.65 → 0.63（Google 解原文偏弱）",
-    "s23: trustScore 0.67 → 0.65（Google 解原文偏弱）",
-    "s24: trustScore 0.68 → 0.66（Google 解原文偏弱）",
-    "s27: 停用來源（主／備皆不可用）",
-    "s28: trustScore 0.88 → 0.89（穩定）",
-    "s29: trustScore 0.82 → 0.83（穩定）",
-    "s30: 停用來源（主／備皆不可用）",
-    "s32: trustScore 0.84 → 0.85（穩定）",
-    "s33: 標記 softBlock（主源不穩、備援可用）",
-    "s34: 停用來源（主／備皆不可用）",
-    "s35: trustScore 0.88 → 0.89（穩定）",
-    "s36: 停用來源（主／備皆不可用）",
-    "s37: 停用來源（主／備皆不可用）",
-    "s38: trustScore 0.9 → 0.91（穩定）",
-    "s39: trustScore 0.8 → 0.81（穩定）",
-    "s40: 停用來源（主／備皆不可用）",
-    "s41: 停用來源（主／備皆不可用）",
-    "s42: 標記 softBlock（主源不穩、備援可用）",
-    "s43: 標記 softBlock（主源不穩、備援可用）",
-    "s44: 停用來源（主／備皆不可用）",
-    "s45: trustScore 0.8 → 0.81（穩定）",
-    "s46: trustScore 0.88 → 0.89（穩定）"
+    "s6: trustScore 0.74 → 0.72（Google 解原文偏弱）",
+    "s7: trustScore 0.91 → 0.92（穩定）",
+    "s8: trustScore 0.89 → 0.9（穩定）",
+    "s9: trustScore 0.73 → 0.74（穩定）",
+    "s10: trustScore 0.59 → 0.57（Google 解原文偏弱）",
+    "s11: trustScore 0.61 → 0.59（Google 解原文偏弱）",
+    "s12: trustScore 0.75 → 0.76（穩定）",
+    "s13: trustScore 0.78 → 0.79（穩定）",
+    "s14: trustScore 0.79 → 0.8（穩定）",
+    "s15: trustScore 0.89 → 0.9（穩定）",
+    "s16: trustScore 0.72 → 0.73（穩定）",
+    "s17: trustScore 0.81 → 0.82（穩定）",
+    "s18: trustScore 0.87 → 0.88（穩定）",
+    "s19: trustScore 0.9 → 0.91（穩定）",
+    "s20: trustScore 0.81 → 0.82（穩定）",
+    "s21: trustScore 0.63 → 0.61（Google 解原文偏弱）",
+    "s22: trustScore 0.63 → 0.61（Google 解原文偏弱）",
+    "s23: trustScore 0.65 → 0.63（Google 解原文偏弱）",
+    "s24: trustScore 0.66 → 0.64（Google 解原文偏弱）",
+    "s28: trustScore 0.89 → 0.9（穩定）",
+    "s29: trustScore 0.83 → 0.84（穩定）",
+    "s32: trustScore 0.85 → 0.86（穩定）",
+    "s35: trustScore 0.89 → 0.9（穩定）",
+    "s38: trustScore 0.91 → 0.92（穩定）",
+    "s39: trustScore 0.81 → 0.82（穩定）",
+    "s45: trustScore 0.81 → 0.82（穩定）",
+    "s46: trustScore 0.89 → 0.9（穩定）"
   ],
   "averageScore": 59,
   "sources": [
@@ -68,7 +57,7 @@
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 3060,
+        "ms": 3469,
         "items": 20,
         "usable": 20,
         "error": null
@@ -87,7 +76,7 @@
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 3088,
+        "ms": 3270,
         "items": 20,
         "usable": 20,
         "error": null
@@ -106,7 +95,7 @@
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 3028,
+        "ms": 3256,
         "items": 20,
         "usable": 20,
         "error": null
@@ -116,7 +105,7 @@
     {
       "id": "s4",
       "name": "香港政府新聞網",
-      "score": 80,
+      "score": 75,
       "enabled": true,
       "wasEnabled": true,
       "softBlock": false,
@@ -125,7 +114,7 @@
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 2701,
+        "ms": 4472,
         "items": 15,
         "usable": 15,
         "error": null
@@ -148,7 +137,7 @@
       "primary": {
         "ok": false,
         "status": 403,
-        "ms": 403,
+        "ms": 246,
         "items": 0,
         "usable": 0,
         "error": "HTTP 403"
@@ -156,7 +145,7 @@
       "fallback": {
         "ok": true,
         "status": 200,
-        "ms": 555,
+        "ms": 345,
         "items": 100,
         "usable": 0,
         "error": null
@@ -170,7 +159,7 @@
       "wasEnabled": true,
       "softBlock": false,
       "actions": [
-        "trustScore 0.76 → 0.74（Google 解原文偏弱）"
+        "trustScore 0.74 → 0.72（Google 解原文偏弱）"
       ],
       "notes": [
         "主源 Google 暫解不出原文連結"
@@ -178,7 +167,7 @@
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 396,
+        "ms": 450,
         "items": 100,
         "usable": 0,
         "error": null
@@ -193,13 +182,13 @@
       "wasEnabled": true,
       "softBlock": false,
       "actions": [
-        "trustScore 0.9 → 0.91（穩定）"
+        "trustScore 0.91 → 0.92（穩定）"
       ],
       "notes": [],
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 580,
+        "ms": 501,
         "items": 50,
         "usable": 50,
         "error": null
@@ -214,15 +203,15 @@
       "wasEnabled": true,
       "softBlock": false,
       "actions": [
-        "trustScore 0.88 → 0.89（穩定）"
+        "trustScore 0.89 → 0.9（穩定）"
       ],
       "notes": [],
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 214,
-        "items": 42,
-        "usable": 42,
+        "ms": 189,
+        "items": 38,
+        "usable": 38,
         "error": null
       },
       "fallback": null
@@ -235,13 +224,13 @@
       "wasEnabled": true,
       "softBlock": false,
       "actions": [
-        "trustScore 0.72 → 0.73（穩定）"
+        "trustScore 0.73 → 0.74（穩定）"
       ],
       "notes": [],
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 114,
+        "ms": 139,
         "items": 30,
         "usable": 30,
         "error": null
@@ -256,7 +245,7 @@
       "wasEnabled": true,
       "softBlock": false,
       "actions": [
-        "trustScore 0.61 → 0.59（Google 解原文偏弱）"
+        "trustScore 0.59 → 0.57（Google 解原文偏弱）"
       ],
       "notes": [
         "主源 Google 暫解不出原文連結"
@@ -264,7 +253,7 @@
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 495,
+        "ms": 359,
         "items": 100,
         "usable": 0,
         "error": null
@@ -279,7 +268,7 @@
       "wasEnabled": true,
       "softBlock": false,
       "actions": [
-        "trustScore 0.63 → 0.61（Google 解原文偏弱）"
+        "trustScore 0.61 → 0.59（Google 解原文偏弱）"
       ],
       "notes": [
         "主源 Google 暫解不出原文連結"
@@ -287,7 +276,7 @@
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 619,
+        "ms": 99,
         "items": 30,
         "usable": 0,
         "error": null
@@ -302,13 +291,13 @@
       "wasEnabled": true,
       "softBlock": false,
       "actions": [
-        "trustScore 0.74 → 0.75（穩定）"
+        "trustScore 0.75 → 0.76（穩定）"
       ],
       "notes": [],
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 365,
+        "ms": 366,
         "items": 10,
         "usable": 10,
         "error": null
@@ -323,13 +312,13 @@
       "wasEnabled": true,
       "softBlock": false,
       "actions": [
-        "trustScore 0.77 → 0.78（穩定）"
+        "trustScore 0.78 → 0.79（穩定）"
       ],
       "notes": [],
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 90,
+        "ms": 103,
         "items": 10,
         "usable": 10,
         "error": null
@@ -344,13 +333,13 @@
       "wasEnabled": true,
       "softBlock": false,
       "actions": [
-        "trustScore 0.78 → 0.79（穩定）"
+        "trustScore 0.79 → 0.8（穩定）"
       ],
       "notes": [],
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 71,
+        "ms": 62,
         "items": 20,
         "usable": 20,
         "error": null
@@ -365,13 +354,13 @@
       "wasEnabled": true,
       "softBlock": false,
       "actions": [
-        "trustScore 0.88 → 0.89（穩定）"
+        "trustScore 0.89 → 0.9（穩定）"
       ],
       "notes": [],
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 52,
+        "ms": 56,
         "items": 10,
         "usable": 10,
         "error": null
@@ -386,13 +375,13 @@
       "wasEnabled": true,
       "softBlock": false,
       "actions": [
-        "trustScore 0.71 → 0.72（穩定）"
+        "trustScore 0.72 → 0.73（穩定）"
       ],
       "notes": [],
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 1112,
+        "ms": 190,
         "items": 20,
         "usable": 20,
         "error": null
@@ -407,13 +396,13 @@
       "wasEnabled": true,
       "softBlock": false,
       "actions": [
-        "trustScore 0.8 → 0.81（穩定）"
+        "trustScore 0.81 → 0.82（穩定）"
       ],
       "notes": [],
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 120,
+        "ms": 101,
         "items": 20,
         "usable": 20,
         "error": null
@@ -428,13 +417,13 @@
       "wasEnabled": true,
       "softBlock": false,
       "actions": [
-        "trustScore 0.86 → 0.87（穩定）"
+        "trustScore 0.87 → 0.88（穩定）"
       ],
       "notes": [],
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 50,
+        "ms": 38,
         "items": 21,
         "usable": 21,
         "error": null
@@ -449,13 +438,13 @@
       "wasEnabled": true,
       "softBlock": false,
       "actions": [
-        "trustScore 0.89 → 0.9（穩定）"
+        "trustScore 0.9 → 0.91（穩定）"
       ],
       "notes": [],
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 318,
+        "ms": 344,
         "items": 20,
         "usable": 20,
         "error": null
@@ -470,13 +459,13 @@
       "wasEnabled": true,
       "softBlock": false,
       "actions": [
-        "trustScore 0.8 → 0.81（穩定）"
+        "trustScore 0.81 → 0.82（穩定）"
       ],
       "notes": [],
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 62,
+        "ms": 135,
         "items": 40,
         "usable": 40,
         "error": null
@@ -491,7 +480,7 @@
       "wasEnabled": true,
       "softBlock": false,
       "actions": [
-        "trustScore 0.65 → 0.63（Google 解原文偏弱）"
+        "trustScore 0.63 → 0.61（Google 解原文偏弱）"
       ],
       "notes": [
         "主源 Google 暫解不出原文連結"
@@ -499,8 +488,8 @@
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 324,
-        "items": 49,
+        "ms": 315,
+        "items": 100,
         "usable": 0,
         "error": null
       },
@@ -514,7 +503,7 @@
       "wasEnabled": true,
       "softBlock": false,
       "actions": [
-        "trustScore 0.65 → 0.63（Google 解原文偏弱）"
+        "trustScore 0.63 → 0.61（Google 解原文偏弱）"
       ],
       "notes": [
         "主源 Google 暫解不出原文連結"
@@ -522,8 +511,8 @@
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 344,
-        "items": 36,
+        "ms": 210,
+        "items": 21,
         "usable": 0,
         "error": null
       },
@@ -537,7 +526,7 @@
       "wasEnabled": true,
       "softBlock": false,
       "actions": [
-        "trustScore 0.67 → 0.65（Google 解原文偏弱）"
+        "trustScore 0.65 → 0.63（Google 解原文偏弱）"
       ],
       "notes": [
         "主源 Google 暫解不出原文連結"
@@ -545,7 +534,7 @@
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 397,
+        "ms": 407,
         "items": 100,
         "usable": 0,
         "error": null
@@ -560,7 +549,7 @@
       "wasEnabled": true,
       "softBlock": false,
       "actions": [
-        "trustScore 0.68 → 0.66（Google 解原文偏弱）"
+        "trustScore 0.66 → 0.64（Google 解原文偏弱）"
       ],
       "notes": [
         "主源 Google 暫解不出原文連結"
@@ -568,8 +557,8 @@
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 280,
-        "items": 1,
+        "ms": 214,
+        "items": 2,
         "usable": 0,
         "error": null
       },
@@ -591,7 +580,7 @@
       "primary": {
         "ok": false,
         "status": 403,
-        "ms": 108,
+        "ms": 51,
         "items": 0,
         "usable": 0,
         "error": "HTTP 403"
@@ -599,7 +588,7 @@
       "fallback": {
         "ok": true,
         "status": 200,
-        "ms": 410,
+        "ms": 392,
         "items": 100,
         "usable": 0,
         "error": null
@@ -621,7 +610,7 @@
       "primary": {
         "ok": false,
         "status": 403,
-        "ms": 47,
+        "ms": 30,
         "items": 0,
         "usable": 0,
         "error": "HTTP 403"
@@ -629,7 +618,7 @@
       "fallback": {
         "ok": true,
         "status": 200,
-        "ms": 388,
+        "ms": 444,
         "items": 100,
         "usable": 0,
         "error": null
@@ -640,18 +629,16 @@
       "name": "中央社 · 國際",
       "score": 0,
       "enabled": false,
-      "wasEnabled": true,
+      "wasEnabled": false,
       "softBlock": false,
-      "actions": [
-        "停用來源（主／備皆不可用）"
-      ],
+      "actions": [],
       "notes": [
         "主源失敗：HTTP 404"
       ],
       "primary": {
         "ok": false,
         "status": 404,
-        "ms": 91,
+        "ms": 65,
         "items": 0,
         "usable": 0,
         "error": "HTTP 404"
@@ -666,13 +653,13 @@
       "wasEnabled": true,
       "softBlock": false,
       "actions": [
-        "trustScore 0.88 → 0.89（穩定）"
+        "trustScore 0.89 → 0.9（穩定）"
       ],
       "notes": [],
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 214,
+        "ms": 127,
         "items": 10,
         "usable": 10,
         "error": null
@@ -687,13 +674,13 @@
       "wasEnabled": true,
       "softBlock": false,
       "actions": [
-        "trustScore 0.82 → 0.83（穩定）"
+        "trustScore 0.83 → 0.84（穩定）"
       ],
       "notes": [],
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 135,
+        "ms": 146,
         "items": 25,
         "usable": 25,
         "error": null
@@ -705,18 +692,16 @@
       "name": "The Guardian · World",
       "score": 0,
       "enabled": false,
-      "wasEnabled": true,
+      "wasEnabled": false,
       "softBlock": false,
-      "actions": [
-        "停用來源（主／備皆不可用）"
-      ],
+      "actions": [],
       "notes": [
         "主源失敗：HTTP 403"
       ],
       "primary": {
         "ok": false,
         "status": 403,
-        "ms": 114,
+        "ms": 149,
         "items": 0,
         "usable": 0,
         "error": "HTTP 403"
@@ -732,22 +717,22 @@
       "softBlock": true,
       "actions": [],
       "notes": [
-        "主源失敗：HTTP 405",
+        "主源失敗：HTTP 403",
         "僅備援可用",
         "備援為 Google RSS（refresh 會解）"
       ],
       "primary": {
         "ok": false,
-        "status": 405,
-        "ms": 290,
+        "status": 403,
+        "ms": 112,
         "items": 0,
         "usable": 0,
-        "error": "HTTP 405"
+        "error": "HTTP 403"
       },
       "fallback": {
         "ok": true,
         "status": 200,
-        "ms": 347,
+        "ms": 1020,
         "items": 100,
         "usable": 0,
         "error": null
@@ -761,13 +746,13 @@
       "wasEnabled": true,
       "softBlock": false,
       "actions": [
-        "trustScore 0.84 → 0.85（穩定）"
+        "trustScore 0.85 → 0.86（穩定）"
       ],
       "notes": [],
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 140,
+        "ms": 181,
         "items": 30,
         "usable": 30,
         "error": null
@@ -781,9 +766,7 @@
       "enabled": true,
       "wasEnabled": true,
       "softBlock": true,
-      "actions": [
-        "標記 softBlock（主源不穩、備援可用）"
-      ],
+      "actions": [],
       "notes": [
         "主源失敗：HTTP 404",
         "僅備援可用",
@@ -792,7 +775,7 @@
       "primary": {
         "ok": false,
         "status": 404,
-        "ms": 812,
+        "ms": 815,
         "items": 0,
         "usable": 0,
         "error": "HTTP 404"
@@ -800,7 +783,7 @@
       "fallback": {
         "ok": true,
         "status": 200,
-        "ms": 410,
+        "ms": 408,
         "items": 100,
         "usable": 0,
         "error": null
@@ -811,18 +794,16 @@
       "name": "Yahoo 財經 · 香港",
       "score": 0,
       "enabled": false,
-      "wasEnabled": true,
+      "wasEnabled": false,
       "softBlock": false,
-      "actions": [
-        "停用來源（主／備皆不可用）"
-      ],
+      "actions": [],
       "notes": [
         "主源失敗：HTTP 404"
       ],
       "primary": {
         "ok": false,
         "status": 404,
-        "ms": 257,
+        "ms": 258,
         "items": 0,
         "usable": 0,
         "error": "HTTP 404"
@@ -837,15 +818,15 @@
       "wasEnabled": true,
       "softBlock": false,
       "actions": [
-        "trustScore 0.88 → 0.89（穩定）"
+        "trustScore 0.89 → 0.9（穩定）"
       ],
       "notes": [],
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 70,
-        "items": 58,
-        "usable": 58,
+        "ms": 142,
+        "items": 67,
+        "usable": 67,
         "error": null
       },
       "fallback": null
@@ -855,18 +836,16 @@
       "name": "ESPN Top",
       "score": 0,
       "enabled": false,
-      "wasEnabled": true,
+      "wasEnabled": false,
       "softBlock": false,
-      "actions": [
-        "停用來源（主／備皆不可用）"
-      ],
+      "actions": [],
       "notes": [
         "主源失敗：RSS 無 item"
       ],
       "primary": {
         "ok": false,
         "status": 202,
-        "ms": 78,
+        "ms": 84,
         "items": 0,
         "usable": 0,
         "error": "RSS 無 item"
@@ -878,18 +857,16 @@
       "name": "體路 Sportsroad",
       "score": 0,
       "enabled": false,
-      "wasEnabled": true,
+      "wasEnabled": false,
       "softBlock": false,
-      "actions": [
-        "停用來源（主／備皆不可用）"
-      ],
+      "actions": [],
       "notes": [
         "主源失敗：HTTP 403"
       ],
       "primary": {
         "ok": false,
         "status": 403,
-        "ms": 97,
+        "ms": 74,
         "items": 0,
         "usable": 0,
         "error": "HTTP 403"
@@ -904,13 +881,13 @@
       "wasEnabled": true,
       "softBlock": false,
       "actions": [
-        "trustScore 0.9 → 0.91（穩定）"
+        "trustScore 0.91 → 0.92（穩定）"
       ],
       "notes": [],
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 1109,
+        "ms": 1599,
         "items": 20,
         "usable": 20,
         "error": null
@@ -925,13 +902,13 @@
       "wasEnabled": true,
       "softBlock": false,
       "actions": [
-        "trustScore 0.8 → 0.81（穩定）"
+        "trustScore 0.81 → 0.82（穩定）"
       ],
       "notes": [],
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 133,
+        "ms": 363,
         "items": 50,
         "usable": 50,
         "error": null
@@ -943,21 +920,19 @@
       "name": "Times Higher Education",
       "score": 0,
       "enabled": false,
-      "wasEnabled": true,
+      "wasEnabled": false,
       "softBlock": false,
-      "actions": [
-        "停用來源（主／備皆不可用）"
-      ],
+      "actions": [],
       "notes": [
-        "主源失敗：HTTP 403"
+        "主源失敗：RSS 無 item"
       ],
       "primary": {
         "ok": false,
-        "status": 403,
-        "ms": 286,
+        "status": 200,
+        "ms": 144,
         "items": 0,
         "usable": 0,
-        "error": "HTTP 403"
+        "error": "RSS 無 item"
       },
       "fallback": null
     },
@@ -966,18 +941,16 @@
       "name": "Education Week",
       "score": 0,
       "enabled": false,
-      "wasEnabled": true,
+      "wasEnabled": false,
       "softBlock": false,
-      "actions": [
-        "停用來源（主／備皆不可用）"
-      ],
+      "actions": [],
       "notes": [
         "主源失敗：RSS 無 item"
       ],
       "primary": {
         "ok": false,
         "status": 200,
-        "ms": 257,
+        "ms": 322,
         "items": 0,
         "usable": 0,
         "error": "RSS 無 item"
@@ -991,9 +964,7 @@
       "enabled": true,
       "wasEnabled": true,
       "softBlock": true,
-      "actions": [
-        "標記 softBlock（主源不穩、備援可用）"
-      ],
+      "actions": [],
       "notes": [
         "主源失敗：HTTP 404",
         "僅備援可用",
@@ -1002,7 +973,7 @@
       "primary": {
         "ok": false,
         "status": 404,
-        "ms": 905,
+        "ms": 809,
         "items": 0,
         "usable": 0,
         "error": "HTTP 404"
@@ -1010,7 +981,7 @@
       "fallback": {
         "ok": true,
         "status": 200,
-        "ms": 475,
+        "ms": 314,
         "items": 100,
         "usable": 0,
         "error": null
@@ -1023,9 +994,7 @@
       "enabled": true,
       "wasEnabled": true,
       "softBlock": true,
-      "actions": [
-        "標記 softBlock（主源不穩、備援可用）"
-      ],
+      "actions": [],
       "notes": [
         "主源失敗：HTTP 404",
         "僅備援可用",
@@ -1034,7 +1003,7 @@
       "primary": {
         "ok": false,
         "status": 404,
-        "ms": 377,
+        "ms": 331,
         "items": 0,
         "usable": 0,
         "error": "HTTP 404"
@@ -1042,7 +1011,7 @@
       "fallback": {
         "ok": true,
         "status": 200,
-        "ms": 487,
+        "ms": 370,
         "items": 100,
         "usable": 0,
         "error": null
@@ -1053,18 +1022,16 @@
       "name": "端傳媒",
       "score": 0,
       "enabled": false,
-      "wasEnabled": true,
+      "wasEnabled": false,
       "softBlock": false,
-      "actions": [
-        "停用來源（主／備皆不可用）"
-      ],
+      "actions": [],
       "notes": [
         "主源失敗：HTTP 404"
       ],
       "primary": {
         "ok": false,
         "status": 404,
-        "ms": 213,
+        "ms": 222,
         "items": 0,
         "usable": 0,
         "error": "HTTP 404"
@@ -1079,13 +1046,13 @@
       "wasEnabled": true,
       "softBlock": false,
       "actions": [
-        "trustScore 0.8 → 0.81（穩定）"
+        "trustScore 0.81 → 0.82（穩定）"
       ],
       "notes": [],
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 86,
+        "ms": 74,
         "items": 18,
         "usable": 18,
         "error": null
@@ -1100,13 +1067,13 @@
       "wasEnabled": true,
       "softBlock": false,
       "actions": [
-        "trustScore 0.88 → 0.89（穩定）"
+        "trustScore 0.89 → 0.9（穩定）"
       ],
       "notes": [],
       "primary": {
         "ok": true,
         "status": 200,
-        "ms": 200,
+        "ms": 283,
         "items": 10,
         "usable": 10,
         "error": null
